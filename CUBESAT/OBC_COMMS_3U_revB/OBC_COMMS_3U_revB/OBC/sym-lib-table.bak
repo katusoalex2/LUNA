@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "IvoireSat_1") (type "KiCad") (uri "${KIPRJMOD}/../lib/ASPEX_OBC.kicad_sym") (options "") (descr "Bibliotheque projet OBC/COMMS ASPEX"))
+)

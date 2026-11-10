@@ -1,0 +1,7 @@
+Modeles 3D manquants de l'ancienne bibliotheque (rev C/D)
+- Les empreintes Ressources/HY2120-CB/SOT95P280X140-6N.kicad_mod et Ressources/HY2213-BB3A/SOT95P280X140-6N.kicad_mod
+  referencent "HY2120-CB.stp" et "HY2213-BB3A.stp" qui n'etaient pas livres.
+- Copier chaque .stp de ce dossier a cote de l'empreinte correspondante (meme dossier Ressources/...).
+- Boitier SOT-23-6 (pas 0,95 mm, 2,80 x 1,40 mm) : modele centre, broche 1 en haut a gauche, identique a l'empreinte.
+- SOT95P280X140-6N.step : meme modele sous le nom de l'empreinte (si l'equipe prefere ce nom).
+La rev E n'utilise plus ces empreintes : HY2120/HY2213 sont sur l'empreinte KiCad SOT-23-6 de la bibliotheque ASPEX_EPS.

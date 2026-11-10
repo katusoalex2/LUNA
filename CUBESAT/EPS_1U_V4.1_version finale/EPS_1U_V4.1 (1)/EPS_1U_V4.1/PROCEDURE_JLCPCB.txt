@@ -1,0 +1,40 @@
+COMMANDE JLCPCB - EPS 1U V4.1
+=============================
+
+Fichiers (dossier fabrication/JLCPCB/) :
+  EPS_1U_V4.1_JLCPCB_gerber.zip    Gerber + percages (a envoyer tel quel, sans le decompresser)
+  EPS_1U_V4.1_BOM_JLCPCB.xlsx      nomenclature : 34 lignes, 54 pieces (version .csv identique)
+  EPS_1U_V4.1_CPL_JLCPCB.xlsx      placement : 54 pieces, memes reperes que la BOM (version .csv identique)
+
+Utiliser de preference les fichiers .xlsx. Ne pas ouvrir puis re-enregistrer les .csv avec Excel en
+francais : le separateur devient ";" et la virgule decimale casse l'import JLCPCB.
+
+1. PCB
+   jlcpcb.com > Order now > Add gerber file : EPS_1U_V4.1_JLCPCB_gerber.zip
+   - Base Material FR-4, Layers 2 (detecte), Dimensions 80 x 80 mm (detectees)
+   - PCB Thickness 1.6 mm, Outer Copper Weight 1 oz
+   - Surface finish : HASL (sans plomb de preference) ou ENIG
+   - Couleur, quantite (5 minimum) : au choix
+
+2. Assemblage
+   Activer "PCB Assembly", Assemble side : Top Side.
+   - PCBA type "Standard" : JLCPCB pose aussi les pieces traversantes J1, J2, J5, J8, J9, S1, S4.
+   - PCBA type "Economic" : decocher ces 7 lignes a l'etape BOM et les souder a la main
+     (codes LCSC dans la BOM pour les commander avec la carte).
+   Confirm > Add BOM File : EPS_1U_V4.1_BOM_JLCPCB.xlsx ; Add CPL File : EPS_1U_V4.1_CPL_JLCPCB.xlsx
+
+3. Controle de la BOM
+   Les 34 lignes doivent etre reconnues ("Matched") avec le code LCSC de la colonne "LCSC Part #".
+   BT1 et BT2 (supports Keystone 1043) ne sont volontairement pas dans les fichiers : ils ne sont pas
+   vendus par LCSC (a acheter a part et a souder sous la carte).
+   Si une piece est signalee en rupture au moment de la commande, voir doc/EPS_1U_V4.1_disponibilite_JLCPCB.xlsx
+   (ou demander un equivalent) avant de valider.
+
+4. Controle du placement
+   Dans l'apercu, verifier l'orientation de U6 (TP4056, ESOP-8), D1 / D2 (DFLS130L-7), D4 (SMBJ5.0A),
+   D14 (SS34) et des LED (cathode). Corriger dans l'apercu JLCPCB si besoin : les fichiers suivent la
+   meme methode que le plugin Fabrication Toolkit (origine = coin inferieur gauche, rotations JLCPCB).
+
+5. Apres reception
+   Premier essai sans batterie : brancher l'USB-C, la LED bleue D12 doit s'allumer. Verifier S1 / S4
+   (voir LISEZMOI.txt, point 2), puis souder BT1 / BT2 (+ a droite, - a gauche vu de dessus).

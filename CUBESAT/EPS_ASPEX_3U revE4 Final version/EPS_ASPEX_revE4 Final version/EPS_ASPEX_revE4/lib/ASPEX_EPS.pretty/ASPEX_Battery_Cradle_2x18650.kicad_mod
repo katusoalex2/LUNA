@@ -1,0 +1,177 @@
+(footprint "ASPEX_Battery_Cradle_2x18650"
+	(version 20241229)
+	(generator "aspex_fpgen")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Berceau batterie ASPEX 2x18650 (PEEK ou aluminium anodise) 78 x 78 x 23 mm sous la carte EPS-A, fixe par les 4 tiges M3 de la pile (aucune vis dans la carte). Origine = centre carte. Logements cellules a y = +-10,5 mm, fente pour les queues de J5 (y = -32 mm) et des connecteurs solaires (y = +30 mm). Element mecanique sans pastille")
+	(tags "ASPEX battery cradle 18650")
+	(property "Reference" "REF**"
+		(at 0 -25.5 0)
+		(layer "F.SilkS")
+		(uuid "1eb07120-56d5-5cde-bb39-ba94acb34945")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ASPEX_Battery_Cradle_2x18650"
+		(at 0 25.5 0)
+		(layer "F.Fab")
+		(uuid "a2da20a3-f3fa-5451-89a4-41d62bb05efd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c7294876-a055-5d3e-ad90-b328b40737fc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Berceau batterie ASPEX 2x18650 (PEEK ou aluminium anodise) 78 x 78 x 23 mm sous la carte EPS-A, fixe par les 4 tiges M3 de la pile (aucune vis dans la carte). Origine = centre carte. Logements cellules a y = +-10,5 mm, fente pour les queues de J5 (y = -32 mm) et des connecteurs solaires (y = +30 mm). Element mecanique sans pastille"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "49203723-72b1-596b-9f6f-540c4b24a16a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files allow_missing_courtyard)
+	(fp_rect
+		(start -39 -39)
+		(end 39 39)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "06ac0f7d-7196-58a1-b3fa-2761eeffb094")
+	)
+	(fp_rect
+		(start -35.5 -20)
+		(end 35.5 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5e9ebfdb-f8e3-59bb-8fb6-5ebcdd563395")
+	)
+	(fp_rect
+		(start -35.5 1)
+		(end 35.5 20)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "79d8fa28-2df7-5533-92b3-3b3d4e739d2c")
+	)
+	(fp_rect
+		(start -27 -35.5)
+		(end 27 -28.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7fb0bb99-72ba-528f-bc49-bc02ee32949d")
+	)
+	(fp_rect
+		(start -31 27)
+		(end 31 33)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f4843d6b-43fa-5c1d-9a73-932755d3e2f6")
+	)
+	(fp_circle
+		(center -36 -36)
+		(end -34.3 -36)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "2b8d3d3a-1bfa-55a5-8494-93a5d0d68764")
+	)
+	(fp_circle
+		(center -36 36)
+		(end -34.3 36)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b3e5b6bf-8560-58da-8775-689d0241f8a2")
+	)
+	(fp_circle
+		(center 36 -36)
+		(end 37.7 -36)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c3c57cec-3b23-55a0-9b22-8cd0b42374f5")
+	)
+	(fp_circle
+		(center 36 36)
+		(end 37.7 36)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "46a121dd-a4f6-5e1a-9a37-a6fbb2883b34")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -24 0)
+		(layer "F.Fab")
+		(uuid "79a7d651-95a6-5dc2-a1ff-ace835415892")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(model "${KIPRJMOD}/../lib/ASPEX_EPS.3dshapes/ASPEX_Battery_Cradle_2x18650.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,304 @@
+(footprint "E22-400M22S"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "EBYTE E22-400M22S LoRa SX1268 410-493 MHz module, 14x20 mm, 22 stamp holes P1.27 mm")
+	(tags "LoRa SX1268 Ebyte E22")
+	(property "Reference" "REF**"
+		(at 0 -11.8 0)
+		(layer "F.SilkS")
+		(uuid "1a7cb70b-47b8-4402-a8f3-6c27de741efd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "E22-400M22S"
+		(at 0 11 0)
+		(layer "F.Fab")
+		(uuid "bcf141be-dba7-420e-a578-4f9adb1fc28a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "750d2dbc-ca8f-4929-9336-d0f870844c53")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "EBYTE E22-400M22S LoRa SX1268 module"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5344151c-50cf-4bde-a5b5-1b3230dae4cd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6 -10.62)
+		(end 6 -10.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9d3a86be-990a-443b-a9b5-31d33f6ecbb8")
+	)
+	(fp_line
+		(start -6 9.62)
+		(end 6 9.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "be334acc-dcff-44c8-9988-c1ef28b12127")
+	)
+	(fp_line
+		(start 7.12 9.62)
+		(end 8.2 9.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d1f344c0-07e6-42e2-8aff-b71ceb289ee6")
+	)
+	(fp_rect
+		(start -8.15 -10.75)
+		(end 8.15 9.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "baf82d27-8ba3-4b36-b78f-f148870b4f3c")
+	)
+	(fp_line
+		(start 5.5 9.5)
+		(end 7 8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "19a583e1-de6a-44f5-bb0a-4504b6705b2b")
+	)
+	(fp_rect
+		(start -7 -10.5)
+		(end 7 9.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "10938c87-d5cb-4985-a636-ba65dd416ff3")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "70a84516-9bf5-40ac-9c68-a5fe6abcba2f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 7 8.5)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "60f4cb6d-21a3-4dd2-9f9a-b8182d868fb0")
+	)
+	(pad "2" smd rect
+		(at 7 7.23)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7af3fa41-309d-4cbe-8d5f-e98c77b1aebf")
+	)
+	(pad "3" smd rect
+		(at 7 5.96)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "79f185d6-9a2e-4528-a41e-4b41fb909c60")
+	)
+	(pad "4" smd rect
+		(at 7 0.39)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cafca8d3-e3e2-4b6e-b2be-847c38204e21")
+	)
+	(pad "5" smd rect
+		(at 7 -0.88)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3534b009-645c-4319-81d2-abbccf66e524")
+	)
+	(pad "6" smd rect
+		(at 7 -2.15)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "38e543de-d96e-48a9-b21e-2b905e38d6f0")
+	)
+	(pad "7" smd rect
+		(at 7 -3.42)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7560556f-17f0-49d0-bd83-47d544a1d264")
+	)
+	(pad "8" smd rect
+		(at 7 -4.69)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d84f1c6f-75af-4589-bee2-d3f1ce2592d1")
+	)
+	(pad "9" smd rect
+		(at 7 -5.96)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a0043c96-3948-4f57-90b9-863ff96755e9")
+	)
+	(pad "10" smd rect
+		(at 7 -7.23)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e13b2c11-0cb5-4634-a864-047686632a50")
+	)
+	(pad "11" smd rect
+		(at 7 -8.5)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7ae8141e-567d-4c37-bcb4-43f2192672cf")
+	)
+	(pad "12" smd rect
+		(at -7 -8.5)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ee3389c5-57c1-4b8d-8b7b-313ba89d9d0d")
+	)
+	(pad "13" smd rect
+		(at -7 -7.23)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f24d3a7e-c47a-4ae5-8350-fa75de431b8e")
+	)
+	(pad "14" smd rect
+		(at -7 -5.96)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4bf93ab6-f00c-44e3-9b06-a697bf7d5494")
+	)
+	(pad "15" smd rect
+		(at -7 -4.69)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b336957d-0097-4ece-b663-f6099e4e9dea")
+	)
+	(pad "16" smd rect
+		(at -7 -3.42)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7bdda912-f019-40e1-b889-89eb52345e0c")
+	)
+	(pad "17" smd rect
+		(at -7 -2.15)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c7e22c6b-993b-459d-a2c7-ea2476727cd5")
+	)
+	(pad "18" smd rect
+		(at -7 -0.88)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e9449a60-b0aa-4927-897c-b835a608b461")
+	)
+	(pad "19" smd rect
+		(at -7 0.39)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e9da80d2-370e-424a-ae52-2d2b3a07ba16")
+	)
+	(pad "20" smd rect
+		(at -7 5.96)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0f5a0ecc-70aa-4c6a-8f76-afad2b9d1dbc")
+	)
+	(pad "21" smd rect
+		(at -7 7.23)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "466e869d-50c7-45fe-beda-9d671d651538")
+	)
+	(pad "22" smd rect
+		(at -7 8.5)
+		(size 1.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cb0e8ea0-c0be-4471-8389-7344f53ce93e")
+	)
+	(zone
+		(layer "F.Cu")
+		(uuid "31656773-46e4-4097-8da2-8ab106f1640b")
+		(name "E22 keep-out")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -5.6 -10.2) (xy 5.6 -10.2) (xy 5.6 9.2) (xy -5.6 9.2)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../lib/IvoireSat_1.3dshapes/E22-400M22S.step"
+		(offset
+			(xyz 0 0.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

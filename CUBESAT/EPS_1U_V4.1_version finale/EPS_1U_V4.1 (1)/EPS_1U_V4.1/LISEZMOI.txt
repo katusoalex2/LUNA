@@ -1,0 +1,71 @@
+EPS 1U - version V4.1 (9 novembre 2026)
+Carte d'alimentation (Electrical Power Subsystem) du CubeSat 1U - INPHB
+=====================================================================================
+
+CONTENU
+-------
+1U_EPS_Design/            projet KiCad 10 (schema, PCB, projet). Ouvrir 1U_EPS_Design.kicad_pro.
+  lib/EPS_1U.*            bibliotheque du projet : symboles, empreintes et modeles 3D.
+                          Le projet s'ouvre sans aucune bibliotheque externe (sym-lib-table / fp-lib-table locales).
+fabrication/gerber/       Gerber 2 couches, percages Excellon (PTH / NPTH separes), plans et rapport de percage.
+fabrication/JLCPCB/       ZIP Gerber + nomenclature (BOM) + fichier de placement (CPL), en .xlsx et .csv.
+fabrication/assemblage/   nomenclature complete, positions KiCad, plans d'assemblage dessus / dessous, schema PDF.
+fabrication/controle/     rapports ERC et DRC, netliste IPC-356, traces cuivre dessus / dessous en PDF.
+fabrication/3D/           modele STEP de la carte equipee et rendus 3D.
+doc/                      disponibilite LCSC / JLCPCB (Excel : stock releve, quantites pour N cartes,
+                          remplacements, liste des modifications).
+PROCEDURE_JLCPCB.txt      commande de la carte et de l'assemblage chez JLCPCB, pas a pas.
+
+CARTE
+-----
+- 80 x 80 mm (contour centre sur les 4 trous M3), 2 couches, 1,6 mm, cuivre 1 oz, plans GND dessus et
+  dessous relies par des vias. Trous M3, connecteur de pile J5, J8 et batteries : positions du PCB 1U
+  d'origine conservees.
+- J1 / J2 (panneaux solaires) : JST PH 2,0 mm vertical B2B-PH-K-S(LF)(SN), C131337, le meme connecteur
+  que la carte EPS 3U (broche 1 = +, broche 2 = -).
+- Pistes : puissance 0,8 mm (batterie, solaire, 5 V, convertisseur), USB 0,5 mm, signaux 0,25 mm ;
+  isolation 0,2 mm ; vias 0,6 / 0,3 mm et 0,8 / 0,4 mm (puissance) ; texte serigraphie >= 0,8 mm.
+- Deux batteries 18650 (supports Keystone 1043) sous la carte. Toutes les pieces traversantes sont
+  hors de l'emprise des supports (bandes haute et basse de la carte).
+- Origine des percages et du placement : coin inferieur gauche du contour.
+
+MODIFICATIONS V4.0 -> V4.1
+--------------------------
+Composants (disponibilite chez LCSC / JLCPCB) :
+- IC2 DW06D en rupture (FM C82123 et GOODWORK C22399520) -> DW01A (IC2, C351410) + FS8205A (Q1, C2830320).
+  Le DW06D est un DW01 et un double MOSFET 8205 dans un meme boitier : meme fonction, meme reseau
+  R19 1k / C17 100 nF / R20 1k. Seuils du DW01A : surcharge 4,3 V, decharge profonde 2,4 V,
+  surintensite 150 mV (environ 3 A avec le FS8205A).
+- R21 73,2k YAGEO en rupture -> UNI-ROYAL 0805W8D7322T5E (C422816, 0,5 %).
+- C14 / C18 / C19 22 uF 25 V en rupture -> 22 uF 16 V CL21A226MOQNNNE (C98190).
+Corrections du schema :
+- D11 / D13 (CHRG / STDBY du TP4056, sorties a drain ouvert) etaient montees a l'envers et ne pouvaient
+  jamais s'allumer : anode cote resistance R16 / R15, cathode cote broche du TP4056.
+- L2 4,7 uH : boitier 0603 remplace par une self de puissance FXL0630-4R7-M (6 A, Isat 9 A).
+- R14 0,4 ohm en 1206 (0,25 W) ; R5 "5,1k" -> "5.1k" ; couleurs des LED D3 jaune (solaire),
+  D10 verte (5 V), D12 bleue (USB).
+- Champs MPN / Manufacturer / LCSC Part # sur toutes les pieces ; H1-H4 et TP1-TP3 hors nomenclature.
+PCB : placement et routage complets, plans de masse, serigraphie (brochage de J5, polarite des
+batteries, contacts de S1 / S4, nom et revision).
+
+VERIFICATIONS
+-------------
+ERC : 0 erreur, 0 avertissement.  DRC : 0 erreur, 0 avertissement, 0 connexion manquante,
+0 ecart schema / PCB (parite).  Rapports dans fabrication/controle/.
+
+POINTS D'ATTENTION
+------------------
+1. Supports de batterie BT1 / BT2 (Keystone 1043) : non vendus par LCSC, donc absents des fichiers
+   JLCPCB. Les acheter (Mouser, Digi-Key...) et les souder a la main sous la carte
+   (+ a droite, - a gauche, vu de dessus ; reperes "+" et "-" en serigraphie dessous).
+2. Interrupteurs S1 et S4 : la serigraphie indique les contacts (S4 : 1-2 = OFF ; S1 : 1-2 solaire,
+   2-3 USB). Les reperes de la V4.0 (ON / OFF pres de S4, Solar / USB pres de S1) ne peuvent pas etre
+   justes tous les deux avec un meme modele d'interrupteur : verifier au multimetre quelle position du
+   curseur ferme 1-2 avant de marquer le boitier.
+3. S4 (ou J9 ferme) met la broche EN du MT3608 a 0 : le convertisseur s'arrete mais la batterie reste
+   reliee au rail de sortie par L2 et D14 (environ VBAT - 0,4 V). Ce n'est pas une coupure totale
+   (comportement de la V4.0, non modifie). Si une coupure complete est exigee avant deploiement,
+   il faut ajouter un interrupteur de charge en serie.
+4. Apercu de rotation JLCPCB : verifier en particulier U6 (ESOP-8), D1 / D2, D4, D14 et les LED.
+5. Stock releve les 8 et 9 novembre 2026 : le revoir au moment de la commande
+   (S1 / S4 C319013 : 195 pieces seulement).

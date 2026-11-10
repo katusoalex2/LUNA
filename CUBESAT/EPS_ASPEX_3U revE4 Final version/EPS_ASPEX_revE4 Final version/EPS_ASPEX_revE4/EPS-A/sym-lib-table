@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "ASPEX_EPS")(type "KiCad")(uri "${KIPRJMOD}/../lib/ASPEX_EPS.kicad_sym")(options "")(descr "Bibliotheque projet EPS ASPEX"))
+)

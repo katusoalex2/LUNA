@@ -1,0 +1,674 @@
+Info: Traitement du symbole "C1:Capacitor_SMD:C_0603_1608Metric".
+Info: Traitement du symbole "C15:Capacitor_SMD:C_0603_1608Metric".
+Info: Traitement du symbole "J5:Connector_Coaxial:SMA_Amphenol_132289_EdgeMount".
+Info: Traitement du symbole "J1:Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal".
+Info: Traitement du symbole "C6:Capacitor_SMD:C_0805_2012Metric".
+Info: Traitement du symbole "C5:Capacitor_SMD:C_0603_1608Metric".
+Info: Traitement du symbole "C7:Capacitor_SMD:C_0805_2012Metric".
+Info: Traitement du symbole "C4:Capacitor_SMD:C_0603_1608Metric".
+Info: Traitement du symbole "C10:Capacitor_SMD:C_0603_1608Metric".
+Info: Traitement du symbole "J4:Connector_PinHeader_2.00mm:PinHeader_2x20_P2.00mm_Vertical_SMD".
+Info: Traitement du symbole "C3:Capacitor_SMD:C_0603_1608Metric".
+Info: Traitement du symbole "C8:Capacitor_SMD:C_0805_2012Metric".
+Info: Traitement du symbole "J3:Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5".
+Info: Traitement du symbole "J2:Connector:Tag-Connect_TC2030-IDC-FP_2x03_P1.27mm_Vertical".
+Info: Traitement du symbole "C2:Capacitor_SMD:C_0603_1608Metric".
+Info: Traitement du symbole "C16:Capacitor_SMD:C_0603_1608Metric".
+Info: Traitement du symbole "C9:Capacitor_SMD:C_0603_1608Metric".
+Info: Traitement du symbole "R1:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R2:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R3:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R4:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R5:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R6:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R7:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R8:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R9:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R10:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R11:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "SW1:Button_Switch_SMD:SW_SPST_TL3305A".
+Info: Traitement du symbole "U1:Package_QFP:LQFP-64_10x10mm_P0.5mm".
+Info: Traitement du symbole "U2:easyeda2kicad:SENSORM-TH_L35.7-W3.9-OV2640".
+Info: Traitement du symbole "U3:easyeda2kicad:WIRELM-SMD_E22-400M22S".
+Info: Traitement du symbole "Y1:Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm".
+Mise à jour C2 association de symbole de  à /6eb814cf-015a-4f56-8c13-101df360b5df.
+Mise a Jour des Champs de C2.
+Mis à jour C2 nom de feuille en /.
+Mis à jour C2 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte C2 mis à jour en 'C_*'.
+Connecter C2 pin 2 à GND.
+Connecter C2 pin 1 à +3.3V.
+Métadonnées de l'unité C2 mises à jour.
+Ajouté C3 (empreinte 'Capacitor_SMD:C_0603_1608Metric').
+Change la référence schématique de REF** en C3.
+Modifie valeur C3 de C_0603_1608Metric en 100nF.
+Mise à jour C3 association de symbole de  à /77810045-37c7-42b8-a824-a08626bc39b2.
+Mise a Jour des Champs de C3.
+Mis à jour C3 nom de feuille en /.
+Mis à jour C3 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte C3 mis à jour en 'C_*'.
+Connecter C3 pin 1 à +3.3V.
+Connecter C3 pin 2 à GND.
+Métadonnées de l'unité C3 mises à jour.
+Ajouté C4 (empreinte 'Capacitor_SMD:C_0603_1608Metric').
+Change la référence schématique de REF** en C4.
+Modifie valeur C4 de C_0603_1608Metric en 100nF.
+Mise à jour C4 association de symbole de  à /280471f3-1765-4d15-a32f-fe8d115bd2aa.
+Mise a Jour des Champs de C4.
+Mis à jour C4 nom de feuille en /.
+Mis à jour C4 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte C4 mis à jour en 'C_*'.
+Connecter C4 pin 1 à +3.3V.
+Connecter C4 pin 2 à GND.
+Métadonnées de l'unité C4 mises à jour.
+Ajouté C5 (empreinte 'Capacitor_SMD:C_0603_1608Metric').
+Change la référence schématique de REF** en C5.
+Modifie valeur C5 de C_0603_1608Metric en 1uF.
+Mise à jour C5 association de symbole de  à /4bfcfb57-5dc3-45a4-a434-2141be0f607e.
+Mise a Jour des Champs de C5.
+Mis à jour C5 nom de feuille en /.
+Mis à jour C5 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte C5 mis à jour en 'C_*'.
+Connecter C5 pin 1 à +3.3V.
+Connecter C5 pin 2 à GND.
+Métadonnées de l'unité C5 mises à jour.
+Ajouté C6 (empreinte 'Capacitor_SMD:C_0805_2012Metric').
+Change la référence schématique de REF** en C6.
+Modifie valeur C6 de C_0805_2012Metric en 4.7uF.
+Mise à jour C6 association de symbole de  à /0ce7ca63-697e-4a9f-be00-55160fa8e239.
+Mise a Jour des Champs de C6.
+Mis à jour C6 nom de feuille en /.
+Mis à jour C6 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte C6 mis à jour en 'C_*'.
+Connecter C6 pin 1 à +3.3V.
+Connecter C6 pin 2 à GND.
+Métadonnées de l'unité C6 mises à jour.
+Ajouté C7 (empreinte 'Capacitor_SMD:C_0805_2012Metric').
+Change la référence schématique de REF** en C7.
+Modifie valeur C7 de C_0805_2012Metric en 18pF.
+Mise à jour C7 association de symbole de  à /b1a1b0db-6a1b-44b4-bd26-d85ea246aeb7.
+Mise a Jour des Champs de C7.
+Mis à jour C7 nom de feuille en /.
+Mis à jour C7 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte C7 mis à jour en 'C_*'.
+Connecter C7 pin 1 à GND.
+Ajout net Net-(U1-PH0).
+Connecter C7 pin 2 à Net-(U1-PH0).
+Métadonnées de l'unité C7 mises à jour.
+Ajouté C8 (empreinte 'Capacitor_SMD:C_0805_2012Metric').
+Change la référence schématique de REF** en C8.
+Modifie valeur C8 de C_0805_2012Metric en 18pF.
+Mise à jour C8 association de symbole de  à /eaf94831-3892-401f-b931-88f1f07760bf.
+Mise a Jour des Champs de C8.
+Mis à jour C8 nom de feuille en /.
+Mis à jour C8 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte C8 mis à jour en 'C_*'.
+Ajout net Net-(U1-PH1).
+Connecter C8 pin 1 à Net-(U1-PH1).
+Connecter C8 pin 2 à GND.
+Métadonnées de l'unité C8 mises à jour.
+Ajouté C9 (empreinte 'Capacitor_SMD:C_0603_1608Metric').
+Change la référence schématique de REF** en C9.
+Modifie valeur C9 de C_0603_1608Metric en 100nF.
+Mise à jour C9 association de symbole de  à /afc74115-6017-482a-84c8-3141d0d79a3d.
+Mise a Jour des Champs de C9.
+Mis à jour C9 nom de feuille en /.
+Mis à jour C9 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte C9 mis à jour en 'C_*'.
+Connecter C9 pin 1 à GND.
+Connecter C9 pin 2 à +3.3V.
+Métadonnées de l'unité C9 mises à jour.
+Ajouté C10 (empreinte 'Capacitor_SMD:C_0603_1608Metric').
+Change la référence schématique de REF** en C10.
+Modifie valeur C10 de C_0603_1608Metric en 100nF.
+Mise à jour C10 association de symbole de  à /b49def14-f87c-4691-983d-a584e6faef7d.
+Mise a Jour des Champs de C10.
+Mis à jour C10 nom de feuille en /.
+Mis à jour C10 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte C10 mis à jour en 'C_*'.
+Connecter C10 pin 1 à +3.3V.
+Connecter C10 pin 2 à GND.
+Métadonnées de l'unité C10 mises à jour.
+Ajouté C15 (empreinte 'Capacitor_SMD:C_0603_1608Metric').
+Change la référence schématique de REF** en C15.
+Modifie valeur C15 de C_0603_1608Metric en 100nF.
+Mise à jour C15 association de symbole de  à /e0aa3b71-88f3-4b05-a31b-0d4d4e494f76.
+Mise a Jour des Champs de C15.
+Mis à jour C15 nom de feuille en /.
+Mis à jour C15 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte C15 mis à jour en 'C_*'.
+Connecter C15 pin 2 à +3.3V.
+Connecter C15 pin 1 à GND.
+Métadonnées de l'unité C15 mises à jour.
+Ajouté C16 (empreinte 'Capacitor_SMD:C_0603_1608Metric').
+Change la référence schématique de REF** en C16.
+Modifie valeur C16 de C_0603_1608Metric en 1uF.
+Mise à jour C16 association de symbole de  à /960d472b-058d-49ad-8628-460bb48ff7ce.
+Mise a Jour des Champs de C16.
+Mis à jour C16 nom de feuille en /.
+Mis à jour C16 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte C16 mis à jour en 'C_*'.
+Connecter C16 pin 2 à +3.3V.
+Connecter C16 pin 1 à GND.
+Métadonnées de l'unité C16 mises à jour.
+Ajouté J1 (empreinte 'Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal').
+Change la référence schématique de REF** en J1.
+Modifie valeur J1 de USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal en USB_C_Receptacle_USB2.0_16P.
+Mise à jour J1 association de symbole de  à /84b7b8e7-1b6c-4930-be07-e0b2bfc955be.
+Mise a Jour des Champs de J1.
+Mis à jour J1 nom de feuille en /.
+Mis à jour J1 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte J1 mis à jour en 'USB*C*Receptacle*'.
+Ajout net unconnected-(J1-GND-PadA1).
+Connecter J1 pin B1 à unconnected-(J1-GND-PadA1).
+Ajout net unconnected-(J1-SHIELD-PadSH).
+Connecter J1 pin SH à unconnected-(J1-SHIELD-PadSH).
+Ajout net /USB_VBUS.
+Connecter J1 pin A4 à /USB_VBUS.
+Ajout net /USB_DM.
+Connecter J1 pin A7 à /USB_DM.
+Connecter J1 pin B4 à /USB_VBUS.
+Ajout net unconnected-(J1-D--PadB7).
+Connecter J1 pin B7 à unconnected-(J1-D--PadB7).
+Ajout net unconnected-(J1-SHIELD-PadSH)_1.
+Connecter J1 pin SH à unconnected-(J1-SHIELD-PadSH)_1.
+Ajout net unconnected-(J1-GND-PadA1)_1.
+Connecter J1 pin B12 à unconnected-(J1-GND-PadA1)_1.
+Ajout net unconnected-(J1-SBU2-PadB8).
+Connecter J1 pin B8 à unconnected-(J1-SBU2-PadB8).
+Connecter J1 pin A9 à /USB_VBUS.
+Connecter J1 pin B9 à /USB_VBUS.
+Ajout net unconnected-(J1-SHIELD-PadSH)_2.
+Connecter J1 pin SH à unconnected-(J1-SHIELD-PadSH)_2.
+Ajout net unconnected-(J1-SBU1-PadA8).
+Connecter J1 pin A8 à unconnected-(J1-SBU1-PadA8).
+Ajout net Net-(J1-CC1).
+Connecter J1 pin A5 à Net-(J1-CC1).
+Ajout net unconnected-(J1-GND-PadA1)_2.
+Connecter J1 pin A1 à unconnected-(J1-GND-PadA1)_2.
+Ajout net unconnected-(J1-D+-PadB6).
+Connecter J1 pin B6 à unconnected-(J1-D+-PadB6).
+Ajout net unconnected-(J1-GND-PadA1)_3.
+Connecter J1 pin A12 à unconnected-(J1-GND-PadA1)_3.
+Ajout net Net-(J1-CC2).
+Connecter J1 pin B5 à Net-(J1-CC2).
+Ajout net /USB_DP.
+Connecter J1 pin A6 à /USB_DP.
+Ajout net unconnected-(J1-SHIELD-PadSH)_3.
+Connecter J1 pin SH à unconnected-(J1-SHIELD-PadSH)_3.
+Métadonnées de l'unité J1 mises à jour.
+Ajouté J2 (empreinte 'Connector:Tag-Connect_TC2030-IDC-FP_2x03_P1.27mm_Vertical').
+Change la référence schématique de REF** en J2.
+Modifie valeur J2 de Tag-Connect_TC2030-IDC-FP_2x03_P1.27mm_Vertical en Conn_ARM_SWD_TagConnect_TC2030.
+Mise à jour J2 association de symbole de  à /d0824c26-7052-42b0-bc80-b31a6868b89d.
+Mise a Jour des Champs de J2.
+Mis à jour J2 nom de feuille en /.
+Mis à jour J2 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte J2 mis à jour en '*TC2030*'.
+Suppression J2 attribut de fabrication 'exclure des fichiers de position'.
+Connecter J2 pin 1 à +3.3V.
+Connecter J2 pin 5 à GND.
+Ajout net /SWDIO.
+Connecter J2 pin 2 à /SWDIO.
+Ajout net /SWCLK.
+Connecter J2 pin 4 à /SWCLK.
+Ajout net unconnected-(J2-SWO-Pad6).
+Connecter J2 pin 6 à unconnected-(J2-SWO-Pad6).
+Ajout net /NRST.
+Connecter J2 pin 3 à /NRST.
+Métadonnées de l'unité J2 mises à jour.
+Ajouté J3 (empreinte 'Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5').
+Change la référence schématique de REF** en J3.
+Modifie valeur J3 de microSD_HC_Hirose_DM3AT-SF-PEJM5 en Micro_SD_Card_Det_Hirose_DM3AT.
+Mise à jour J3 association de symbole de  à /c02eab8c-a1a4-49ec-8eb5-b694640aa99f.
+Mise a Jour des Champs de J3.
+Mis à jour J3 nom de feuille en /.
+Mis à jour J3 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte J3 mis à jour en 'microSD*'.
+Ajout net unconnected-(J3-DET_B-Pad9).
+Connecter J3 pin 9 à unconnected-(J3-DET_B-Pad9).
+Ajout net /SD_D3.
+Connecter J3 pin 2 à /SD_D3.
+Connecter J3 pin 6 à GND.
+Ajout net unconnected-(J3-SHIELD-PadSH).
+Connecter J3 pin SH à unconnected-(J3-SHIELD-PadSH).
+Ajout net unconnected-(J3-SHIELD-PadSH)_1.
+Connecter J3 pin SH à unconnected-(J3-SHIELD-PadSH)_1.
+Ajout net unconnected-(J3-SHIELD-PadSH)_2.
+Connecter J3 pin SH à unconnected-(J3-SHIELD-PadSH)_2.
+Ajout net /SD_D1.
+Connecter J3 pin 8 à /SD_D1.
+Ajout net unconnected-(J3-DET_A-Pad10).
+Connecter J3 pin 10 à unconnected-(J3-DET_A-Pad10).
+Ajout net unconnected-(J3-SHIELD-PadSH)_3.
+Connecter J3 pin SH à unconnected-(J3-SHIELD-PadSH)_3.
+Ajout net /SD_D0.
+Connecter J3 pin 7 à /SD_D0.
+Ajout net /SD_CMD.
+Connecter J3 pin 3 à /SD_CMD.
+Ajout net /SD_D2.
+Connecter J3 pin 1 à /SD_D2.
+Ajout net /SD_CLK.
+Connecter J3 pin 5 à /SD_CLK.
+Connecter J3 pin 4 à +3.3V.
+Métadonnées de l'unité J3 mises à jour.
+Ajouté J4 (empreinte 'Connector_PinHeader_2.00mm:PinHeader_2x20_P2.00mm_Vertical_SMD').
+Change la référence schématique de REF** en J4.
+Modifie valeur J4 de PinHeader_2x20_P2.00mm_Vertical_SMD en Conn_02x20_Odd_Even.
+Mise à jour J4 association de symbole de  à /e55d1c05-6106-4ee2-bdd7-f7c09769815e.
+Mise a Jour des Champs de J4.
+Mis à jour J4 nom de feuille en /.
+Mis à jour J4 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte J4 mis à jour en 'Connector*:*_2x??_*'.
+Connecter J4 pin 39 à +3.3V.
+Ajout net /RESERVED1.
+Connecter J4 pin 38 à /RESERVED1.
+Connecter J4 pin 8 à GND.
+Connecter J4 pin 24 à /RESERVED1.
+Ajout net /ADCS_INT.
+Connecter J4 pin 12 à /ADCS_INT.
+Connecter J4 pin 34 à GND.
+Connecter J4 pin 31 à +3.3V.
+Connecter J4 pin 22 à GND.
+Connecter J4 pin 28 à /RESERVED1.
+Connecter J4 pin 32 à GND.
+Ajout net /PAY_SCL.
+Connecter J4 pin 15 à /PAY_SCL.
+Ajout net /PAY_GPIO2.
+Connecter J4 pin 23 à /PAY_GPIO2.
+Connecter J4 pin 14 à GND.
+Connecter J4 pin 36 à GND.
+Connecter J4 pin 26 à GND.
+Ajout net /UART_RX.
+Connecter J4 pin 20 à /UART_RX.
+Connecter J4 pin 2 à GND.
+Ajout net /PAY_SDA.
+Connecter J4 pin 16 à /PAY_SDA.
+Ajout net /PAY_INT.
+Connecter J4 pin 17 à /PAY_INT.
+Ajout net /EPS_INT.
+Connecter J4 pin 5 à /EPS_INT.
+Connecter J4 pin 33 à +3.3V.
+Ajout net /ADCS_MISO.
+Connecter J4 pin 9 à /ADCS_MISO.
+Ajout net /ADCS_CS.
+Connecter J4 pin 11 à /ADCS_CS.
+Connecter J4 pin 40 à GND.
+Ajout net /ADCS_SCK.
+Connecter J4 pin 7 à /ADCS_SCK.
+Connecter J4 pin 35 à +3.3V.
+Connecter J4 pin 30 à GND.
+Connecter J4 pin 37 à /RESERVED1.
+Ajout net /EPS_SDA.
+Connecter J4 pin 4 à /EPS_SDA.
+Ajout net /UART_TX.
+Connecter J4 pin 19 à /UART_TX.
+Ajout net /EPS_FAULT.
+Connecter J4 pin 6 à /EPS_FAULT.
+Connecter J4 pin 27 à /RESERVED1.
+Ajout net /ADCS_RESET.
+Connecter J4 pin 13 à /ADCS_RESET.
+Ajout net /PAY_RESET.
+Connecter J4 pin 18 à /PAY_RESET.
+Ajout net /PAY_GPIO1.
+Connecter J4 pin 21 à /PAY_GPIO1.
+Ajout net /ADCS_MOSI.
+Connecter J4 pin 10 à /ADCS_MOSI.
+Connecter J4 pin 25 à /RESERVED1.
+Connecter J4 pin 29 à +3.3V.
+Ajout net /EPS_SCL.
+Connecter J4 pin 3 à /EPS_SCL.
+Connecter J4 pin 1 à +3.3V.
+Métadonnées de l'unité J4 mises à jour.
+Ajouté J5 (empreinte 'Connector_Coaxial:SMA_Amphenol_132289_EdgeMount').
+Change la référence schématique de REF** en J5.
+Modifie valeur J5 de SMA_Amphenol_132289_EdgeMount en ANTENNA.
+Mise à jour J5 association de symbole de  à /11ad787d-050f-450d-83c9-37f231a1cef6.
+Mise a Jour des Champs de J5.
+Mis à jour J5 nom de feuille en /.
+Mis à jour J5 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte J5 mis à jour en '*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*'.
+Connecter J5 pin 2 à GND.
+Ajout net /ANT.
+Connecter J5 pin 1 à /ANT.
+Connecter J5 pin 2 à GND.
+Connecter J5 pin 2 à GND.
+Connecter J5 pin 2 à GND.
+Métadonnées de l'unité J5 mises à jour.
+Ajouté C1 (empreinte 'Capacitor_SMD:C_0603_1608Metric').
+Ajouté R1 (empreinte 'Resistor_SMD:R_0603_1608Metric').
+Change la référence schématique de REF** en R1.
+Modifie valeur R1 de R_0603_1608Metric en 10 kohm.
+Mise à jour R1 association de symbole de  à /35622ba5-5e4d-42c6-9ec9-3246b8135355.
+Mise a Jour des Champs de R1.
+Mis à jour R1 nom de feuille en /.
+Mis à jour R1 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte R1 mis à jour en 'R_*'.
+Ajout net Net-(U1-NRST).
+Connecter R1 pin 2 à Net-(U1-NRST).
+Connecter R1 pin 1 à +3.3V.
+Métadonnées de l'unité R1 mises à jour.
+Change la référence schématique de REF** en C1.
+Ajouté R2 (empreinte 'Resistor_SMD:R_0603_1608Metric').
+Change la référence schématique de REF** en R2.
+Modifie valeur R2 de R_0603_1608Metric en 5.5 Kohm.
+Mise à jour R2 association de symbole de  à /52570cfc-9211-44d7-8025-b35cc47387dd.
+Mise a Jour des Champs de R2.
+Mis à jour R2 nom de feuille en /.
+Mis à jour R2 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte R2 mis à jour en 'R_*'.
+Connecter R2 pin 2 à GND.
+Connecter R2 pin 1 à Net-(J1-CC1).
+Métadonnées de l'unité R2 mises à jour.
+Modifie valeur C1 de C_0603_1608Metric en 100 nF.
+Ajouté R3 (empreinte 'Resistor_SMD:R_0603_1608Metric').
+Change la référence schématique de REF** en R3.
+Modifie valeur R3 de R_0603_1608Metric en 5.5 Kohm.
+Mise à jour R3 association de symbole de  à /bd23c7e9-fac9-4b8c-b4c9-b7fcc1139c03.
+Mise a Jour des Champs de R3.
+Mis à jour R3 nom de feuille en /.
+Mis à jour R3 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte R3 mis à jour en 'R_*'.
+Connecter R3 pin 2 à GND.
+Connecter R3 pin 1 à Net-(J1-CC2).
+Métadonnées de l'unité R3 mises à jour.
+Mise à jour C1 association de symbole de  à /44dbdf43-dde9-418e-8da4-79acebd8cff3.
+Ajouté R4 (empreinte 'Resistor_SMD:R_0603_1608Metric').
+Change la référence schématique de REF** en R4.
+Modifie valeur R4 de R_0603_1608Metric en 33 Kohm.
+Mise à jour R4 association de symbole de  à /04d634fe-7fef-41be-989f-42a6e6c55934.
+Mise a Jour des Champs de R4.
+Mis à jour R4 nom de feuille en /.
+Mis à jour R4 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte R4 mis à jour en 'R_*'.
+Connecter R4 pin 1 à /USB_VBUS.
+Ajout net /USB_SENS.
+Connecter R4 pin 2 à /USB_SENS.
+Métadonnées de l'unité R4 mises à jour.
+Mise a Jour des Champs de C1.
+Ajouté R5 (empreinte 'Resistor_SMD:R_0603_1608Metric').
+Change la référence schématique de REF** en R5.
+Modifie valeur R5 de R_0603_1608Metric en 33 K ohm.
+Mise à jour R5 association de symbole de  à /d2c9adce-5761-4f9c-a768-30a5513a9fdf.
+Mise a Jour des Champs de R5.
+Mis à jour R5 nom de feuille en /.
+Mis à jour R5 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte R5 mis à jour en 'R_*'.
+Connecter R5 pin 2 à GND.
+Connecter R5 pin 1 à /USB_SENS.
+Métadonnées de l'unité R5 mises à jour.
+Mis à jour C1 nom de feuille en /.
+Ajouté R6 (empreinte 'Resistor_SMD:R_0603_1608Metric').
+Change la référence schématique de REF** en R6.
+Modifie valeur R6 de R_0603_1608Metric en 82 Kohm.
+Mise à jour R6 association de symbole de  à /15cfea2c-e81b-49c7-b689-7cabad20c588.
+Mise a Jour des Champs de R6.
+Mis à jour R6 nom de feuille en /.
+Mis à jour R6 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte R6 mis à jour en 'R_*'.
+Connecter R6 pin 1 à GND.
+Connecter R6 pin 2 à /USB_SENS.
+Métadonnées de l'unité R6 mises à jour.
+Mis à jour C1 fichier de feuille en PCB-1U.kicad_sch.
+Ajouté R7 (empreinte 'Resistor_SMD:R_0603_1608Metric').
+Change la référence schématique de REF** en R7.
+Modifie valeur R7 de R_0603_1608Metric en 10K.
+Mise à jour R7 association de symbole de  à /5738649f-25a5-4b77-974a-49949e41681f.
+Mise a Jour des Champs de R7.
+Mis à jour R7 nom de feuille en /.
+Mis à jour R7 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte R7 mis à jour en 'R_*'.
+Connecter R7 pin 2 à /SD_D3.
+Connecter R7 pin 1 à +3.3V.
+Métadonnées de l'unité R7 mises à jour.
+Filtres d'empreinte C1 mis à jour en 'C_*'.
+Ajouté R8 (empreinte 'Resistor_SMD:R_0603_1608Metric').
+Change la référence schématique de REF** en R8.
+Modifie valeur R8 de R_0603_1608Metric en 10K.
+Mise à jour R8 association de symbole de  à /31601398-d54e-45c5-8f64-15bd9a4bf4b2.
+Mise a Jour des Champs de R8.
+Mis à jour R8 nom de feuille en /.
+Mis à jour R8 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte R8 mis à jour en 'R_*'.
+Connecter R8 pin 2 à /SD_D1.
+Connecter R8 pin 1 à +3.3V.
+Métadonnées de l'unité R8 mises à jour.
+Ajout net GND.
+Ajouté R9 (empreinte 'Resistor_SMD:R_0603_1608Metric').
+Change la référence schématique de REF** en R9.
+Modifie valeur R9 de R_0603_1608Metric en 10K.
+Mise à jour R9 association de symbole de  à /3c9fbfd8-63d1-41dc-aeba-d4584a884dca.
+Mise a Jour des Champs de R9.
+Mis à jour R9 nom de feuille en /.
+Mis à jour R9 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte R9 mis à jour en 'R_*'.
+Connecter R9 pin 2 à /SD_D2.
+Connecter R9 pin 1 à +3.3V.
+Métadonnées de l'unité R9 mises à jour.
+Connecter C1 pin 2 à GND.
+Ajouté R10 (empreinte 'Resistor_SMD:R_0603_1608Metric').
+Change la référence schématique de REF** en R10.
+Modifie valeur R10 de R_0603_1608Metric en 10K.
+Mise à jour R10 association de symbole de  à /dddc8a0c-b419-48c0-96b7-b210cb5ff413.
+Mise a Jour des Champs de R10.
+Mis à jour R10 nom de feuille en /.
+Mis à jour R10 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte R10 mis à jour en 'R_*'.
+Connecter R10 pin 2 à /SD_D0.
+Connecter R10 pin 1 à +3.3V.
+Métadonnées de l'unité R10 mises à jour.
+Ajout net +3.3V.
+Ajouté R11 (empreinte 'Resistor_SMD:R_0603_1608Metric').
+Change la référence schématique de REF** en R11.
+Modifie valeur R11 de R_0603_1608Metric en 10 K.
+Mise à jour R11 association de symbole de  à /66f365c4-39db-44d2-9b30-3088125fc05f.
+Mise a Jour des Champs de R11.
+Mis à jour R11 nom de feuille en /.
+Mis à jour R11 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte R11 mis à jour en 'R_*'.
+Connecter R11 pin 2 à /SD_CMD.
+Connecter R11 pin 1 à +3.3V.
+Métadonnées de l'unité R11 mises à jour.
+Connecter C1 pin 1 à +3.3V.
+Ajouté SW1 (empreinte 'Button_Switch_SMD:SW_SPST_TL3305A').
+Change la référence schématique de REF** en SW1.
+Modifie valeur SW1 de SW_SPST_TL3305A en SW_Push.
+Mise à jour SW1 association de symbole de  à /12295ca1-e243-4860-8830-e324154cd739.
+Mise a Jour des Champs de SW1.
+Mis à jour SW1 nom de feuille en /.
+Mis à jour SW1 fichier de feuille en PCB-1U.kicad_sch.
+Connecter SW1 pin 1 à GND.
+Connecter SW1 pin 2 à Net-(U1-NRST).
+Connecter SW1 pin 2 à Net-(U1-NRST).
+Connecter SW1 pin 1 à GND.
+Métadonnées de l'unité SW1 mises à jour.
+Métadonnées de l'unité C1 mises à jour.
+Ajouté U1 (empreinte 'Package_QFP:LQFP-64_10x10mm_P0.5mm').
+Change la référence schématique de REF** en U1.
+Modifie valeur U1 de LQFP-64_10x10mm_P0.5mm en STM32L452RETx.
+Mise à jour U1 association de symbole de  à /5d7a9319-87ff-4bcb-aaac-5dfa4eb0e0fc.
+Mise a Jour des Champs de U1.
+Mis à jour U1 nom de feuille en /.
+Mis à jour U1 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte U1 mis à jour en 'LQFP*10x10mm*P0.5mm*'.
+Connecter U1 pin 17 à /UART_RX.
+Connecter U1 pin 5 à Net-(U1-PH0).
+Ajout net /E22_NRST.
+Connecter U1 pin 37 à /E22_NRST.
+Ajout net /CAM_INT.
+Connecter U1 pin 2 à /CAM_INT.
+Connecter U1 pin 64 à +3.3V.
+Connecter U1 pin 31 à GND.
+Connecter U1 pin 51 à /SD_D2.
+Connecter U1 pin 45 à /USB_DP.
+Ajout net /CAM_RESET.
+Connecter U1 pin 15 à /CAM_RESET.
+Connecter U1 pin 48 à +3.3V.
+Connecter U1 pin 29 à /PAY_SCL.
+Connecter U1 pin 19 à +3.3V.
+Ajout net unconnected-(U1-PC15-Pad4).
+Connecter U1 pin 4 à unconnected-(U1-PC15-Pad4).
+Connecter U1 pin 41 à /PAY_INT.
+Connecter U1 pin 9 à /ADCS_RESET.
+Connecter U1 pin 6 à Net-(U1-PH1).
+Ajout net /E22_MISO.
+Connecter U1 pin 35 à /E22_MISO.
+Connecter U1 pin 8 à /ADCS_INT.
+Connecter U1 pin 20 à /ADCS_CS.
+Connecter U1 pin 49 à /SWCLK.
+Connecter U1 pin 22 à /ADCS_MISO.
+Connecter U1 pin 43 à /PAY_RESET.
+Ajout net /E22_MOSI.
+Connecter U1 pin 36 à /E22_MOSI.
+Ajout net /CAM_SCK.
+Connecter U1 pin 55 à /CAM_SCK.
+Ajout net /CAM_CS.
+Connecter U1 pin 50 à /CAM_CS.
+Ajout net /E22_SCK.
+Connecter U1 pin 34 à /E22_SCK.
+Ajout net /CAM_MISO.
+Connecter U1 pin 56 à /CAM_MISO.
+Connecter U1 pin 18 à GND.
+Connecter U1 pin 42 à /USB_SENS.
+Connecter U1 pin 52 à /SD_D3.
+Connecter U1 pin 27 à /PAY_GPIO2.
+Ajout net unconnected-(U1-VDDA-Pad13).
+Connecter U1 pin 13 à unconnected-(U1-VDDA-Pad13).
+Connecter U1 pin 23 à /ADCS_MOSI.
+Ajout net /E22_DIO1.
+Connecter U1 pin 11 à /E22_DIO1.
+Connecter U1 pin 53 à /SD_CLK.
+Ajout net /E22_TXEN.
+Connecter U1 pin 38 à /E22_TXEN.
+Connecter U1 pin 26 à /PAY_GPIO1.
+Ajout net /E22_DIO3.
+Connecter U1 pin 25 à /E22_DIO3.
+Connecter U1 pin 7 à Net-(U1-NRST).
+Connecter U1 pin 30 à /PAY_SDA.
+Ajout net unconnected-(U1-PD2-Pad54).
+Connecter U1 pin 54 à unconnected-(U1-PD2-Pad54).
+Connecter U1 pin 47 à GND.
+Connecter U1 pin 63 à GND.
+Connecter U1 pin 59 à /EPS_SDA.
+Ajout net unconnected-(U1-VBAT-Pad1).
+Connecter U1 pin 1 à unconnected-(U1-VBAT-Pad1).
+Ajout net unconnected-(U1-PC14-Pad3).
+Connecter U1 pin 3 à unconnected-(U1-PC14-Pad3).
+Connecter U1 pin 44 à /USB_DM.
+Connecter U1 pin 62 à +3.3V.
+Ajout net /E22_BUSY.
+Connecter U1 pin 10 à /E22_BUSY.
+Ajout net /SD_DO.
+Connecter U1 pin 39 à /SD_DO.
+Connecter U1 pin 28 à /SD_CMD.
+Connecter U1 pin 21 à /ADCS_SCK.
+Connecter U1 pin 16 à /UART_TX.
+Connecter U1 pin 40 à /SD_D1.
+Ajout net /CAM_MOSI.
+Connecter U1 pin 57 à /CAM_MOSI.
+Ajout net unconnected-(U1-VSSA-Pad12).
+Connecter U1 pin 12 à unconnected-(U1-VSSA-Pad12).
+Connecter U1 pin 61 à GND.
+Connecter U1 pin 46 à /SWDIO.
+Ajout net /E22_DIO2.
+Connecter U1 pin 24 à /E22_DIO2.
+Ajout net /E22_NSS.
+Connecter U1 pin 33 à /E22_NSS.
+Ajout net unconnected-(U1-PH3-Pad60).
+Connecter U1 pin 60 à unconnected-(U1-PH3-Pad60).
+Connecter U1 pin 58 à /EPS_SCL.
+Ajout net /E22_RXEN.
+Connecter U1 pin 14 à /E22_RXEN.
+Connecter U1 pin 32 à +3.3V.
+Métadonnées de l'unité U1 mises à jour.
+Ajouté C2 (empreinte 'Capacitor_SMD:C_0603_1608Metric').
+Ajouté U2 (empreinte 'easyeda2kicad:SENSORM-TH_L35.7-W3.9-OV2640').
+Change la référence schématique de REF** en U2.
+Modifie valeur U2 de SENSORM-TH_L35.7-W3.9-OV2640 en OV2640 CAMERA BOARD.
+Mise à jour U2 association de symbole de  à /5d2c3a50-00c3-48eb-9d20-0b83c7b328f1.
+Mise a Jour des Champs de U2.
+Mis à jour U2 nom de feuille en /.
+Mis à jour U2 fichier de feuille en PCB-1U.kicad_sch.
+Ajout net /DCIM_D3.
+Connecter U2 pin 7 à /DCIM_D3.
+Ajout net /CAM_PCLK.
+Connecter U2 pin 4 à /CAM_PCLK.
+Ajout net /DCIM_D0.
+Connecter U2 pin 11 à /DCIM_D0.
+Ajout net /CAM_PWON.
+Connecter U2 pin 10 à /CAM_PWON.
+Ajout net /DCIM_D6.
+Connecter U2 pin 14 à /DCIM_D6.
+Ajout net /CAM_SIOC.
+Connecter U2 pin 2 à /CAM_SIOC.
+Ajout net /DCIM_D5.
+Connecter U2 pin 6 à /DCIM_D5.
+Ajout net /CAM_XCLK.
+Connecter U2 pin 15 à /CAM_XCLK.
+Ajout net /CAM_SIOD.
+Connecter U2 pin 17 à /CAM_SIOD.
+Connecter U2 pin 1 à +3.3V.
+Ajout net /DCIM_D4.
+Connecter U2 pin 13 à /DCIM_D4.
+Ajout net /CAM_HREF.
+Connecter U2 pin 16 à /CAM_HREF.
+Ajout net /DCIM_D2.
+Connecter U2 pin 12 à /DCIM_D2.
+Ajout net /CAM_RET.
+Connecter U2 pin 9 à /CAM_RET.
+Ajout net /CAM_VSYNK.
+Connecter U2 pin 3 à /CAM_VSYNK.
+Ajout net /DCIM_D1.
+Connecter U2 pin 8 à /DCIM_D1.
+Ajout net /DCIM_D7.
+Connecter U2 pin 5 à /DCIM_D7.
+Connecter U2 pin 18 à GND.
+Métadonnées de l'unité U2 mises à jour.
+Change la référence schématique de REF** en C2.
+Ajouté U3 (empreinte 'easyeda2kicad:WIRELM-SMD_E22-400M22S').
+Change la référence schématique de REF** en U3.
+Modifie valeur U3 de WIRELM-SMD_E22-400M22S en E22-400M22S.
+Mise à jour U3 association de symbole de  à /13648fce-9603-4082-bad8-d455c0b68bbd.
+Mise a Jour des Champs de U3.
+Mis à jour U3 nom de feuille en /.
+Mis à jour U3 fichier de feuille en PCB-1U.kicad_sch.
+Connecter U3 pin 21 à /ANT.
+Connecter U3 pin 19 à /E22_NSS.
+Connecter U3 pin 9 à +3.3V.
+Connecter U3 pin 16 à /E22_MISO.
+Connecter U3 pin 15 à /E22_NRST.
+Connecter U3 pin 6 à /E22_RXEN.
+Connecter U3 pin 10 à GND.
+Connecter U3 pin 5 à GND.
+Connecter U3 pin 14 à /E22_BUSY.
+Connecter U3 pin 1 à GND.
+Connecter U3 pin 20 à GND.
+Connecter U3 pin 7 à /E22_TXEN.
+Connecter U3 pin 11 à GND.
+Connecter U3 pin 18 à /E22_SCK.
+Connecter U3 pin 17 à /E22_MOSI.
+Connecter U3 pin 4 à GND.
+Connecter U3 pin 13 à /E22_DIO1.
+Connecter U3 pin 2 à GND.
+Connecter U3 pin 3 à GND.
+Connecter U3 pin 8 à /E22_DIO2.
+Connecter U3 pin 12 à GND.
+Connecter U3 pin 22 à GND.
+Métadonnées de l'unité U3 mises à jour.
+Modifie valeur C2 de C_0603_1608Metric en 100nF.
+Ajouté Y1 (empreinte 'Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm').
+Change la référence schématique de REF** en Y1.
+Modifie valeur Y1 de Crystal_SMD_3225-4Pin_3.2x2.5mm en 8MHZ.
+Mise à jour Y1 association de symbole de  à /14135013-8a51-404d-b016-ae017af64c4f.
+Mise a Jour des Champs de Y1.
+Mis à jour Y1 nom de feuille en /.
+Mis à jour Y1 fichier de feuille en PCB-1U.kicad_sch.
+Filtres d'empreinte Y1 mis à jour en 'Crystal*'.
+Connecter Y1 pin 2 à Net-(U1-PH1).
+Connecter Y1 pin 1 à Net-(U1-PH0).
+Métadonnées de l'unité Y1 mises à jour.
+Attention: Pas d'équipotentielle pour composant 'Y1' pad '4' (pas de pin 4 en symbole).
+Attention: Pas d'équipotentielle pour composant 'Y1' pad '3' (pas de pin 3 en symbole).
+
+
+Info: Total warnings: 2, erreurs: 0.

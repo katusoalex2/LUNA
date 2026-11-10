@@ -1,0 +1,31 @@
+Drill report for EPS_ASPEX_B_Distribution.kicad_pcb
+Created on 2026-11-05T19:06:43
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  In1.Cu                    in1
+    L3 :  In2.Cu                    in2
+    L4 :  B.Cu                      back
+
+
+Drill file 'EPS_ASPEX_B_Distribution-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (238 holes))
+    T2  0.300mm  0.0118"  (48 holes))
+    T3  0.350mm  0.0138"  (1 hole)
+    T4  0.400mm  0.0157"  (11 holes))
+    T5  0.600mm  0.0236"  (4 holes)  (with 4 slots)
+    T6  1.020mm  0.0402"  (40 holes))
+    T7  3.200mm  0.1260"  (4 holes))
+
+    Total plated holes count 346
+
+
+Drill file 'EPS_ASPEX_B_Distribution-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  0.650mm  0.0256"  (2 holes))
+
+    Total unplated holes count 2

@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "EPS_1U")(type "KiCad")(uri "${KIPRJMOD}/lib/EPS_1U.kicad_sym")(options "")(descr "1U EPS project library (symbols)"))
+)

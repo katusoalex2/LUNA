@@ -1,0 +1,205 @@
+﻿PROCÉDURE – Générer les fichiers Gerber et de perçage pour JLCPCB (KiCad 10)
+EPS ASPEX – CubeSat 3U – rev E4 – cartes EPS-A et EPS-B – 05/11/2026
+===============================================================================================
+
+Les fichiers prêts à envoyer sont déjà dans ce zip :
+   fabrication/EPS-A/JLCPCB/EPS_ASPEX_A_Production_JLCPCB_gerber.zip    (Gerber + perçage, à téléverser)
+   fabrication/EPS-A/JLCPCB/EPS_ASPEX_A_Production_BOM_JLCPCB.csv       (nomenclature, si assemblage JLCPCB)
+   fabrication/EPS-A/JLCPCB/EPS_ASPEX_A_Production_CPL_JLCPCB.csv       (placement, si assemblage JLCPCB)
+   et les mêmes fichiers EPS_ASPEX_B_Distribution_* dans fabrication/EPS-B/JLCPCB/.
+Refaire la procédure ci-dessous après TOUTE modification d'une carte.
+Règle d'or : 1 carte = 1 zip = 1 ligne de commande chez JLCPCB. Ne jamais mettre EPS-A et EPS-B dans le même zip.
+
+Réglages tirés de l'article JLCPCB « How to generate Gerber and drill files in KiCad 9 » (identiques dans
+KiCad 10). Menus cités tels qu'ils apparaissent dans KiCad 10 en français.
+
+
+1. CONTRÔLER LA CARTE AVANT TOUTE SORTIE
+---------------------------------------
+1.1 Schéma : Inspecter > Contrôle des Règles Electriques > Exécuter
+    Attendu : 0 erreur, 0 avertissement.
+1.2 Si le schéma a changé, dans l'éditeur de PCB : Outils > Mise à jour du PCB à partir du Schéma (F8).
+1.3 PCB : Inspecter > Controle des Règles de Conception
+    Cocher « Re-remplir toutes les zones avant le test DRC » et « Test de parité entre PCB et schématique »,
+    puis « Exécuter DRC ».
+    Attendu : Erreurs 0, Avertissements 0, Items non connectés 0, onglet « Tests Ignorés » vide.
+    (Aucun test ne doit être ignoré : Fichiers > Options du CI > Règles de Conception > Gravité de la Violation.)
+1.4 Enregistrer (Ctrl+S) : les zones remplies sont sauvées dans le .kicad_pcb.
+
+
+2. TRACER LES GERBER
+--------------------
+Fichiers > Fichiers de Fabrication > Gerbers (.gbr)...
+
+   Format du tracé .............................. Gerber
+   Répertoire de sortie ......................... gerber_jlcpcb/  (nom sans espace ni accent)
+   Couches Incluses (11, rien d'autre) .......... F.Cu, In1.Cu, In2.Cu, B.Cu,
+                                                  F.Paste, B.Paste, F.Silkscreen, B.Silkscreen,
+                                                  F.Mask, B.Mask, Edge.Cuts
+   Tracer la feuille de dessin .................. NON coché
+   Utiliser origine de perçage/placement ........ NON coché  (coordonnées absolues, comme les perçages)
+   Marques de perçage ........................... Aucun
+   Échelle ...................................... 1:1
+   Vérifier remplissage zones avant tracé ....... coché
+   Utiliser extensions Gerber Protel ............ coché
+   Générer le fichier Gerber job ................ coché
+   Soustraire masque de la couche sérigraphie ... coché
+   Format des Coordonnées ....................... 4.6 (unité mm)
+   Utiliser le format X2 étendu (recommandé) .... coché
+   Inclure les attributs de netliste ............ coché
+   Désactiver les "aperture macro" .............. NON coché
+
+Cliquer « Tracer ». Le panneau de messages doit lister 11 fichiers + le fichier job, sans erreur.
+
+
+3. CRÉER LES FICHIERS DE PERÇAGE
+--------------------------------
+Bouton « Créer Fichiers de Perçage... » de la même fenêtre
+(ou Fichiers > Fichiers de Fabrication > Fichier de Perçage (.drl)...).
+
+   Répertoire de sortie ......................... le MÊME que les Gerber
+   Format ....................................... Excellon
+   Miroir sur axe Y ............................. NON coché
+   Entête minimal ............................... NON coché
+   Trous métallisés et non métallisés en 1 seul fichier ... NON coché  (2 fichiers : -PTH.drl et -NPTH.drl)
+   Utiliser le mode de perçage alternatif pour trous ovales ... coché  (fentes en G85)
+   Générer Plan de Perçage ...................... NON coché  (inutile pour JLCPCB)
+   Origine ...................................... Absolu
+   Unités ....................................... Millimètres
+   Zéros ........................................ Format décimal (recommandé)
+
+Cliquer « Générer ».
+IMPORTANT : l'origine (Absolu) doit être la même que celle des Gerber (case « Utiliser origine de
+perçage/placement » décochée à l'étape 2), sinon les trous sont décalés par rapport au cuivre.
+
+
+4. ZIPPER
+---------
+Sélectionner les 14 fichiers du dossier gerber_jlcpcb/ et les compresser en un seul .zip :
+   11 Gerber : -F_Cu.gtl  -In1_Cu.g1  -In2_Cu.g2  -B_Cu.gbl  -F_Paste.gtp  -B_Paste.gbp
+               -F_Silkscreen.gto  -B_Silkscreen.gbo  -F_Mask.gts  -B_Mask.gbs  -Edge_Cuts.gm1
+   2 perçages : -PTH.drl  -NPTH.drl
+   1 fichier job : -job.gbrjob
+Nommer le zip sans espace ni accent : EPS_ASPEX_A_Production_JLCPCB_gerber.zip (et B de même).
+Ne pas y mettre : .kicad_pcb, PDF, plans de perçage, nomenclature, placement.
+
+
+5. VÉRIFIER AVANT L'ENVOI
+-------------------------
+5.1 Visualisateur Gerber KiCad : Fichiers > Ouvrir Fichier Gerber Job... (le -job.gbrjob), puis
+    Fichiers > Ouvrir Fichier(s) de Perçage Excellon... (les 2 .drl).
+5.2 Valeurs attendues :
+       Carte   Gerber  Trous métallisés (dont fentes)        Trous non métallisés   Perçage mini
+       EPS-A   11      263 (dont 4 fentes 0,8 x 6,0 mm)        0                      0,30 mm
+       EPS-B   11      347 (dont 4 fentes 0,6 mm, USB-C)       2 x Ø0,65 mm           0,30 mm
+    Contour 80,00 x 80,00 mm ; In1 = plan de masse plein ; trous M3 Ø3,2 en (4;4) (76;4) (4;76) (76;76)
+    et broche 1 de J5 en (15,87 ; 73,27) depuis le coin inférieur gauche, identiques sur EPS-A et EPS-B.
+5.3 Après téléversement chez JLCPCB, relire le visualiseur en ligne : 4 couches dans l'ordre
+    dessus > In1 > In2 > dessous, dimensions 80 x 80 mm, fentes présentes, sérigraphie lisible.
+
+
+6. COMMANDE DU CIRCUIT IMPRIMÉ SUR JLCPCB.COM
+---------------------------------------------
+« Add gerber file » > téléverser le zip d'UNE carte. Puis, dans le formulaire (les intitulés JLCPCB
+peuvent changer légèrement, se fier au sens) :
+
+   Base Material ................ FR-4
+   Layers ....................... 4
+   Dimensions ................... 80 x 80 mm (lues dans le contour)
+   Different Design ............. 1
+   Delivery Format .............. Single PCB
+   PCB Thickness ................ 1.6 mm
+   Material Type (Tg) ........... la plus haute proposée (FR-4 TG155 au minimum). Le guide demande
+                                  Tg >= 170 °C : écart acceptable pour un prototype, à lever pour le vol.
+   PCB Color / Silkscreen ....... Green / White
+   Surface Finish ............... ENIG
+   Outer Copper Weight .......... 1 oz
+   Inner Copper Weight .......... 1 oz  (ATTENTION : 0,5 oz par défaut ; le guide impose 35 µm sur 4 couches)
+   Impedance Control ............ No
+   Via Covering ................. Tented (prototype) ; Epoxy Filled & Capped (modèle de vol : le guide
+                                  demande des vias bouchées et les vias des pastilles thermiques remplies)
+   Min via hole size/diameter ... 0.3 mm  (vias de 0,30 / 0,60 mm : aucun surcoût)
+   Board Outline Tolerance ...... ±0.1 mm si proposé (guide : ±0,15 mm ; ±0,2 mm en standard)
+   Confirm Production file ...... Yes  (valider les fichiers repris par JLCPCB avant fabrication)
+   Mark on PCB .................. supprimer le numéro de commande, ou imposer sa position avec un texte
+                                  JLCJLCJLCJLC en sérigraphie hors des zones interdites
+   Electrical Test .............. test complet (flying probe)
+   Gold Fingers / Castellated Holes / Edge Plating ... No
+Classe IPC : le guide recommande IPC-6012 classe 3 pour le vol ; à confirmer avec JLCPCB ou un
+fabricant qualifié. Pour les prototypes et modèles d'ingénierie, la commande ci-dessus suffit.
+Remarque attendue de l'analyse JLCPCB : les repères en sérigraphie font 0,8 mm (minimum de lisibilité
+annoncé par JLCPCB : 1,0 mm). Ils sont imprimés ; ce n'est pas un défaut de fabrication.
+
+
+7. ASSEMBLAGE PAR JLCPCB (OPTION « PCB ASSEMBLY »)
+--------------------------------------------------
+7.1 Fichiers à téléverser : <carte>_BOM_JLCPCB.csv et <carte>_CPL_JLCPCB.csv (dossier JLCPCB/).
+    BOM : Comment, Designator, Footprint, JLCPCB Part #, Manufacturer Part, Manufacturer, Quantity.
+    CPL : Designator, Val, Package, Mid X, Mid Y, Rotation, Layer (mm, coordonnées absolues comme les Gerber,
+          rotations de 0 à 360°).
+7.2 La colonne « JLCPCB Part # » est vide : la remplir avec les codes LCSC (Cxxxx) trouvés dans la
+    bibliothèque JLCPCB à partir de la colonne Manufacturer Part, ou valider ligne par ligne les
+    propositions de l'outil JLCPCB. Refuser toute substitution de valeur ou de tension.
+7.3 Exclus des fichiers JLCPCB : BT1, BT2 (cellules 18650) et MK1 (berceau), montés à la main APRÈS
+    les essais électriques (check-list du guide, groupe 4).
+7.4 EPS-A : TH1 est le seul composant de la face inférieure. Le souder à la main permet de rester en
+    assemblage une face.
+7.5 Composants traversants : J5 (Samtec ESQ-120-39-G-D, 40 broches), J1 à J4 (JST PH), J7 et J8
+    (barrettes 2,54 mm). Assemblage JLCPCB ou soudure manuelle ; souder J5 avec la carte voisine
+    embrochée pour garantir sa perpendicularité.
+7.6 Dans l'aperçu de placement JLCPCB, contrôler la broche 1 / la polarité de U1, D1 à D6, D21, des LED,
+    des tantales et de chaque circuit intégré ; corriger la rotation dans l'outil si besoin
+    (KiCad et JLCPCB n'ont pas toujours la même référence 0°).
+7.7 Trous d'outillage : refuser tout trou ajouté dans la carte (zones J5 et M3) ; accepter des rails
+    de manutention détachables ou rien.
+7.8 Pochoir : fourni avec l'assemblage JLCPCB. Pour un assemblage maison, commander un pochoir avec le
+    même zip (couches F.Paste / B.Paste).
+
+Régénérer BOM et CPL à la main après une modification :
+   BOM : Schéma > Outils > Générer Liste du Matériel (BOM)... > onglet Champs : Value, Reference,
+         Footprint, MPN, Fabricant (+ un champ LCSC si vous le créez dans la Table Champs de Symboles) ;
+         grouper par Value, Footprint, MPN ; onglet Exporter : Délimiteur de champ « , », Délimiteur de
+         plage VIDE (JLCPCB veut C5,C6,C7 et non C5-C7) ; puis renommer les colonnes :
+         Value -> Comment, Reference -> Designator, LCSC -> JLCPCB Part #. Supprimer BT1, BT2, MK1.
+   CPL : PCB > Fichiers > Fichiers de Fabrication > Placement des Composants (.pos, .gbr)... :
+         Format CSV, Unités Millimètres, « Générer un fichier unique avec les positions de dessus et de
+         dessous » coché, « Utiliser origine de perçage/placement » NON coché ; Générer ; puis renommer :
+         Ref -> Designator, PosX -> Mid X, PosY -> Mid Y, Rot -> Rotation, Side -> Layer.
+         Supprimer BT1, BT2. KiCad écrit des angles de -180 à 180° : les fichiers livrés sont ramenés
+         entre 0 et 360° (ajouter 360 aux angles négatifs).
+
+
+8. VARIANTE EN LIGNE DE COMMANDE (kicad-cli, livré avec KiCad 10)
+----------------------------------------------------------------
+Windows : kicad-cli.exe est dans C:\Program Files\KiCad\10.0\bin\. Lancer depuis l'Invite de commandes
+(cmd), pas PowerShell (PowerShell 5 supprime l'argument vide ""). Exemple pour EPS-A, depuis EPS-A\ :
+
+kicad-cli pcb drc --severity-all --schematic-parity --exit-code-violations EPS_ASPEX_A_Production.kicad_pcb
+kicad-cli pcb export gerbers -o gerber_jlcpcb\ -l F.Cu,In1.Cu,In2.Cu,B.Cu,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,F.Mask,B.Mask,Edge.Cuts --subtract-soldermask --precision 6 --check-zones EPS_ASPEX_A_Production.kicad_pcb
+kicad-cli pcb export drill -o gerber_jlcpcb\ --format excellon --drill-origin absolute --excellon-units mm --excellon-zeros-format decimal --excellon-oval-format alternate --excellon-separate-th EPS_ASPEX_A_Production.kicad_pcb
+kicad-cli pcb export pos -o EPS_ASPEX_A_Production_CPL_brut.csv --side both --format csv --units mm --exclude-dnp EPS_ASPEX_A_Production.kicad_pcb
+kicad-cli sch export bom -o EPS_ASPEX_A_Production_BOM_JLCPCB.csv --exclude-dnp --fields "Value,Reference,Footprint,LCSC,MPN,Fabricant,QUANTITY" --labels "Comment,Designator,Footprint,JLCPCB Part #,Manufacturer Part,Manufacturer,Quantity" --group-by "Value,Footprint,MPN" --ref-range-delimiter "" EPS_ASPEX_A_Production.kicad_sch
+
+Puis zipper gerber_jlcpcb\ (étape 4), renommer les colonnes du CPL brut (étape 7) et retirer BT1, BT2, MK1.
+Remplacer A_Production par B_Distribution pour EPS-B.
+(Extensions Protel, X2 et attributs de netliste sont activés par défaut dans kicad-cli.)
+
+
+9. ERREURS FRÉQUENTES
+---------------------
+- JLCPCB trouve 2 couches au lieu de 4 : fichiers -In1_Cu.g1 / -In2_Cu.g2 absents du zip.
+- Dimensions fausses : contour Edge.Cuts non fermé ou couche Edge.Cuts oubliée.
+- Trous décalés du cuivre : origine des Gerber et des perçages différente (voir étape 3).
+- Fentes absentes : case « mode de perçage alternatif pour trous ovales » décochée, ou -NPTH/-PTH oublié.
+- Plans de masse vides ou anciens : zones non remplies -> cocher « Vérifier remplissage zones avant tracé ».
+- Deux cartes dans un même zip : JLCPCB ne fabrique qu'un seul dessin par ligne de commande.
+
+
+Sources
+-------
+JLCPCB, How to generate Gerber and drill files in KiCad 9 :
+   https://jlcpcb.com/help/article/how-to-generate-gerber-and-drill-files-in-kicad-9
+JLCPCB, How to generate the BOM and centroid file from KiCad :
+   https://jlcpcb.com/help/article/how-to-generate-the-bom-and-centroid-file-from-kicad
+JLCPCB, PCB capabilities (limites de fabrication) : https://jlcpcb.com/capabilities/pcb-capabilities
+JLCPCB, Via covering : https://jlcpcb.com/help/article/pcb-via-covering

@@ -1,0 +1,36 @@
+References,Value,Footprint,MPN,Manufacturer,LCSC Part #,Qty,Montage
+"BT1,BT2",1043,BAT_1043,1043,Keystone Electronics,-,2,"Keystone 1043 (pas chez LCSC) : acheter chez Mouser / Digi-Key, souder a la main sous la carte"
+"C1,C11",1nF,C_0805_2012Metric,CL21B102KBCNNNC,Samsung Electro-Mechanics,C46653,2,JLCPCB (CMS face superieure)
+"C2,C12,C17,C20",100nF,C_0805_2012Metric,CC0805KRX7R9BB104,YAGEO,C49678,4,JLCPCB (CMS face superieure)
+"C13,C15,C16",10uF,C_0805_2012Metric,CL21A106KAYNNNE,Samsung Electro-Mechanics,C15850,3,JLCPCB (CMS face superieure)
+"C14,C18,C19",22uF,C_0805_2012Metric,CL21A226MOQNNNE,Samsung Electro-Mechanics,C98190,3,JLCPCB (CMS face superieure)
+"D1,D2",DFLS130L-7,DIO_DFLS130L-7,DFLS130L-7,Diodes Incorporated,C110493,2,JLCPCB (CMS face superieure)
+D3,Yellow LED,LED_0805_2012Metric,KT-0805Y,Hubei KENTO Elec,C2296,1,JLCPCB (CMS face superieure)
+D4,SMBJ5.0A,DIOM4336X265N,SMBJ5.0A,Littelfuse,C83333,1,JLCPCB (CMS face superieure)
+"D10,D13",Green LED,LED_0805_2012Metric,KT-0805G,Hubei KENTO Elec,C2297,2,JLCPCB (CMS face superieure)
+D11,Red LED,LED_0805_2012Metric,KT-0805R,Hubei KENTO Elec,C2295,1,JLCPCB (CMS face superieure)
+D12,Blue LED,LED_0805_2012Metric,KT-0805B,Hubei KENTO Elec,C2293,1,JLCPCB (CMS face superieure)
+D14,SS34,D_SMA,SS34,MDD (Microdiode Semiconductor),C8678,1,JLCPCB (CMS face superieure)
+IC2,DW01A,SOT-23-6,DW01A,PUOLOP,C351410,1,JLCPCB (CMS face superieure)
+J1,Solar_Panel_1,JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,B2B-PH-K-S(LF)(SN),JST,C131337,1,JLCPCB (traversant : PCBA Standard) ou soudure manuelle
+J2,Solar_Panel_2,JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,B2B-PH-K-S(LF)(SN),JST,C131337,1,JLCPCB (traversant : PCBA Standard) ou soudure manuelle
+J5,Conn_02x20_Odd_Even,PinSocket_2x20_P2.54mm_Vertical,2.54-2*20,ZHOURI,C2977589,1,JLCPCB (traversant : PCBA Standard) ou soudure manuelle
+J8,Conn_01x02_Pin,PinHeader_1x02_P2.54mm_Vertical,KH-2.54PH180-1X2P-L11.5,kinghelm,C2905434,1,JLCPCB (traversant : PCBA Standard) ou soudure manuelle
+J9,Release Detection,PinHeader_1x02_P2.54mm_Vertical,KH-2.54PH180-1X2P-L11.5,kinghelm,C2905434,1,JLCPCB (traversant : PCBA Standard) ou soudure manuelle
+J10,USB_C_Receptacle_USB2.0_16P,USB_C_Receptacle_HRO_TYPE-C-31-M-12,TYPE-C-31-M-12,Korean Hroparts Elec,C165948,1,JLCPCB (CMS face superieure)
+L2,4.7uH,L_Changjiang_FXL0630,FXL0630-4R7-M,cjiang (Changjiang Microelectronics Tech),C167220,1,JLCPCB (CMS face superieure)
+Q1,FS8205A,SOT-23-6,FS8205A,TECH PUBLIC,C2830320,1,JLCPCB (CMS face superieure)
+"R1,R6,R13,R15,R16,R19,R20",1k,R_0805_2012Metric,0805W8F1001T5E,UNI-ROYAL,C17513,7,JLCPCB (CMS face superieure)
+"R2,R18,R22",10k,R_0805_2012Metric,0805W8F1002T5E,UNI-ROYAL,C17414,3,JLCPCB (CMS face superieure)
+R3,12k,R_0805_2012Metric,0805W8F1202T5E,UNI-ROYAL,C17444,1,JLCPCB (CMS face superieure)
+"R4,R5",5.1k,R_0805_2012Metric,0805W8F5101T5E,UNI-ROYAL,C27834,2,JLCPCB (CMS face superieure)
+R14,0.4R,R_1206_3216Metric,1206W4F400LT5E,UNI-ROYAL,C247521,1,JLCPCB (CMS face superieure)
+R17,2.4k,R_0805_2012Metric,RC0805FR-072K4L,YAGEO,C114521,1,JLCPCB (CMS face superieure)
+R21,73.2k,R_0805_2012Metric,0805W8D7322T5E,UNI-ROYAL,C422816,1,JLCPCB (CMS face superieure)
+R23,100k,R_0805_2012Metric,0805W8F1003T5E,UNI-ROYAL,C149504,1,JLCPCB (CMS face superieure)
+S1,USB-Solar Toggle,SS12D10L3,SS-12D10L3,XKB Connection,C319013,1,JLCPCB (traversant : PCBA Standard) ou soudure manuelle
+S4,Power Switch,SS12D10L3,SS-12D10L3,XKB Connection,C319013,1,JLCPCB (traversant : PCBA Standard) ou soudure manuelle
+"U1,U4",ACS712xLCTR-05B,SOIC-8_3.9x4.9mm_P1.27mm,ACS712ELCTR-05B-T,Allegro MicroSystems,C44471,2,JLCPCB (CMS face superieure)
+U5,AMS1117-3.3,SOT-223-3_TabPin2,AMS1117-3.3,Advanced Monolithic Systems,C6186,1,JLCPCB (CMS face superieure)
+U6,TP4056-42-ESOP8,SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias,TP4056-42-ESOP8,TOP POWER ASIC,C16581,1,JLCPCB (CMS face superieure)
+U7,MT3608,SOT-23-6,MT3608,XI'AN Aerosemi Tech,C84817,1,JLCPCB (CMS face superieure)

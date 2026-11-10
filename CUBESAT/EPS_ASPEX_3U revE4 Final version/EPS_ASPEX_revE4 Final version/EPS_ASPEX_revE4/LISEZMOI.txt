@@ -1,0 +1,179 @@
+EPS ASPEX - CubeSat 3U - revision E4 (pile EPS en 2 cartes)                       2026-11-05
+===========================================================================================
+
+Revision E4 (par rapport a la rev E3) - modele d'ingenierie
+-----------------------------------------------------------
+- Carte B, microcontroleur U4 : ESP32-S3-WROOM-1-N16R2 (Espressif : 16 Mo de flash, 2 Mo de PSRAM quad,
+  antenne PCB) au lieu de l'ESP32-S3-WROOM-1U-N8. La reference "ESP32-WROOM-1-N16R2" demandee est celle-ci
+  (la famille WROOM-1 est celle de l'ESP32-S3 ; meme module que sur la carte OBC/COMMS rev B).
+  Brochage identique : seuls la valeur, l'empreinte et la reference fabricant de U4 changent au schema.
+  - Empreinte ASPEX_EPS:ESP32-S3-WROOM-1 (+ STEP) : antenne au bord inferieur de la carte, bout du module a
+    0,5 mm du bord ; zone interdite toutes couches (pistes, vias, cuivre, composants) sous l'antenne, sur la
+    largeur du module + 1 mm de chaque cote.
+  - Le degagement de 15 mm autour de l'antenne conseille par Espressif n'est pas tenable sur la carte B
+    (boutons BOOT / RESET, decouplage) et, dans la pile, l'antenne est entouree des autres cartes : portee
+    Wi-Fi / BLE reduite, a reserver aux essais au banc. Sans effet sur la telemetrie (UART vers l'OBC).
+  - Module remonte de 4,9 mm et decale de 1,6 mm vers la gauche ; bloc des filtres ADC (R70-R78, C55-C63)
+    remonte de 4,9 mm avec son routage ; C54, TP3, TP8, TP9, TP11, TP12, TP14, TP15, R24, D11, R68, R69,
+    R79 et R80-R82 replaces ; la zone du microcontroleur est reroutee (Freerouting puis verification KiCad),
+    le reste de la carte B est inchange.
+- Carte B, quartz Y1 32,768 kHz remis sur IO15 / IO16 (XTAL_32K_P / XTAL_32K_N) avec l'empreinte et le
+  fichier STEP fournis (ajoutes a lib/ASPEX_EPS : WE-XTAL_85SMX.kicad_mod / .step, symbole WE-XTAL_85SMX) :
+  Wurth WE-XTAL 85SMX 830016178 (CL 6 pF, +/-20 ppm, ESR 50 kOhm max, 8,7 x 3,7 mm ; pastilles 1 et 4 =
+  quartz, 2 et 3 non connectees), a 2 mm des broches 8 / 9 du module, pistes directes sans via.
+  C30 / C31 = 8,2 pF C0G 0603 (Murata GRM1885C1H8R2CA01D) : CL = C / 2 + ~2 pF de capacites parasites = 6 pF.
+  Logiciel : selectionner le quartz externe 32 kHz comme horloge RTC (ESP-IDF : CONFIG_RTC_CLK_SRC_EXT_CRYS) ;
+  verifier la frequence au premier essai et ajuster C30 / C31 si besoin.
+  Pas de reference LCSC connue pour le 830016178 : piece a fournir a JLCPCB (ou "global sourcing").
+- Les cartes EPS-A, EPS-B et le gabarit sont centres sur la feuille A4 : contour 80 x 80 mm de (108,5 ; 65)
+  a (188,5 ; 145), centre (148,5 ; 105) = centre de la feuille. Origine de percage / placement et origine de
+  grille sur le coin inferieur gauche (108,5 ; 145) : les fichiers de gerber/ et les CPL (origine = coin
+  inferieur gauche) sont inchanges pour la carte A ; fichiers JLCPCB/ en coordonnees absolues decales de
+  (+8,5 ; -35) mm, sans effet pour la commande. Format 80 x 80 mm inchange pour toutes les cartes.
+- Carte A : contenu inchange (seulement deplacee sur la feuille), schema inchange.
+- Bibliotheque : empreintes ESP32-S3-WROOM-1U et Crystal_SMD_3215 et STEP ESP32-S3-WROOM-1U retires
+  (plus utilises), ESP32-S3-WROOM-1 et WE-XTAL_85SMX ajoutes.
+- Composants de la carte B : 121 (118 + Y1, C30, C31) ; nomenclature JLCPCB 49 lignes, placement 103 lignes.
+- Regeneres : schema et netlist EPS-B, Gerber / percages / JLCPCB, BOM / CPL, plans d'assemblage, IPC-D-356,
+  STEP et rendus 3D des deux cartes, apercus de doc/ ; rapports ERC / DRC.
+- Verification kicad-cli 10.0.6 (2026-11-05) : ERC 0 erreur 0 avertissement ; DRC 0 violation, 0 connexion
+  manquante, parite schema / PCB 0 ecart, sur EPS-A et EPS-B ; gabarit_pile 0 violation.
+
+Revision E3 (par rapport a la rev E2) - modele d'ingenierie, carte B (schema + PCB)
+-----------------------------------------------------------------------------------
+- D11 (LED d'alimentation 3,3 V, en haut du bloc microcontroleur sur le schema) : LED verte -> LED rouge
+  Wurth 150060RS75000 (meme boitier 0603 que D8 de la carte A ; R24 4,7 k inchangee, environ 0,3 mA).
+  D19 (LED d'etat sur IO48) reste verte.
+- Interrupteurs de deploiement retires (modele d'ingenierie, pas de vol) : J7, J8, R44, C43, TP2 et les nets
+  SEP_EN / SEP_MID supprimes. Les ponts UVLO / SHDN des 3 eFuses sont alimentes directement par VBAT_PROT :
+  les rails 3V3, 5V et VBATT s'allument des que la batterie est presente (seuils UVLO inchanges).
+  Pour un modele de vol, reprendre cette partie de la rev E2.
+- Y1 (quartz 32,768 kHz) et C30 / C31 retires : le module ESP32-S3-WROOM-1U integre deja son quartz 40 MHz
+  (horloge principale) ; le 32,768 kHz est optionnel (Espressif le laisse non monte, "NC") et ne sert qu'a la
+  precision de l'horloge RTC en veille profonde, qui utilise alors l'oscillateur RC interne. IO15 / IO16 libres.
+  Le footprint et le fichier STEP annonces pour Y1 ne figuraient pas dans le zip recu (lib/ identique a la E2).
+- Liaison UART vers l'OBC sur UART0 : U0TXD (TXD0, broche 37) -> R80 100 Ohm -> EPS_TX (J5.20) et
+  EPS_RX (J5.19) -> R81 100 Ohm -> U0RXD (RXD0, broche 36), rappel R82 100 k vers 3V3 sur U0RXD.
+  IO38 / IO39 libres. TP9 / TP10 restent sur U0TXD / U0RXD.
+  Attention : a chaque reset, la ROM de l'ESP32 envoie son journal de demarrage (115200 bauds) sur UART0,
+  donc vers l'OBC. L'ignorer cote OBC, ou le supprimer par l'eFuse UART_PRINT_CONTROL = 3 (irreversible).
+  La programmation se fait par l'USB natif (P1, D+ / D-) : pas de conflit avec l'OBC.
+- Routage carte B : pistes et vias de J7 / J8 / R44 / C43 / TP2 / Y1 / C30 / C31 supprimes ; l'ancien cuivre
+  SEP_EN (vers les ponts des eFuses) est rattache a VBAT_PROT par une courte piste In2 ; U0TXD route en B.Cu
+  (2 vias) vers R80, U0RXD en F.Cu vers R81 / R82 ; zones re-remplies ; marquage "EPS-B rev E3".
+  Composants de la carte B : 118 (au lieu de 126).
+- Carte A : PCB inchange. Schema = votre version reorganisee dans KiCad 10, avec une correction : un bout de fil
+  de 2,54 mm en l'air dans IC4 (avertissement ERC) supprime, label BAL2_G replace sur le fil.
+- Regeneres pour la carte B : netlist, schema PDF, Gerber et percages (gerber/ et JLCPCB/), BOM / CPL,
+  plans d'assemblage, IPC-D-356, STEP et rendus 3D, rapports ERC / DRC. Carte A : schema PDF, rapports ERC / DRC.
+- Verification kicad-cli 10.0.6 (2026-11-04) : ERC 0 erreur 0 avertissement ; DRC 0 violation, 0 connexion
+  manquante, parite schema / PCB 0 ecart, sur EPS-A et EPS-B.
+
+Revision E2 (par rapport a la rev E1) - schemas uniquement, PCB inchanges
+-------------------------------------------------------------------------
+- Schemas EPS-A et EPS-B redessines en blocs fonctionnels relies entre eux, dans l'esprit du schema d'origine
+  (EPS_ASPEX_3cartes_C1revD, schema_complet/EPS_ASPEX_complet.kicad_sch) :
+    EPS-A : 1 PRODUCTION (entrees solaires + entree charge USB), 2 CHARGE (chargeur MPPT BQ24650 + mesure
+            du courant de charge), 3 STORAGE (batterie 2S, protection HY2120, equilibrage HY2213 x2, mesure
+            du courant de charge utile, fusible de sortie), 4 J5, 5 mecanique / points de test,
+            + encadre "power flow and interfaces".
+    EPS-B : 1 PROTECTION & DISTRIBUTION (interrupteurs de deploiement J7/J8 + 3 eFuses TPS26600),
+            2 CONVERSION (LM2596 3,3 V et 5 V), 3 USB-C + boost MT3608, 4 TELEMETRY (ESP32-S3, filtres ADC,
+            UART vers l'OBC), 5 J5, 6 mecanique / points de test.
+  Fils pour les composants proches a l'interieur d'un bloc (chemin de puissance, reseaux locaux) ; etiquettes
+  de net pour les composants eloignes et pour toutes les liaisons entre blocs, comme sur le schema d'origine
+  (ex. V_MPPT_IN, PB+, BATM, LOAD_PB+, VBAT_PROT, VIN_33 / VIN_5, VBATT_RAIL, commandes et mesures du BQ24650
+  HIDRV / LODRV / BTST / SRP / VFB, broches de l'ESP32). Deux etiquettes de meme nom = meme net (nom du PCB).
+  Masses et alimentations de J5 : symboles places directement sur les broches.
+- Schemas entierement en anglais : titres de blocs, notes, cartouche, valeurs (Green LED, Red LED, PTC 2.5A,
+  Cradle 2x18650), champs Description / Specification, champ "Fabricant" renomme "Manufacturer",
+  descriptions des symboles HY2120-CB et HY2213-BB3A de la bibliotheque lib/ASPEX_EPS.kicad_sym.
+- Rien n'a change electriquement : memes references, valeurs, empreintes, UUID de symboles et noms de nets
+  (netlist identique broche par broche a la rev E1). Les PCB ne sont pas modifies : seuls les champs texte
+  des empreintes ont ete resynchronises avec les schemas (equivalent de "Mettre a jour le PCB depuis le
+  schema"), ce que la parite KiCad 10 exige ; Gerber et percages regeneres = identiques a la rev E1 (hors date).
+  Les fichiers Gerber / JLCPCB / STEP / rendus 3D de la rev E1 sont donc conserves tels quels.
+- Mis a jour : netlists (.net), schemas PDF, nomenclatures et fichiers de placement (valeurs en anglais,
+  en-tetes de la nomenclature d'assemblage en anglais), plans d'assemblage (couche Fab), rapports ERC / DRC.
+- Verification kicad-cli 10.0.6 (2026-11-02) : ERC 0 erreur 0 avertissement ; DRC 0 violation, 0 connexion
+  manquante, parite schema / PCB 0 ecart (y compris les champs), sur EPS-A et EPS-B.
+
+Contenu
+-------
+EPS-A/                Projet KiCad carte A : production, stockage, charge
+                      (.kicad_pro avec regles et classes de nets, .kicad_sch, .kicad_pcb, netlist)
+EPS-B/                Projet KiCad carte B : conversion, distribution, protection, telemetrie
+lib/                  Bibliotheque projet ASPEX_EPS : 35 symboles, 32 empreintes, 31 modeles STEP
+fabrication/EPS-A et fabrication/EPS-B :
+   gerber/            Gerber X2 (11 couches) + percages Excellon PTH / NPTH separes + cartes de percage (PDF)
+                      + rapport de percage + fichier job Gerber (origine : coin inferieur gauche)
+   JLCPCB/            Pret a commander chez JLCPCB : <carte>_JLCPCB_gerber.zip (Gerber + percages, coordonnees
+                      absolues, fentes en G85), <carte>_BOM_JLCPCB.csv et <carte>_CPL_JLCPCB.csv (assemblage)
+   assemblage/        Nomenclature (BOM, CSV), placement (CPL, CSV, mm), plans d'assemblage dessus / dessous (PDF),
+                      schema (PDF)
+   controle/          Netlist de test electrique IPC-D-356, rapports ERC et DRC
+   3D/                Modele STEP de la carte equipee + rendus dessus / dessous / perspective
+gabarit_pile/         Gabarit KiCad 80 x 80 mm (contour, J5, H1-H4, regles, empilement) a copier par les equipes
+                      OBC et COMMS avant de placer leurs composants
+doc/                  Plan cote du format commun, coupe d'empilage, synoptique EPS, apercus Gerber et 3D
+complements_rev_CD/   Modeles STEP manquants de l'ancienne bibliotheque rev C/D (HY2120-CB, HY2213-BB3A)
+PROCEDURE_GERBER_JLCPCB.txt   Procedure pas a pas (KiCad 10) pour regenerer et commander les fichiers JLCPCB
+
+Revision E1 (par rapport a la rev E)
+------------------------------------
+- J1 a J4 (EPS-A, panneaux solaires) : JST PH B2B-PH-K droits, pas 2,00 mm (B2B-PH-K-S(LF)(SN), JST)
+  au lieu des JST XH S2B-XH-A coudes.
+- J7, J8 (EPS-B, interrupteurs de separation) : barrettes males 1 x 2 droites, pas 2,54 mm
+  (TSW-102-07-G-S, Samtec) au lieu des JST XH.
+- Corrections apres ce changement :
+  EPS-A : 4 serigraphies sur cuivre (reperes J1-J4 sur D1, D2, D4, D5) -> reperes replaces sous les connecteurs.
+  EPS-B : 3 pistes en l'air + 3 connexions manquantes (SEP_EN, SEP_MID) -> SEP_MID en F.Cu J7.2 -> J8.1 ;
+          SEP_EN de In2 vers J8.2 puis F.Cu vers TP2 / R44 / C43.
+  Les deux : schemas mis a jour (empreintes, references fabricant), champs des symboles recopies dans les
+          empreintes (parite 0 ecart), modeles 3D des nouveaux connecteurs copies dans lib/ (chemins
+          ${KIPRJMOD}/../lib), empreinte et STEP JST XH retires de lib/, fichier vide
+          lib/ASPEX_EPS.pretty/ASPEX_EPS.kicad_sym retire, revision "E1" dans le cartouche et la serigraphie.
+- Les 7 tests DRC et 4 tests ERC ignores par defaut dans KiCad 10 sont actives (avertissement) : tous passent.
+
+Ouverture des projets
+---------------------
+KiCad 10 (10.0.x). Les PCB rev E1 sont au format KiCad 10 : KiCad 9 ne peut plus les ouvrir.
+Garder lib/ au meme niveau que EPS-A/, EPS-B/ et gabarit_pile/ (chemins ${KIPRJMOD}/../lib).
+Aucune bibliotheque externe n'est necessaire.
+
+Commande des circuits imprimes (identique pour les deux cartes)
+---------------------------------------------------------------
+- 4 couches, epaisseur finie 1,6 mm, FR-4 Tg >= 170 C, cuivre 35 um sur les 4 couches
+  (L1 F.Cu composants / L2 In1 plan de masse continu / L3 In2 signaux + masse / L4 B.Cu)
+- Finition ENIG, vernis epargne vert sur les deux faces, serigraphie blanche
+- Piste / isolement minimum 0,20 / 0,20 mm ; percage minimum 0,30 mm (aucun trou de 0,2 mm)
+- Fentes metallisees : 0,8 x 6,0 mm (EPS-A, cosses des cellules), 0,6 mm (EPS-B, pattes du connecteur USB-C)
+- Vias bouches (tented) sur les deux faces. Vias dans les pastilles thermiques (EPS-A : U1 ;
+  EPS-B : U4, U8, U9, U12, U13, U14) : bouchage cote oppose, ou remplissage + capot (IPC-4761 type VII) si propose
+- Test electrique 100 % avec le fichier IPC-D-356 fourni ; IPC-6012 classe 3 recommandee (classe 2 minimum)
+- Origine des fichiers gerber/ : coin inferieur gauche de la carte (0 ; 0).
+  Fichiers JLCPCB/ : coordonnees absolues KiCad (reglage demande par JLCPCB), Gerber et percages coherents.
+- Chez JLCPCB : suivre PROCEDURE_GERBER_JLCPCB.txt (options du formulaire, 1 zip = 1 carte = 1 commande).
+
+Assemblage
+----------
+EPS-A : composants en face superieure + CTN TH1 en face inferieure. Les cellules BT1 / BT2 et le berceau MK1
+        sont montes a la main APRES les essais electriques (ne pas les confier a l'assembleur ; ils sont
+        exclus des fichiers BOM / CPL JLCPCB).
+        Pont JP1 (masse / chassis) laisse ouvert sauf decision systeme.
+EPS-B : composants en face superieure uniquement. Rev E3 : plus de J7 / J8 (modele d'ingenierie).
+Les reperes absents de la serigraphie (zones denses) figurent sur les plans d'assemblage (couche Fab).
+
+Etat de verification (kicad-cli 10.0.6, 2026-11-05, rev E4)
+----------------------------------------------------
+- ERC : 0 erreur, 0 avertissement (EPS-A et EPS-B), aucun test ignore
+- DRC : 0 violation, 0 avertissement, 0 connexion manquante, parite schema / PCB : 0 ecart,
+  aucun test ignore (EPS-A, EPS-B ; gabarit_pile : 0 violation)
+- J5 et trous H1-H4 : coordonnees identiques sur EPS-A, EPS-B, le gabarit et la carte OBC/COMMS rev B
+  (verifie sur les fichiers de percage JLCPCB)
+- Carte A : Gerber et percages de gerber/ identiques a la rev E3 (hors date), placement identique
+
+Le guide technique (format commun de la pile, brochage J5, regles, defaillances de la rev C/D,
+contre-mesures, check-list avant envoi au fabricant, revision E1, procedure JLCPCB, points ouverts) est un
+document partage en ligne : menu du document > Exporter pour en obtenir une copie Word ou PDF.
+Ses figures sont aussi dans doc/.

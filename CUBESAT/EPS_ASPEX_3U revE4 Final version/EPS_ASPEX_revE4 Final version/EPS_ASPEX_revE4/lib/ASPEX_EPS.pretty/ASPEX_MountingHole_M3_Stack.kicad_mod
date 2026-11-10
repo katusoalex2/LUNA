@@ -1,0 +1,130 @@
+(footprint "ASPEX_MountingHole_M3_Stack"
+	(version 20241229)
+	(generator "aspex_fpgen")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Trou de fixation de pile ASPEX : M3, percage 3,2 mm metallise, pastille 6,0 mm, zone interdite 7,5 mm (entretoise hexagonale 5,5 mm)")
+	(tags "ASPEX mounting hole M3 stack")
+	(property "Reference" "REF**"
+		(at 0 -4.5 0)
+		(layer "F.SilkS")
+		(uuid "a278161d-49c7-5268-9fca-7597d97b5a05")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ASPEX_MountingHole_M3_Stack"
+		(at 0 4.5 0)
+		(layer "F.Fab")
+		(uuid "802fa5ab-2eed-5f02-96b4-f7f839187da7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "69d456e4-9169-5350-99d3-1aa84a8e4179")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Trou de fixation de pile ASPEX : M3, percage 3,2 mm metallise, pastille 6,0 mm, zone interdite 7,5 mm (entretoise hexagonale 5,5 mm)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4c69242b-e2d5-50be-99f9-14f5e440618d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 6 6)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "67953b77-5e64-5b26-bdcf-9d12ac388476")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3.75 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e99352ea-03d2-50f1-b931-2a68b3c64484")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3.75 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "f1cd9562-d528-5e20-a106-3a19b5a465be")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3.75 0)
+		(stroke
+			(width 0.12)
+			(type dash)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "94456cef-0379-5a8a-aeb3-1723817f6496")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3.2 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6b1905f3-6ae3-503d-bb8a-d4e6631abf21")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "a5fab597-28e9-5389-a1d7-c50399594775")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(model "${KIPRJMOD}/../lib/ASPEX_EPS.3dshapes/ASPEX_Standoff_M3_13.64mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(embedded_fonts no)
+)

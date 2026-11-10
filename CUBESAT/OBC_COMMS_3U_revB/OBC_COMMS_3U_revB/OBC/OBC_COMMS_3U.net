@@ -1,0 +1,7045 @@
+(export
+	(version "E")
+	(design
+		(source "/work2/obc/out/OBC_COMMS_ASPEX_revB/OBC/OBC_COMMS_ASPEX.kicad_sch")
+		(date "2026-11-05T19:15:39")
+		(tool "Eeschema 10.0.6+dfsg-1")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "OBC / COMMS - ESP32-S3, LoRa 433 MHz, camera, microSD")
+				(company "ASPEX - CubeSat 3U")
+				(rev "B")
+				(date "2026-11-05")
+				(source "OBC_COMMS_ASPEX.kicad_sch")
+				(comment
+					(number "1")
+					(value "80 x 80 mm, 4 layers, ASPEX stack v1.0 (J4 = EPS J5 pinout)")
+				)
+				(comment
+					(number "2")
+					(value "Rev B: ESP32-S3-WROOM-1-N16R2, SD on IO35-37, TXEN on IO16 (rev A: corrected PCB-3U)")
+				)
+				(comment
+					(number "3")
+					(value "Programming: native USB-C; EPS link: UART0 on J4 19 / 20")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "100nF")
+			(footprint "ASPEX_OBC:C_0603_1608Metric")
+			(description "50V X7R")
+			(fields
+				(field
+					(name "MPN") "GRM188R71H104KA93D")
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Specification") "50V X7R")
+				(field
+					(name "Footprint") "ASPEX_OBC:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "50V X7R")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71H104KA93D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Specification")
+				(value "50V X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ad4ab463-3af1-4b3a-a76a-6082237c8466")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "10uF")
+			(footprint "ASPEX_OBC:C_0805_2012Metric")
+			(description "25V X5R")
+			(fields
+				(field
+					(name "MPN") "GRM21BR61E106KA73L")
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Specification") "25V X5R")
+				(field
+					(name "Footprint") "ASPEX_OBC:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "25V X5R")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM21BR61E106KA73L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Specification")
+				(value "25V X5R")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "52b63dbe-3ede-46a5-9f31-ca8deee744de")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "22uF")
+			(footprint "ASPEX_OBC:C_0805_2012Metric")
+			(description "10V X5R (AMS1117 output stability)")
+			(fields
+				(field
+					(name "MPN") "GRM21BR61A226ME44L")
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Specification") "10V X5R (AMS1117 output stability)")
+				(field
+					(name "Footprint") "ASPEX_OBC:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "10V X5R (AMS1117 output stability)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM21BR61A226ME44L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Specification")
+				(value "10V X5R (AMS1117 output stability)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2bb88c4a-bf26-4450-9208-f1423a0f96fb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "DNP")
+			(footprint "ASPEX_OBC:C_0402_1005Metric")
+			(description "RF pi network shunt (tuning), not fitted")
+			(fields
+				(field
+					(name "MPN")
+				)
+				(field
+					(name "Manufacturer")
+				)
+				(field
+					(name "Specification") "RF pi network shunt (tuning), not fitted")
+				(field
+					(name "Footprint") "ASPEX_OBC:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "RF pi network shunt (tuning), not fitted")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "")
+			)
+			(property
+				(name "Specification")
+				(value "RF pi network shunt (tuning), not fitted")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "dnp")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f6da5f05-5829-55ff-82c0-507523dadf40")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "100nF")
+			(footprint "ASPEX_OBC:C_0603_1608Metric")
+			(description "50V X7R")
+			(fields
+				(field
+					(name "MPN") "GRM188R71H104KA93D")
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Specification") "50V X7R")
+				(field
+					(name "Footprint") "ASPEX_OBC:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "50V X7R")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71H104KA93D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Specification")
+				(value "50V X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "73f0a52e-ddc1-5bf1-9048-1d22a9df6fe1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C9")
+			(value "1uF")
+			(footprint "ASPEX_OBC:C_0603_1608Metric")
+			(description "25V X7R")
+			(fields
+				(field
+					(name "MPN") "GRM188R71E105KA12D")
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Specification") "25V X7R")
+				(field
+					(name "Footprint") "ASPEX_OBC:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "25V X7R")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71E105KA12D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Specification")
+				(value "25V X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "06ee4b11-bd1c-458f-a5bf-a1a741871e23")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C10")
+			(value "100nF")
+			(footprint "ASPEX_OBC:C_0603_1608Metric")
+			(description "50V X7R")
+			(fields
+				(field
+					(name "MPN") "GRM188R71H104KA93D")
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Specification") "50V X7R")
+				(field
+					(name "Footprint") "ASPEX_OBC:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "50V X7R")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71H104KA93D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Specification")
+				(value "50V X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b49def14-f87c-4691-983d-a584e6faef7d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C12")
+			(value "100nF")
+			(footprint "ASPEX_OBC:C_0603_1608Metric")
+			(description "50V X7R")
+			(fields
+				(field
+					(name "MPN") "GRM188R71H104KA93D")
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Specification") "50V X7R")
+				(field
+					(name "Footprint") "ASPEX_OBC:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "50V X7R")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71H104KA93D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Specification")
+				(value "50V X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3016cbd4-b863-4daf-9f99-3896536a243d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C15")
+			(value "100nF")
+			(footprint "ASPEX_OBC:C_0603_1608Metric")
+			(description "50V X7R")
+			(fields
+				(field
+					(name "MPN") "GRM188R71H104KA93D")
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Specification") "50V X7R")
+				(field
+					(name "Footprint") "ASPEX_OBC:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "50V X7R")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71H104KA93D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Specification")
+				(value "50V X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e0aa3b71-88f3-4b05-a31b-0d4d4e494f76")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C16")
+			(value "1uF")
+			(footprint "ASPEX_OBC:C_0603_1608Metric")
+			(description "25V X7R")
+			(fields
+				(field
+					(name "MPN") "GRM188R71E105KA12D")
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Specification") "25V X7R")
+				(field
+					(name "Footprint") "ASPEX_OBC:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "25V X7R")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71E105KA12D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Specification")
+				(value "25V X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "960d472b-058d-49ad-8628-460bb48ff7ce")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C18")
+			(value "100nF")
+			(footprint "ASPEX_OBC:C_0603_1608Metric")
+			(description "50V X7R")
+			(fields
+				(field
+					(name "MPN") "GRM188R71H104KA93D")
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Specification") "50V X7R")
+				(field
+					(name "Footprint") "ASPEX_OBC:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "50V X7R")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71H104KA93D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Specification")
+				(value "50V X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6a4176f9-ee13-454a-80dc-dea5f6d622a0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C20")
+			(value "22uF")
+			(footprint "ASPEX_OBC:C_0805_2012Metric")
+			(description "10V X5R (ESP32 bulk, Wi-Fi bursts)")
+			(fields
+				(field
+					(name "MPN") "GRM21BR61A226ME44L")
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Specification") "10V X5R (ESP32 bulk, Wi-Fi bursts)")
+				(field
+					(name "Footprint") "ASPEX_OBC:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "10V X5R (ESP32 bulk, Wi-Fi bursts)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM21BR61A226ME44L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Specification")
+				(value "10V X5R (ESP32 bulk, Wi-Fi bursts)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ee101f6f-83a4-4790-aa97-dad2573e6f86")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C22")
+			(value "1uF")
+			(footprint "ASPEX_OBC:C_0603_1608Metric")
+			(description "25V X7R (EN delay)")
+			(fields
+				(field
+					(name "MPN") "GRM188R71E105KA12D")
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Specification") "25V X7R (EN delay)")
+				(field
+					(name "Footprint") "ASPEX_OBC:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "25V X7R (EN delay)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71E105KA12D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Specification")
+				(value "25V X7R (EN delay)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ad981862-e47b-4e05-a25a-cf5a8ab075e6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "Red LED")
+			(footprint "ASPEX_OBC:LED_0603_1608Metric")
+			(description "Power LED (+3V3)")
+			(fields
+				(field
+					(name "MPN") "150060RS75000")
+				(field
+					(name "Manufacturer") "Wurth Elektronik")
+				(field
+					(name "Specification") "Power LED (+3V3)")
+				(field
+					(name "Footprint") "ASPEX_OBC:LED_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Power LED (+3V3)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "150060RS75000")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Wurth Elektronik")
+			)
+			(property
+				(name "Specification")
+				(value "Power LED (+3V3)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "62f0eb76-9c8e-4776-8d32-5536956d9c78")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "Green LED")
+			(footprint "ASPEX_OBC:LED_0603_1608Metric")
+			(description "Status LED (IO45)")
+			(fields
+				(field
+					(name "MPN") "150060GS75000")
+				(field
+					(name "Manufacturer") "Wurth Elektronik")
+				(field
+					(name "Specification") "Status LED (IO45)")
+				(field
+					(name "Footprint") "ASPEX_OBC:LED_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Status LED (IO45)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "150060GS75000")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Wurth Elektronik")
+			)
+			(property
+				(name "Specification")
+				(value "Status LED (IO45)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c25a5930-6804-4ecf-bc65-6bf48ac1aac2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "H1")
+			(value "M3")
+			(footprint "ASPEX_OBC:ASPEX_MountingHole_M3_Stack")
+			(description "M3 hole 3.2 mm, 6 mm pad, isolated (chassis bond on EPS-A only)")
+			(fields
+				(field
+					(name "MPN")
+				)
+				(field
+					(name "Manufacturer")
+				)
+				(field
+					(name "Specification") "M3 hole 3.2 mm, 6 mm pad, isolated (chassis bond on EPS-A only)")
+				(field
+					(name "Footprint") "ASPEX_OBC:ASPEX_MountingHole_M3_Stack")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "M3 hole 3.2 mm, 6 mm pad, isolated (chassis bond on EPS-A only)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "MountingHole_Pad")
+				(description "Mounting Hole with connection")
+			)
+			(property
+				(name "MPN")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "")
+			)
+			(property
+				(name "Specification")
+				(value "M3 hole 3.2 mm, 6 mm pad, isolated (chassis bond on EPS-A only)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1f386ce0-2ea5-55ba-bb62-87ee423cd666")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "H2")
+			(value "M3")
+			(footprint "ASPEX_OBC:ASPEX_MountingHole_M3_Stack")
+			(description "M3 hole 3.2 mm, 6 mm pad, isolated (chassis bond on EPS-A only)")
+			(fields
+				(field
+					(name "MPN")
+				)
+				(field
+					(name "Manufacturer")
+				)
+				(field
+					(name "Specification") "M3 hole 3.2 mm, 6 mm pad, isolated (chassis bond on EPS-A only)")
+				(field
+					(name "Footprint") "ASPEX_OBC:ASPEX_MountingHole_M3_Stack")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "M3 hole 3.2 mm, 6 mm pad, isolated (chassis bond on EPS-A only)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "MountingHole_Pad")
+				(description "Mounting Hole with connection")
+			)
+			(property
+				(name "MPN")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "")
+			)
+			(property
+				(name "Specification")
+				(value "M3 hole 3.2 mm, 6 mm pad, isolated (chassis bond on EPS-A only)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ff5e66b8-a746-523d-9fb1-c0dd405abe4c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "H3")
+			(value "M3")
+			(footprint "ASPEX_OBC:ASPEX_MountingHole_M3_Stack")
+			(description "M3 hole 3.2 mm, 6 mm pad, isolated (chassis bond on EPS-A only)")
+			(fields
+				(field
+					(name "MPN")
+				)
+				(field
+					(name "Manufacturer")
+				)
+				(field
+					(name "Specification") "M3 hole 3.2 mm, 6 mm pad, isolated (chassis bond on EPS-A only)")
+				(field
+					(name "Footprint") "ASPEX_OBC:ASPEX_MountingHole_M3_Stack")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "M3 hole 3.2 mm, 6 mm pad, isolated (chassis bond on EPS-A only)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "MountingHole_Pad")
+				(description "Mounting Hole with connection")
+			)
+			(property
+				(name "MPN")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "")
+			)
+			(property
+				(name "Specification")
+				(value "M3 hole 3.2 mm, 6 mm pad, isolated (chassis bond on EPS-A only)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "433e1f95-4e8a-54f7-aec9-4086a0030e15")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "H4")
+			(value "M3")
+			(footprint "ASPEX_OBC:ASPEX_MountingHole_M3_Stack")
+			(description "M3 hole 3.2 mm, 6 mm pad, isolated (chassis bond on EPS-A only)")
+			(fields
+				(field
+					(name "MPN")
+				)
+				(field
+					(name "Manufacturer")
+				)
+				(field
+					(name "Specification") "M3 hole 3.2 mm, 6 mm pad, isolated (chassis bond on EPS-A only)")
+				(field
+					(name "Footprint") "ASPEX_OBC:ASPEX_MountingHole_M3_Stack")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "M3 hole 3.2 mm, 6 mm pad, isolated (chassis bond on EPS-A only)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "MountingHole_Pad")
+				(description "Mounting Hole with connection")
+			)
+			(property
+				(name "MPN")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "")
+			)
+			(property
+				(name "Specification")
+				(value "M3 hole 3.2 mm, 6 mm pad, isolated (chassis bond on EPS-A only)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3c305d24-6268-55c2-bc63-f356339fcec7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "USB-C")
+			(footprint "ASPEX_OBC:USB_C_Receptacle_HRO_TYPE-C-31-M-12")
+			(description "USB 2.0 device: programming / debug (native USB) and bench supply")
+			(fields
+				(field
+					(name "MPN") "TYPE-C-31-M-12")
+				(field
+					(name "Manufacturer") "Korean Hroparts")
+				(field
+					(name "Specification") "USB 2.0 device: programming / debug (native USB) and bench supply")
+				(field
+					(name "Footprint") "ASPEX_OBC:USB_C_Receptacle_HRO_TYPE-C-31-M-12")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "USB 2.0 device: programming / debug (native USB) and bench supply")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "USB_C_Receptacle_USB2.0_16P")
+				(description "USB 2.0-only 16P Type-C Receptacle connector")
+			)
+			(property
+				(name "MPN")
+				(value "TYPE-C-31-M-12")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Korean Hroparts")
+			)
+			(property
+				(name "Specification")
+				(value "USB 2.0 device: programming / debug (native USB) and bench supply")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "usb universal serial bus type-C USB2.0")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "84b7b8e7-1b6c-4930-be07-e0b2bfc955be")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "S1")
+						)
+						(pin
+							(num "B1")
+						)
+						(pin
+							(num "B12")
+						)
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A12")
+						)
+						(pin
+							(num "A9")
+						)
+						(pin
+							(num "B4")
+						)
+						(pin
+							(num "B9")
+						)
+						(pin
+							(num "A4")
+						)
+						(pin
+							(num "A5")
+						)
+						(pin
+							(num "B5")
+						)
+						(pin
+							(num "A7")
+						)
+						(pin
+							(num "B7")
+						)
+						(pin
+							(num "A6")
+						)
+						(pin
+							(num "B6")
+						)
+						(pin
+							(num "A8")
+						)
+						(pin
+							(num "B8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "microSD")
+			(footprint "ASPEX_OBC:microSD_HC_Hirose_DM3AT-SF-PEJM5")
+			(description "microSD socket, push-push")
+			(fields
+				(field
+					(name "MPN") "DM3AT-SF-PEJM5")
+				(field
+					(name "Manufacturer") "Hirose")
+				(field
+					(name "Specification") "microSD socket, push-push")
+				(field
+					(name "Footprint") "ASPEX_OBC:microSD_HC_Hirose_DM3AT-SF-PEJM5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "microSD socket, push-push")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "Micro_SD_Card_Det_Hirose_DM3AT")
+				(description "Micro SD Card Socket with card detection pins")
+			)
+			(property
+				(name "MPN")
+				(value "DM3AT-SF-PEJM5")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Hirose")
+			)
+			(property
+				(name "Specification")
+				(value "microSD socket, push-push")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector SD microsd")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "microSD*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c02eab8c-a1a4-49ec-8eb5-b694640aa99f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "SH")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J4")
+			(value "ESQ-120-39-G-D")
+			(footprint "ASPEX_OBC:ASPEX_Stack_2x20_ESQ-120")
+			(description "Stack connector 2x20 2.54 mm, ASPEX stack standard (= J5 of the EPS boards)")
+			(fields
+				(field
+					(name "MPN") "ESQ-120-39-G-D")
+				(field
+					(name "Manufacturer") "Samtec")
+				(field
+					(name "Specification") "Stack connector 2x20 2.54 mm, ASPEX stack standard (= J5 of the EPS boards)")
+				(field
+					(name "Footprint") "ASPEX_OBC:ASPEX_Stack_2x20_ESQ-120")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Stack connector 2x20 2.54 mm, ASPEX stack standard (= J5 of the EPS boards)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "Conn_02x20_Odd_Even")
+				(description "Generic connector, double row, 02x20, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "ESQ-120-39-G-D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samtec")
+			)
+			(property
+				(name "Specification")
+				(value "Stack connector 2x20 2.54 mm, ASPEX stack standard (= J5 of the EPS boards)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e55d1c05-6106-4ee2-bdd7-f7c09769815e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "40")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J5")
+			(value "SMA")
+			(footprint "ASPEX_OBC:SMA_Amphenol_132289_EdgeMount")
+			(description "SMA jack, edge mount, 433 MHz antenna")
+			(fields
+				(field
+					(name "MPN") "132289")
+				(field
+					(name "Manufacturer") "Amphenol RF")
+				(field
+					(name "Specification") "SMA jack, edge mount, 433 MHz antenna")
+				(field
+					(name "Footprint") "ASPEX_OBC:SMA_Amphenol_132289_EdgeMount")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "SMA jack, edge mount, 433 MHz antenna")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "Conn_Coaxial")
+				(description "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)")
+			)
+			(property
+				(name "MPN")
+				(value "132289")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Amphenol RF")
+			)
+			(property
+				(name "Specification")
+				(value "SMA jack, edge mount, 433 MHz antenna")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "11ad787d-050f-450d-83c9-37f231a1cef6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "JP1")
+			(value "3V3_SEL")
+			(footprint "ASPEX_OBC:PinHeader_1x03_P2.54mm_Vertical")
+			(description "3.3 V source: 1-2 USB LDO (bench) / 2-3 stack +3V3 (EPS); shunt SNT-100-BK-G")
+			(fields
+				(field
+					(name "MPN") "TSW-103-07-G-S")
+				(field
+					(name "Manufacturer") "Samtec")
+				(field
+					(name "Specification") "3.3 V source: 1-2 USB LDO (bench) / 2-3 stack +3V3 (EPS); shunt SNT-100-BK-G")
+				(field
+					(name "Footprint") "ASPEX_OBC:PinHeader_1x03_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "3.3 V source: 1-2 USB LDO (bench) / 2-3 stack +3V3 (EPS); shunt SNT-100-BK-G")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "Jumper_3_Open")
+				(description "Jumper, 3-pole, both open")
+			)
+			(property
+				(name "MPN")
+				(value "TSW-103-07-G-S")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samtec")
+			)
+			(property
+				(name "Specification")
+				(value "3.3 V source: 1-2 USB LDO (bench) / 2-3 stack +3V3 (EPS); shunt SNT-100-BK-G")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Jumper SPDT")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Jumper* TestPoint*3Pads* TestPoint*Bridge* PinHeader*1x03*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ca6d7c3d-96a2-5e30-92a9-4bb003c1dcde")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L1")
+			(value "330nH")
+			(footprint "ASPEX_OBC:L_0402_1005Metric")
+			(description "Antenna port DC/ESD shunt (|Z| ~ 900 Ohm @ 433 MHz)")
+			(fields
+				(field
+					(name "MPN") "SDCL1005CR33JTDF")
+				(field
+					(name "Manufacturer") "Sunlord")
+				(field
+					(name "Specification") "Antenna port DC/ESD shunt (|Z| ~ 900 Ohm @ 433 MHz)")
+				(field
+					(name "Footprint") "ASPEX_OBC:L_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Antenna port DC/ESD shunt (|Z| ~ 900 Ohm @ 433 MHz)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "L")
+				(description "Inductor")
+			)
+			(property
+				(name "MPN")
+				(value "SDCL1005CR33JTDF")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Sunlord")
+			)
+			(property
+				(name "Specification")
+				(value "Antenna port DC/ESD shunt (|Z| ~ 900 Ohm @ 433 MHz)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "inductor choke coil reactor magnetic")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e9f97237-6569-4b3c-98b9-89a47e50fc8e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "5.1k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-075K1L")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-075K1L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "52570cfc-9211-44d7-8025-b35cc47387dd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "5.1k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-075K1L")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-075K1L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bd23c7e9-fac9-4b8c-b4c9-b7fcc1139c03")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "1k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-071KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-071KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4efa0a50-23b9-4c07-93b9-0ce3f3ec0f01")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "1k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-071KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-071KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "184112dc-2e9d-4b69-bb80-f4996125ec97")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "10k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5738649f-25a5-4b77-974a-49949e41681f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R11")
+			(value "10k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "66f365c4-39db-44d2-9b30-3088125fc05f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R12")
+			(value "100k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "793c39a0-8cf4-4e71-955e-2d9008fd2ffa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R13")
+			(value "10k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "514d81b2-8546-417c-8ed8-df91c3d157ed")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R14")
+			(value "0R")
+			(footprint "ASPEX_OBC:R_0402_1005Metric")
+			(description "RF pi network series element (tuning)")
+			(fields
+				(field
+					(name "MPN") "RC0402JR-070RL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "RF pi network series element (tuning)")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "RF pi network series element (tuning)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402JR-070RL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "RF pi network series element (tuning)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1def4d44-8fe2-5df0-a17a-16ed17266b9b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R15")
+			(value "10k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6d732670-5304-5cc0-b843-a89bf9eb66ea")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R16")
+			(value "10k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "377d4320-4d55-5fe1-b8c2-e9a57662b030")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R17")
+			(value "4.7k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-074K7L")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-074K7L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0d1d5031-6cfb-53d6-bf29-f5da16800e4b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R18")
+			(value "4.7k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-074K7L")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-074K7L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d0268b14-e4af-5053-a209-9f2ca596361a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R19")
+			(value "10k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e7ee13cd-d167-5044-bb9f-19cda531bef8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R20")
+			(value "10k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a9e32281-6ddd-5ffd-a307-03b0df603a4e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R21")
+			(value "4.7k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-074K7L")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-074K7L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b5e1f0ed-13cd-5e29-bc22-a859a2909c3d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R22")
+			(value "4.7k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-074K7L")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-074K7L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8dedf395-a616-57f6-99e8-394d2b715b8d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R25")
+			(value "10k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a03b3e70-4ec5-4dc5-b19f-c1e94424d5d9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R69")
+			(value "10k")
+			(footprint "ASPEX_OBC:R_0603_1608Metric")
+			(description "1% 0.1W")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Specification") "1% 0.1W")
+				(field
+					(name "Footprint") "ASPEX_OBC:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1% 0.1W")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Specification")
+				(value "1% 0.1W")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b9b2a026-88c6-4041-8614-774a340ac24d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "BOOT")
+			(footprint "ASPEX_OBC:SW_Push_1P1T_XKB_TS-1187A")
+			(description "BOOT push-button (IO0)")
+			(fields
+				(field
+					(name "MPN") "TS-1187A-B-A-B")
+				(field
+					(name "Manufacturer") "XKB")
+				(field
+					(name "Specification") "BOOT push-button (IO0)")
+				(field
+					(name "Footprint") "ASPEX_OBC:SW_Push_1P1T_XKB_TS-1187A")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "BOOT push-button (IO0)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "MPN")
+				(value "TS-1187A-B-A-B")
+			)
+			(property
+				(name "Manufacturer")
+				(value "XKB")
+			)
+			(property
+				(name "Specification")
+				(value "BOOT push-button (IO0)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4d478698-0378-4a00-a671-5c4bdbe9bc42")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW2")
+			(value "RESET")
+			(footprint "ASPEX_OBC:SW_Push_1P1T_XKB_TS-1187A")
+			(description "RESET push-button (EN)")
+			(fields
+				(field
+					(name "MPN") "TS-1187A-B-A-B")
+				(field
+					(name "Manufacturer") "XKB")
+				(field
+					(name "Specification") "RESET push-button (EN)")
+				(field
+					(name "Footprint") "ASPEX_OBC:SW_Push_1P1T_XKB_TS-1187A")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "RESET push-button (EN)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "MPN")
+				(value "TS-1187A-B-A-B")
+			)
+			(property
+				(name "Manufacturer")
+				(value "XKB")
+			)
+			(property
+				(name "Specification")
+				(value "RESET push-button (EN)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f068f19a-6e56-4d91-a1ac-f432a0c73f52")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP14")
+			(value "OBC_BOOT")
+			(footprint "ASPEX_OBC:TestPoint_Pad_D1.5mm")
+			(description "test pad (no component)")
+			(fields
+				(field
+					(name "MPN")
+				)
+				(field
+					(name "Manufacturer")
+				)
+				(field
+					(name "Specification") "test pad (no component)")
+				(field
+					(name "Footprint") "ASPEX_OBC:TestPoint_Pad_D1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test pad (no component)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "MPN")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "")
+			)
+			(property
+				(name "Specification")
+				(value "test pad (no component)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4ea6bd8b-7eb4-4e1d-8648-90923d9cef21")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP15")
+			(value "OBC_RST")
+			(footprint "ASPEX_OBC:TestPoint_Pad_D1.5mm")
+			(description "test pad (no component)")
+			(fields
+				(field
+					(name "MPN")
+				)
+				(field
+					(name "Manufacturer")
+				)
+				(field
+					(name "Specification") "test pad (no component)")
+				(field
+					(name "Footprint") "ASPEX_OBC:TestPoint_Pad_D1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test pad (no component)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "MPN")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "")
+			)
+			(property
+				(name "Specification")
+				(value "test pad (no component)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a18ab2e3-ec60-4b55-b488-d78b44ca2372")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "AMS1117-3.3")
+			(footprint "ASPEX_OBC:SOT-223-3_TabPin2")
+			(description "LDO 3.3 V 1 A (bench supply from USB VBUS)")
+			(fields
+				(field
+					(name "MPN") "AMS1117-3.3")
+				(field
+					(name "Manufacturer") "Advanced Monolithic Systems")
+				(field
+					(name "Specification") "LDO 3.3 V 1 A (bench supply from USB VBUS)")
+				(field
+					(name "Footprint") "ASPEX_OBC:SOT-223-3_TabPin2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LDO 3.3 V 1 A (bench supply from USB VBUS)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "AMS1117-3.3")
+				(description "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223")
+			)
+			(property
+				(name "MPN")
+				(value "AMS1117-3.3")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Advanced Monolithic Systems")
+			)
+			(property
+				(name "Specification")
+				(value "LDO 3.3 V 1 A (bench supply from USB VBUS)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "linear regulator ldo fixed positive")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?223*TabPin2*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "945501a3-eaf5-4eab-9565-d59846d6bdc1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "OV2640_Camera_Board")
+			(footprint "ASPEX_OBC:OV2640_Camera_Socket_2x09_P2.54mm")
+			(description "2x9 socket soldered on the OBC; Waveshare OV2640 Camera Board plugged on it (not assembled by JLCPCB)")
+			(fields
+				(field
+					(name "MPN") "SSW-109-01-T-D")
+				(field
+					(name "Manufacturer") "Samtec")
+				(field
+					(name "Specification") "2x9 socket soldered on the OBC; Waveshare OV2640 Camera Board plugged on it (not assembled by JLCPCB)")
+				(field
+					(name "Footprint") "ASPEX_OBC:OV2640_Camera_Socket_2x09_P2.54mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "2x9 socket soldered on the OBC; Waveshare OV2640 Camera Board plugged on it (not assembled by JLCPCB)")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "OV2640_Camera_Board")
+				(description "Waveshare OV2640 Camera Board (2 MP, DVP) plugged on a 2x9 2.54 mm socket")
+			)
+			(property
+				(name "MPN")
+				(value "SSW-109-01-T-D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samtec")
+			)
+			(property
+				(name "Specification")
+				(value "2x9 socket soldered on the OBC; Waveshare OV2640 Camera Board plugged on it (not assembled by JLCPCB)")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "camera OV2640 DVP")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5d2c3a50-00c3-48eb-9d20-0b83c7b328f1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "E22-400M22S")
+			(footprint "ASPEX_OBC:E22-400M22S")
+			(description "LoRa SX1268 433 MHz 22 dBm module, VCC 1.8-3.7 V")
+			(fields
+				(field
+					(name "MPN") "E22-400M22S")
+				(field
+					(name "Manufacturer") "EBYTE")
+				(field
+					(name "Specification") "LoRa SX1268 433 MHz 22 dBm module, VCC 1.8-3.7 V")
+				(field
+					(name "Footprint") "ASPEX_OBC:E22-400M22S")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LoRa SX1268 433 MHz 22 dBm module, VCC 1.8-3.7 V")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "E22-400M22S")
+				(description "EBYTE E22-400M22S LoRa module, SX1268, 410-493 MHz, 22 dBm, SPI, VCC 1.8-3.7 V")
+			)
+			(property
+				(name "MPN")
+				(value "E22-400M22S")
+			)
+			(property
+				(name "Manufacturer")
+				(value "EBYTE")
+			)
+			(property
+				(name "Specification")
+				(value "LoRa SX1268 433 MHz 22 dBm module, VCC 1.8-3.7 V")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LoRa SX1268 433MHz module")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "13648fce-9603-4082-bad8-d455c0b68bbd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U5")
+			(value "ESP32-S3-WROOM-1-N16R2")
+			(footprint "ASPEX_OBC:ESP32-S3-WROOM-1")
+			(description "MCU module, 16 MB flash, 2 MB quad PSRAM (IO35-IO37 free), PCB antenna")
+			(fields
+				(field
+					(name "MPN") "ESP32-S3-WROOM-1-N16R2")
+				(field
+					(name "Manufacturer") "Espressif")
+				(field
+					(name "Specification") "MCU module, 16 MB flash, 2 MB quad PSRAM (IO35-IO37 free), PCB antenna")
+				(field
+					(name "Footprint") "ASPEX_OBC:ESP32-S3-WROOM-1")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "MCU module, 16 MB flash, 2 MB quad PSRAM (IO35-IO37 free), PCB antenna")
+			)
+			(libsource
+				(lib "ASPEX_OBC")
+				(part "ESP32-S3-WROOM-1")
+				(description "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD")
+			)
+			(property
+				(name "MPN")
+				(value "ESP32-S3-WROOM-1-N16R2")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Espressif")
+			)
+			(property
+				(name "Specification")
+				(value "MCU module, 16 MB flash, 2 MB quad PSRAM (IO35-IO37 free), PCB antenna")
+			)
+			(property
+				(name "Sheetname")
+				(value "OBC_COMMS_ASPEX")
+			)
+			(property
+				(name "Sheetfile")
+				(value "OBC_COMMS_ASPEX.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "RF Radio BT ESP ESP32-S3 Espressif onboard PCB antenna")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d2c89f22-c8da-4610-8da4-d77286d0b910")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "25")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "ASPEX_OBC")
+			(part "AMS1117-3.3")
+			(description "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223")
+			(docs "http://www.advanced-monolithic.com/pdf/ds1117.pdf")
+			(footprints
+				(fp "SOT?223*TabPin2*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "AMS1117-3.3")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-223-3_TabPin2")
+				(field
+					(name "Datasheet") "http://www.advanced-monolithic.com/pdf/ds1117.pdf")
+				(field
+					(name "Description") "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "VO")
+					(type "power_out")
+				)
+				(pin
+					(num "3")
+					(name "VI")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "ASPEX_OBC")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ASPEX_OBC")
+			(part "Conn_02x20_Odd_Even")
+			(description "Generic connector, double row, 02x20, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_02x20_Odd_Even")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, double row, 02x20, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "Pin_7")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "Pin_8")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "Pin_9")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "Pin_10")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "Pin_11")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "Pin_12")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "Pin_13")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "Pin_14")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "Pin_15")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "Pin_16")
+					(type "passive")
+				)
+				(pin
+					(num "17")
+					(name "Pin_17")
+					(type "passive")
+				)
+				(pin
+					(num "18")
+					(name "Pin_18")
+					(type "passive")
+				)
+				(pin
+					(num "19")
+					(name "Pin_19")
+					(type "passive")
+				)
+				(pin
+					(num "20")
+					(name "Pin_20")
+					(type "passive")
+				)
+				(pin
+					(num "21")
+					(name "Pin_21")
+					(type "passive")
+				)
+				(pin
+					(num "22")
+					(name "Pin_22")
+					(type "passive")
+				)
+				(pin
+					(num "23")
+					(name "Pin_23")
+					(type "passive")
+				)
+				(pin
+					(num "24")
+					(name "Pin_24")
+					(type "passive")
+				)
+				(pin
+					(num "25")
+					(name "Pin_25")
+					(type "passive")
+				)
+				(pin
+					(num "26")
+					(name "Pin_26")
+					(type "passive")
+				)
+				(pin
+					(num "27")
+					(name "Pin_27")
+					(type "passive")
+				)
+				(pin
+					(num "28")
+					(name "Pin_28")
+					(type "passive")
+				)
+				(pin
+					(num "29")
+					(name "Pin_29")
+					(type "passive")
+				)
+				(pin
+					(num "30")
+					(name "Pin_30")
+					(type "passive")
+				)
+				(pin
+					(num "31")
+					(name "Pin_31")
+					(type "passive")
+				)
+				(pin
+					(num "32")
+					(name "Pin_32")
+					(type "passive")
+				)
+				(pin
+					(num "33")
+					(name "Pin_33")
+					(type "passive")
+				)
+				(pin
+					(num "34")
+					(name "Pin_34")
+					(type "passive")
+				)
+				(pin
+					(num "35")
+					(name "Pin_35")
+					(type "passive")
+				)
+				(pin
+					(num "36")
+					(name "Pin_36")
+					(type "passive")
+				)
+				(pin
+					(num "37")
+					(name "Pin_37")
+					(type "passive")
+				)
+				(pin
+					(num "38")
+					(name "Pin_38")
+					(type "passive")
+				)
+				(pin
+					(num "39")
+					(name "Pin_39")
+					(type "passive")
+				)
+				(pin
+					(num "40")
+					(name "Pin_40")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ASPEX_OBC")
+			(part "Conn_Coaxial")
+			(description "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)")
+			(footprints
+				(fp "*BNC*")
+				(fp "*SMA*")
+				(fp "*SMB*")
+				(fp "*SMC*")
+				(fp "*Cinch*")
+				(fp "*LEMO*")
+				(fp "*UMRF*")
+				(fp "*MCX*")
+				(fp "*U.FL*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_Coaxial")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "In")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Ext")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ASPEX_OBC")
+			(part "E22-400M22S")
+			(description "EBYTE E22-400M22S LoRa module, SX1268, 410-493 MHz, 22 dBm, SPI, VCC 1.8-3.7 V")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "E22-400M22S")
+				(field
+					(name "Footprint") "ASPEX_OBC:E22-400M22S")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "EBYTE E22-400M22S LoRa module, SX1268, 410-493 MHz, 22 dBm, SPI, VCC 1.8-3.7 V")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "RXEN")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "TXEN")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "DIO2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "10")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "DIO1")
+					(type "output")
+				)
+				(pin
+					(num "14")
+					(name "BUSY")
+					(type "output")
+				)
+				(pin
+					(num "15")
+					(name "NRST")
+					(type "input")
+				)
+				(pin
+					(num "16")
+					(name "MISO")
+					(type "tri_state")
+				)
+				(pin
+					(num "17")
+					(name "MOSI")
+					(type "input")
+				)
+				(pin
+					(num "18")
+					(name "SCK")
+					(type "input")
+				)
+				(pin
+					(num "19")
+					(name "NSS")
+					(type "input")
+				)
+				(pin
+					(num "20")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "21")
+					(name "ANT")
+					(type "passive")
+				)
+				(pin
+					(num "22")
+					(name "GND")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ASPEX_OBC")
+			(part "ESP32-S3-WROOM-1")
+			(description "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD")
+			(docs "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "ESP32-S3-WROOM-1")
+				(field
+					(name "Footprint") "ASPEX_OBC:ESP32-S3-WROOM-1")
+				(field
+					(name "Datasheet") "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
+				(field
+					(name "Description") "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "3V3")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "IO4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "IO5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "IO6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "IO7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "IO15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "IO16")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "IO17")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "IO18")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "IO8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "USB_D-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "USB_D+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "IO3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "IO46")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "IO9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "IO10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "IO11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "20")
+					(name "IO12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "21")
+					(name "IO13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "22")
+					(name "IO14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "23")
+					(name "IO21")
+					(type "bidirectional")
+				)
+				(pin
+					(num "24")
+					(name "IO47")
+					(type "bidirectional")
+				)
+				(pin
+					(num "25")
+					(name "IO48")
+					(type "bidirectional")
+				)
+				(pin
+					(num "26")
+					(name "IO45")
+					(type "bidirectional")
+				)
+				(pin
+					(num "27")
+					(name "IO0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "28")
+					(name "IO35")
+					(type "bidirectional")
+				)
+				(pin
+					(num "29")
+					(name "IO36")
+					(type "bidirectional")
+				)
+				(pin
+					(num "30")
+					(name "IO37")
+					(type "bidirectional")
+				)
+				(pin
+					(num "31")
+					(name "IO38")
+					(type "bidirectional")
+				)
+				(pin
+					(num "32")
+					(name "IO39")
+					(type "bidirectional")
+				)
+				(pin
+					(num "33")
+					(name "IO40")
+					(type "bidirectional")
+				)
+				(pin
+					(num "34")
+					(name "IO41")
+					(type "bidirectional")
+				)
+				(pin
+					(num "35")
+					(name "IO42")
+					(type "bidirectional")
+				)
+				(pin
+					(num "36")
+					(name "RXD0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "37")
+					(name "TXD0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "38")
+					(name "IO2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "39")
+					(name "IO1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "40")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "41")
+					(name "GND")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ASPEX_OBC")
+			(part "Jumper_3_Open")
+			(description "Jumper, 3-pole, both open")
+			(footprints
+				(fp "Jumper*")
+				(fp "TestPoint*3Pads*")
+				(fp "TestPoint*Bridge*")
+				(fp "PinHeader*1x03*")
+			)
+			(fields
+				(field
+					(name "Reference") "JP")
+				(field
+					(name "Value") "Jumper_3_Open")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Jumper, 3-pole, both open")
+				(field
+					(name "KLC_S5.1") "This is a generic symbol, it has fp-filter, but no default footprint")
+				(field
+					(name "KLC_S3.3") "Graphical-Symbol: thickness is 6mm, fill is background")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "C")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "B")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ASPEX_OBC")
+			(part "L")
+			(description "Inductor")
+			(fields
+				(field
+					(name "Reference") "L")
+				(field
+					(name "Value") "L")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Inductor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ASPEX_OBC")
+			(part "LED")
+			(description "Light emitting diode")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ASPEX_OBC")
+			(part "Micro_SD_Card_Det_Hirose_DM3AT")
+			(description "Micro SD Card Socket with card detection pins")
+			(docs "https://www.hirose.com/product/en/download_file/key_name/DM3/category/Catalog/doc_file_id/49662/?file_category_id=4&item_id=195&is_series=1")
+			(footprints
+				(fp "microSD*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Micro_SD_Card_Det_Hirose_DM3AT")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "https://www.hirose.com/product/en/download_file/key_name/DM3/category/Catalog/doc_file_id/49662/?file_category_id=4&item_id=195&is_series=1")
+				(field
+					(name "Description") "Micro SD Card Socket with card detection pins")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "DAT2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "2")
+					(name "DAT3/CD")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "CMD")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "CLK")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "7")
+					(name "DAT0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "DAT1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "DET_B")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "DET_A")
+					(type "passive")
+				)
+				(pin
+					(num "SH")
+					(name "SHIELD")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ASPEX_OBC")
+			(part "MountingHole_Pad")
+			(description "Mounting Hole with connection")
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "MountingHole_Pad")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole with connection")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "ASPEX_OBC")
+			(part "OV2640_Camera_Board")
+			(description "Waveshare OV2640 Camera Board (2 MP, DVP) plugged on a 2x9 2.54 mm socket")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "OV2640_Camera_Board")
+				(field
+					(name "Footprint") "ASPEX_OBC:OV2640_Camera_Socket_2x09_P2.54mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Waveshare OV2640 Camera Board (2 MP, DVP) plugged on a 2x9 2.54 mm socket")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "3V3")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "SIOC")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "VSYNC")
+					(type "output")
+				)
+				(pin
+					(num "4")
+					(name "PCLK")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "D9")
+					(type "output")
+				)
+				(pin
+					(num "6")
+					(name "D7")
+					(type "output")
+				)
+				(pin
+					(num "7")
+					(name "D5")
+					(type "output")
+				)
+				(pin
+					(num "8")
+					(name "D3")
+					(type "output")
+				)
+				(pin
+					(num "9")
+					(name "RESET")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "PWDN")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "D2")
+					(type "output")
+				)
+				(pin
+					(num "12")
+					(name "D4")
+					(type "output")
+				)
+				(pin
+					(num "13")
+					(name "D6")
+					(type "output")
+				)
+				(pin
+					(num "14")
+					(name "D8")
+					(type "output")
+				)
+				(pin
+					(num "15")
+					(name "XCLK")
+					(type "input")
+				)
+				(pin
+					(num "16")
+					(name "HREF")
+					(type "output")
+				)
+				(pin
+					(num "17")
+					(name "SIOD")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "ASPEX_OBC")
+			(part "R")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ASPEX_OBC")
+			(part "SW_Push")
+			(description "Push button switch, generic, two pins")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW_Push")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Push button switch, generic, two pins")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ASPEX_OBC")
+			(part "TestPoint")
+			(description "test point")
+			(fields
+				(field
+					(name "Reference") "TP")
+				(field
+					(name "Value") "TestPoint")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ASPEX_OBC")
+			(part "USB_C_Receptacle_USB2.0_16P")
+			(description "USB 2.0-only 16P Type-C Receptacle connector")
+			(docs "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "USB_C_Receptacle_USB2.0_16P")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
+				(field
+					(name "Description") "USB 2.0-only 16P Type-C Receptacle connector")
+			)
+			(pins
+				(pin
+					(num "A1")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "A4")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "A5")
+					(name "CC1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A6")
+					(name "D+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A7")
+					(name "D-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A8")
+					(name "SBU1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A9")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "A12")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B1")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B4")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "B5")
+					(name "CC2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B6")
+					(name "D+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B7")
+					(name "D-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B8")
+					(name "SBU2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B9")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "B12")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "S1")
+					(name "SHIELD")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "ASPEX_OBC")
+			(uri "${KIPRJMOD}/../lib/ASPEX_OBC.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+3V3")
+			(class "PWR")
+			(node
+				(ref "C10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C20")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "4")
+				(pinfunction "VDD_4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "JP1")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R17")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R18")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R20")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R21")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R22")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R25")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R69")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "3V3_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "9")
+				(pinfunction "VCC_9")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "2")
+				(pinfunction "3V3_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "2")
+			(name "+5V_USB")
+			(class "PWR")
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A4")
+				(pinfunction "VBUS_A4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A9")
+				(pinfunction "VBUS_A9")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B4")
+				(pinfunction "VBUS_B4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B9")
+				(pinfunction "VBUS_B9")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "VI_3")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "3")
+			(name "/+3V3_LDO")
+			(class "PWR")
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "JP1")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "VO_2")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "4")
+			(name "/+3V3_STACK")
+			(class "PWR")
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "17")
+				(pinfunction "Pin_17_17")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "33")
+				(pinfunction "Pin_33_33")
+				(pintype "passive")
+			)
+			(node
+				(ref "JP1")
+				(pin "3")
+				(pinfunction "B_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/CAM_D0")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "11")
+				(pinfunction "D2_11")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "4")
+				(pinfunction "IO4_4")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "6")
+			(name "/CAM_D1")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "D3_8")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "5")
+				(pinfunction "IO5_5")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "7")
+			(name "/CAM_D2")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "12")
+				(pinfunction "D4_12")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "6")
+				(pinfunction "IO6_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "8")
+			(name "/CAM_D3")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "D5_7")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "7")
+				(pinfunction "IO7_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "9")
+			(name "/CAM_D4")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "13")
+				(pinfunction "D6_13")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "12")
+				(pinfunction "IO8_12")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "10")
+			(name "/CAM_D5")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "D7_6")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "17")
+				(pinfunction "IO9_17")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "11")
+			(name "/CAM_D6")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "14")
+				(pinfunction "D8_14")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "18")
+				(pinfunction "IO10_18")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "12")
+			(name "/CAM_D7")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "D9_5")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "19")
+				(pinfunction "IO11_19")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "13")
+			(name "/CAM_HREF")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "16")
+				(pinfunction "HREF_16")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "21")
+				(pinfunction "IO13_21")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "14")
+			(name "/CAM_PCLK")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "PCLK_4")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "20")
+				(pinfunction "IO12_20")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "15")
+			(name "/CAM_PWDN")
+			(class "Default")
+			(node
+				(ref "R19")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "10")
+				(pinfunction "PWDN_10")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "15")
+				(pinfunction "IO3_15")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "16")
+			(name "/CAM_RESET")
+			(class "Default")
+			(node
+				(ref "C5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R20")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "9")
+				(pinfunction "RESET_9")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "8")
+				(pinfunction "IO15_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "17")
+			(name "/CAM_SIOC")
+			(class "Default")
+			(node
+				(ref "R17")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "SIOC_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "10")
+				(pinfunction "IO17_10")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "18")
+			(name "/CAM_SIOD")
+			(class "Default")
+			(node
+				(ref "R18")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "17")
+				(pinfunction "SIOD_17")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "25")
+				(pinfunction "IO48_25")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "19")
+			(name "/CAM_VSYNC")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "VSYNC_3")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "22")
+				(pinfunction "IO14_22")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "20")
+			(name "/CAM_XCLK")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "15")
+				(pinfunction "XCLK_15")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "16")
+				(pinfunction "IO46_16")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "21")
+			(name "/CC1")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A5")
+				(pinfunction "CC1_A5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "/CC2")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B5")
+				(pinfunction "CC2_B5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "/E22_ANT")
+			(class "RF")
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "21")
+				(pinfunction "ANT_21")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "/E22_BUSY")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "14")
+				(pinfunction "BUSY_14")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "31")
+				(pinfunction "IO38_31")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "25")
+			(name "/E22_DIO1")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "13")
+				(pinfunction "DIO1_13")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "32")
+				(pinfunction "IO39_32")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "26")
+			(name "/E22_NRST")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "15")
+				(pinfunction "NRST_15")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "38")
+				(pinfunction "IO2_38")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "27")
+			(name "/E22_NSS")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "19")
+				(pinfunction "NSS_19")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "39")
+				(pinfunction "IO1_39")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "28")
+			(name "/E22_RXEN")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "6")
+				(pinfunction "RXEN_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "33")
+				(pinfunction "IO40_33")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "29")
+			(name "/E22_TXEN")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "7")
+				(pinfunction "TXEN_7")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "9")
+				(pinfunction "IO16_9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "30")
+			(name "/I2C_SCL")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "13")
+				(pinfunction "Pin_13_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "R21")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "11")
+				(pinfunction "IO18_11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "31")
+			(name "/I2C_SDA")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "14")
+				(pinfunction "Pin_14_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "R22")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "23")
+				(pinfunction "IO21_23")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "32")
+			(name "/LED_STAT")
+			(class "Default")
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "26")
+				(pinfunction "IO45_26")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "33")
+			(name "/OBC_BOOT")
+			(class "Default")
+			(node
+				(ref "R69")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP14")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "27")
+				(pinfunction "IO0_27")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "34")
+			(name "/OBC_RST")
+			(class "Default")
+			(node
+				(ref "C22")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R25")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP15")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "3")
+				(pinfunction "EN_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "35")
+			(name "/RF_ANT")
+			(class "RF")
+			(node
+				(ref "J5")
+				(pin "1")
+				(pinfunction "In_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "36")
+			(name "/SD_CLK")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "5")
+				(pinfunction "CLK_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "28")
+				(pinfunction "IO35_28")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "37")
+			(name "/SD_CMD")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "3")
+				(pinfunction "CMD_3")
+				(pintype "input")
+			)
+			(node
+				(ref "R11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "29")
+				(pinfunction "IO36_29")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "38")
+			(name "/SD_D0")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "7")
+				(pinfunction "DAT0_7")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "30")
+				(pinfunction "IO37_30")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "39")
+			(name "/SD_D1")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "8")
+				(pinfunction "DAT1_8")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R15")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "40")
+			(name "/SD_D2")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "DAT2_1")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R16")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "41")
+			(name "/SD_D3")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "DAT3/CD_2")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "42")
+			(name "/SPI_MISO")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "11")
+				(pinfunction "Pin_11_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "16")
+				(pinfunction "MISO_16")
+				(pintype "tri_state")
+			)
+			(node
+				(ref "U5")
+				(pin "34")
+				(pinfunction "IO41_34")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "43")
+			(name "/SPI_MOSI")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "16")
+				(pinfunction "Pin_16_16")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "17")
+				(pinfunction "MOSI_17")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "35")
+				(pinfunction "IO42_35")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "44")
+			(name "/SPI_SCK")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "15")
+				(pinfunction "Pin_15_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "18")
+				(pinfunction "SCK_18")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "24")
+				(pinfunction "IO47_24")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "45")
+			(name "/UART_RX")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "20")
+				(pinfunction "Pin_20_20")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "36")
+				(pinfunction "RXD0_36")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "46")
+			(name "/UART_TX")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "19")
+				(pinfunction "Pin_19_19")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "37")
+				(pinfunction "TXD0_37")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "47")
+			(name "/USB_DM")
+			(class "USB")
+			(node
+				(ref "J1")
+				(pin "A7")
+				(pinfunction "D-_A7")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J1")
+				(pin "B7")
+				(pinfunction "D-_B7")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "13")
+				(pinfunction "USB_D-_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "48")
+			(name "/USB_DP")
+			(class "USB")
+			(node
+				(ref "J1")
+				(pin "A6")
+				(pinfunction "D+_A6")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J1")
+				(pin "B6")
+				(pinfunction "D+_B6")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "14")
+				(pinfunction "USB_D+_14")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "49")
+			(name "GND")
+			(class "GND")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C20")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C22")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A1")
+				(pinfunction "GND_A1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A12")
+				(pinfunction "GND_A12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B1")
+				(pinfunction "GND_B1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B12")
+				(pinfunction "GND_B12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "S1")
+				(pinfunction "SHIELD_S1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "6")
+				(pinfunction "VSS_6")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J3")
+				(pin "SH")
+				(pinfunction "SHIELD_SH")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "18")
+				(pinfunction "Pin_18_18")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "36")
+				(pinfunction "Pin_36_36")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "7")
+				(pinfunction "Pin_7_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "8")
+				(pinfunction "Pin_8_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "2")
+				(pinfunction "Ext_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "18")
+				(pinfunction "GND_18")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "10")
+				(pinfunction "GND_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "11")
+				(pinfunction "GND_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "12")
+				(pinfunction "GND_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "20")
+				(pinfunction "GND_20")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "22")
+				(pinfunction "GND_22")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "5")
+				(pinfunction "GND_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "40")
+				(pinfunction "GND_40")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "41")
+				(pinfunction "GND_41")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "50")
+			(name "Net-(D1-A)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "51")
+			(name "Net-(D3-A)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "52")
+			(name "unconnected-(H1-Pad1)")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "53")
+			(name "unconnected-(H2-Pad1)")
+			(class "Default")
+			(node
+				(ref "H2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "54")
+			(name "unconnected-(H3-Pad1)")
+			(class "Default")
+			(node
+				(ref "H3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "55")
+			(name "unconnected-(H4-Pad1)")
+			(class "Default")
+			(node
+				(ref "H4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "56")
+			(name "unconnected-(J1-SBU1-PadA8)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A8")
+				(pinfunction "SBU1_A8")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "57")
+			(name "unconnected-(J1-SBU2-PadB8)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B8")
+				(pinfunction "SBU2_B8")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "58")
+			(name "unconnected-(J3-DET_A-Pad10)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "10")
+				(pinfunction "DET_A_10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "59")
+			(name "unconnected-(J3-DET_B-Pad9)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "9")
+				(pinfunction "DET_B_9")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "60")
+			(name "unconnected-(J4-Pin_3-Pad3)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "61")
+			(name "unconnected-(J4-Pin_4-Pad4)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "62")
+			(name "unconnected-(J4-Pin_5-Pad5)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "63")
+			(name "unconnected-(J4-Pin_6-Pad6)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "64")
+			(name "unconnected-(J4-Pin_9-Pad9)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "9")
+				(pinfunction "Pin_9_9")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "65")
+			(name "unconnected-(J4-Pin_10-Pad10)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "10")
+				(pinfunction "Pin_10_10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "66")
+			(name "unconnected-(J4-Pin_12-Pad12)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "12")
+				(pinfunction "Pin_12_12")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "67")
+			(name "unconnected-(J4-Pin_21-Pad21)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "21")
+				(pinfunction "Pin_21_21")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "68")
+			(name "unconnected-(J4-Pin_22-Pad22)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "22")
+				(pinfunction "Pin_22_22")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "69")
+			(name "unconnected-(J4-Pin_23-Pad23)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "23")
+				(pinfunction "Pin_23_23")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "70")
+			(name "unconnected-(J4-Pin_24-Pad24)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "24")
+				(pinfunction "Pin_24_24")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "71")
+			(name "unconnected-(J4-Pin_25-Pad25)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "25")
+				(pinfunction "Pin_25_25")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "72")
+			(name "unconnected-(J4-Pin_26-Pad26)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "26")
+				(pinfunction "Pin_26_26")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "73")
+			(name "unconnected-(J4-Pin_27-Pad27)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "27")
+				(pinfunction "Pin_27_27")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "74")
+			(name "unconnected-(J4-Pin_28-Pad28)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "28")
+				(pinfunction "Pin_28_28")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "75")
+			(name "unconnected-(J4-Pin_29-Pad29)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "29")
+				(pinfunction "Pin_29_29")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "76")
+			(name "unconnected-(J4-Pin_30-Pad30)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "30")
+				(pinfunction "Pin_30_30")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "77")
+			(name "unconnected-(J4-Pin_31-Pad31)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "31")
+				(pinfunction "Pin_31_31")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "78")
+			(name "unconnected-(J4-Pin_32-Pad32)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "32")
+				(pinfunction "Pin_32_32")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "79")
+			(name "unconnected-(J4-Pin_34-Pad34)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "34")
+				(pinfunction "Pin_34_34")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "80")
+			(name "unconnected-(J4-Pin_35-Pad35)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "35")
+				(pinfunction "Pin_35_35")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "81")
+			(name "unconnected-(J4-Pin_37-Pad37)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "37")
+				(pinfunction "Pin_37_37")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "82")
+			(name "unconnected-(J4-Pin_38-Pad38)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "38")
+				(pinfunction "Pin_38_38")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "83")
+			(name "unconnected-(J4-Pin_39-Pad39)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "39")
+				(pinfunction "Pin_39_39")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "84")
+			(name "unconnected-(J4-Pin_40-Pad40)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "40")
+				(pinfunction "Pin_40_40")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "85")
+			(name "unconnected-(U3-DIO2-Pad8)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "8")
+				(pinfunction "DIO2_8")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+	)
+)

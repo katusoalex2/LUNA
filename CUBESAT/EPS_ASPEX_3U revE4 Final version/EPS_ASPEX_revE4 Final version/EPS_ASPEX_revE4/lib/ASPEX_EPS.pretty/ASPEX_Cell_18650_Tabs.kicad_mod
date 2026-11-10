@@ -1,0 +1,149 @@
+(footprint "ASPEX_Cell_18650_Tabs"
+	(version 20241229)
+	(generator "aspex_fpgen")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Cellule Li-ion 18650 a cosses PCB (nickel 6 x 0,2 mm) soudees dans des fentes metallisees 0,8 x 6 mm. Axe de cellule selon X, + a gauche (x = -34), - a droite (x = +34). A placer sur la face inferieure de la carte EPS-A, jeu cellule/carte 1,2 mm ; maintien obligatoire par le berceau ASPEX_Battery_Cradle_2x18650")
+	(tags "ASPEX battery 18650 tab")
+	(property "Reference" "REF**"
+		(at 0 -11 0)
+		(layer "F.SilkS")
+		(uuid "d584a96c-a920-5da4-906d-4b993525918b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ASPEX_Cell_18650_Tabs"
+		(at 0 11 0)
+		(layer "F.Fab")
+		(uuid "1babd8ee-3d89-5b31-85d6-95d3605fcdd2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "563c5560-1ae3-5175-b4db-1c2991f2c012")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Cellule Li-ion 18650 a cosses PCB (nickel 6 x 0,2 mm) soudees dans des fentes metallisees 0,8 x 6 mm. Axe de cellule selon X, + a gauche (x = -34), - a droite (x = +34). A placer sur la face inferieure de la carte EPS-A, jeu cellule/carte 1,2 mm ; maintien obligatoire par le berceau ASPEX_Battery_Cradle_2x18650"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f854bdb0-25b8-5b80-af05-b3c6c31396ab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "1" thru_hole oval
+		(at -34 0)
+		(size 2.4 7.6)
+		(drill oval 0.8 6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6a5ff073-ede7-51eb-909f-595386b9d302")
+	)
+	(pad "2" thru_hole oval
+		(at 34 0)
+		(size 2.4 7.6)
+		(drill oval 0.8 6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a2b960af-fd46-5ec4-b2a7-f2dfb8ea44b6")
+	)
+	(fp_rect
+		(start -32.6 -9.2)
+		(end 32.6 9.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b1e26ded-afe8-5eec-8de6-9883e4421f8f")
+	)
+	(fp_rect
+		(start -32.3 -9.35)
+		(end 32.3 9.35)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "581db258-a26c-5105-8644-f32e93ce890e")
+	)
+	(fp_text user "+"
+		(at -30 0 0)
+		(layer "F.SilkS")
+		(uuid "63d7519d-b6a5-55b9-a374-7adcb3046e1b")
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.4)
+			)
+		)
+	)
+	(fp_text user "-"
+		(at 30 0 0)
+		(layer "F.SilkS")
+		(uuid "ef1361bd-dc78-5952-9efc-976f42a481ba")
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.4)
+			)
+		)
+	)
+	(fp_rect
+		(start -35.7 -9.7)
+		(end 35.7 9.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e02fb903-0d85-5e8b-b62a-1d19ac3b414a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "29e5ce96-527b-5fbd-8d32-c22875591ee1")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+		)
+	)
+	(model "${KIPRJMOD}/../lib/ASPEX_EPS.3dshapes/ASPEX_Cell_18650_Tabs.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(embedded_fonts no)
+)
