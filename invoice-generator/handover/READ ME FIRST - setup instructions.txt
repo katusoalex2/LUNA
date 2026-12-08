@@ -1,0 +1,104 @@
+LUNA DYNAMICS – STAFF INVOICE GENERATOR
+Setup instructions for the website manager
+==========================================
+
+WHAT WE NEED
+------------
+1. Host the invoice generator on our website (or a subdomain of it).
+2. Make it STAFF-ONLY: behind a login or password. It produces Luna-branded invoices with
+   our bank details, so the public must not be able to open it.
+3. Add a "Create invoice" button that links to it, somewhere staff can reach it
+   (staff/admin area, or a discreet footer link – the login/password protects it either way).
+
+
+WHAT IT IS
+----------
+- A self-contained static web page: HTML + CSS + JavaScript. Files are in the  web/  folder.
+- No server code, no database, no build step, no npm, and no calls to outside services
+  (no CDNs, fonts, trackers or APIs).
+- Saved invoices, clients and settings are stored in each user's browser (localStorage).
+- PDFs are made with the browser's own print dialog ("Save as PDF").
+
+
+CHOOSE ONE OPTION, DEPENDING ON THE PLATFORM
+--------------------------------------------
+
+OPTION A – The site runs on WordPress  (easiest)
+  1. Plugins → Add New → Upload Plugin → upload  wordpress/luna-invoice-generator.zip → Activate.
+  2. Put this shortcode wherever the button should appear (Elementor "Shortcode" widget,
+     Gutenberg "Shortcode" block, a widget area, etc.):
+        [luna_invoice_button]
+     Options:  label="Create invoice"  align="left|center|right"  new_tab="yes|no"  show_login="no|yes"
+  3. Done. Access control is built in:
+     - The button renders ONLY for logged-in users with the capability "luna_create_invoices"
+       (given to Administrators and Editors on activation). Logged-out visitors see nothing.
+     - The generator lives at  https://<site>/?luna-invoice=1 . Logged-out users are redirected
+       to wp-login; logged-in users without the capability get a 403.
+     - The plugin inlines the app; direct access to its app/ folder is blocked by .htaccess
+       (Apache/LiteSpeed). On nginx, please add an equivalent deny rule for
+       /wp-content/plugins/luna-invoice-generator/app/ .
+     - Also adds an "Invoices" dashboard menu item and "+ New → Invoice" in the admin bar.
+     - To give access to staff with other roles, grant "luna_create_invoices" with a
+       role-editor plugin.
+     - Make sure page caching does not cache  ?luna-invoice=1  (most caches already skip
+       logged-in users and query strings).
+
+OPTION B – Our own hosting (cPanel, Apache, nginx, any server where you can upload files)
+  1. Upload the contents of  web/  to a folder, for example  /invoices/
+     → https://<our-domain>/invoices/
+  2. Password-protect that folder:
+     - cPanel: "Directory Privacy" (or "Password Protect Directories") on /invoices/, and create
+       a user/password for staff.
+     - Apache by hand: .htaccess in /invoices/ with
+           AuthType Basic
+           AuthName "Luna staff"
+           AuthUserFile /full/path/outside/webroot/.htpasswd
+           Require valid-user
+     - nginx:  location /invoices/ { auth_basic "Luna staff"; auth_basic_user_file /etc/nginx/.htpasswd; }
+     If the site already has its own staff login, putting /invoices/ behind that is even better.
+  3. Add the button (see "THE BUTTON" below) linking to https://<our-domain>/invoices/
+
+OPTION C – Hosted site builder that can't host our own files (Wix, Squarespace, Webflow,
+           Shopify, Google Sites, ...)
+  1. Host the  web/  folder on any static host on a subdomain, e.g.  invoices.<our-domain>
+     (Cloudflare Pages, Netlify, Vercel, GitHub Pages, or our existing hosting).
+  2. Put it behind access control on that host, e.g. Cloudflare Access (email login for named
+     staff) or the host's password-protection feature. Please do NOT leave it public.
+  3. Add a normal button/link in the site builder pointing to https://invoices.<our-domain>/
+     (open in a new tab). Please do not embed it in an iframe on a public page.
+
+
+THE BUTTON (options B and C)
+----------------------------
+Use the site's normal button element, or paste this HTML (change the href):
+
+  <a href="https://YOUR-DOMAIN/invoices/" target="_blank" rel="noopener"
+     style="display:inline-block;background:#1f3f8f;color:#fff;text-decoration:none;
+            font-weight:600;padding:12px 22px;border-radius:6px;font-family:sans-serif">
+    Create invoice
+  </a>
+
+Brand colours if you'd like to restyle it:  navy #1f3f8f,  maroon #660000.
+
+
+IMPORTANT
+---------
+- Please serve it over HTTPS.
+- Please keep the address stable once staff start using it. Saved data is tied to the exact
+  domain (browser localStorage), so moving it to a different domain or subdomain means staff
+  have to move their data (History → "Back up all data", then "Restore backup" on the new address).
+- index.html already has  <meta name="robots" content="noindex, nofollow"> . Please don't link
+  it from the sitemap or public navigation.
+- Updates: we'll send you replacement files (or a new plugin zip) – just overwrite the old ones.
+
+
+QUICK TEST WHEN IT'S LIVE
+-------------------------
+[ ] Logged out / private window: the button is hidden (or the page asks for a password/login).
+[ ] Opening the generator address directly while logged out also asks for a login/password.
+[ ] Logged in as staff: the button opens the generator and the Luna logo shows.
+[ ] Fill in a test invoice → "Download PDF" → print window → "Save as PDF" gives a 2-page A4
+    invoice (invoice + terms & conditions), with the coloured bars printed.
+[ ] Reload the page: the test invoice is still there under "History".
+
+Questions about the invoice content or layout: contact Alex (Luna Dynamics).

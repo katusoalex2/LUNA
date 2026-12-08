@@ -1,0 +1,646 @@
+{
+  "title": "Luna 3D Printing - Home",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "hide_title": "yes",
+    "content_width": {
+      "unit": "px",
+      "size": 1200,
+      "sizes": []
+    },
+    "background_background": "classic",
+    "background_color": "#0b0d12"
+  },
+  "content": [
+    {
+      "id": "lunahero01",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "justify_content": "center",
+        "align_items": "center",
+        "min_height": {
+          "unit": "px",
+          "size": 570,
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "30",
+          "bottom": "100",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#0b0d12",
+        "_element_id": "home"
+      },
+      "elements": [
+        {
+          "id": "lunatag001",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "LUNA DYNAMICS  /  DIGITAL TO PHYSICAL",
+            "header_size": "h6",
+            "align": "center",
+            "title_color": "#b5a7ff",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 13,
+              "sizes": []
+            },
+            "typography_letter_spacing": {
+              "unit": "px",
+              "size": 2,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "lunahd001",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Make your next idea tangible.",
+            "header_size": "h1",
+            "align": "center",
+            "title_color": "#f8f7ff",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 68,
+              "sizes": {
+                "tablet": 54,
+                "mobile": 40
+              }
+            },
+            "typography_font_weight": "700"
+          },
+          "elements": []
+        },
+        {
+          "id": "lunatxt001",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Upload a 3D model, choose how it should be made, and explore an estimate before production.</p>",
+            "align": "center",
+            "text_color": "#c0c2cf",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 18,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "lunabtn001",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "Configure a print",
+            "link": {
+              "url": "#print-configurator",
+              "is_external": "",
+              "nofollow": "",
+              "custom_attributes": ""
+            },
+            "align": "center",
+            "size": "lg",
+            "button_text_color": "#ffffff",
+            "background_color": "#7155df",
+            "border_radius": {
+              "unit": "px",
+              "top": "8",
+              "right": "8",
+              "bottom": "8",
+              "left": "8",
+              "isLinked": true
+            }
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "lunastep01",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "gap": {
+          "unit": "px",
+          "size": 22,
+          "column": "22",
+          "row": "22",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "84",
+          "right": "30",
+          "bottom": "84",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#f6f5f2",
+        "_element_id": "how-it-works"
+      },
+      "elements": [
+        {
+          "id": "lunastephd",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "From file to finished part",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#20232c"
+          },
+          "elements": []
+        },
+        {
+          "id": "lunasteps",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "gap": {
+              "unit": "px",
+              "size": 18,
+              "column": "18",
+              "row": "18",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "lunastep1",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "22",
+                  "right": "20",
+                  "bottom": "22",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#ffffff",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "lunastep1n",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "01  Upload",
+                    "header_size": "h4",
+                    "title_color": "#7155df"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "lunastep1t",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Start with your STL, OBJ, or 3MF design.</p>",
+                    "text_color": "#535967"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "lunastep2",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "22",
+                  "right": "20",
+                  "bottom": "22",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#ffffff",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "lunastep2n",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "02  Configure",
+                    "header_size": "h4",
+                    "title_color": "#7155df"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "lunastep2t",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Choose material, colour, finish, and infill.</p>",
+                    "text_color": "#535967"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "lunastep3",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "22",
+                  "right": "20",
+                  "bottom": "22",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#ffffff",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "lunastep3n",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "03  Review",
+                    "header_size": "h4",
+                    "title_color": "#7155df"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "lunastep3t",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Review an indicative cost before production.</p>",
+                    "text_color": "#535967"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "lunastep4",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "22",
+                  "right": "20",
+                  "bottom": "22",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#ffffff",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "lunastep4n",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "04  Make",
+                    "header_size": "h4",
+                    "title_color": "#7155df"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "lunastep4t",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Production begins after technical review.</p>",
+                    "text_color": "#535967"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lunaprint01",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "gap": {
+          "unit": "px",
+          "size": 20,
+          "column": "20",
+          "row": "20",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "84",
+          "right": "30",
+          "bottom": "84",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "_element_id": "print-configurator"
+      },
+      "elements": [
+        {
+          "id": "lunaprhd01",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Configure your print",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#20232c"
+          },
+          "elements": []
+        },
+        {
+          "id": "lunaprsh01",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Preview your model and explore material and finish options.</p>",
+            "align": "center",
+            "text_color": "#535967"
+          },
+          "elements": []
+        },
+        {
+          "id": "lunash01",
+          "elType": "widget",
+          "widgetType": "shortcode",
+          "settings": {
+            "shortcode": "[luna_print_configurator]"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "lunamat01",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "gap": {
+          "unit": "px",
+          "size": 20,
+          "column": "20",
+          "row": "20",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "30",
+          "bottom": "72",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#f6f5f2",
+        "_element_id": "materials"
+      },
+      "elements": [
+        {
+          "id": "lunamathd",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Materials for real-world parts",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#20232c"
+          },
+          "elements": []
+        },
+        {
+          "id": "lunamattx",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p style=\"text-align: center;\">PLA · PETG · ABS · TPU</p><p style=\"text-align: center;\">Colour and material availability are confirmed before production.</p>",
+            "text_color": "#535967"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "lunagallery",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "gap": {
+          "unit": "px",
+          "size": 18,
+          "column": "18",
+          "row": "18",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "76",
+          "right": "30",
+          "bottom": "76",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "_element_id": "gallery"
+      },
+      "elements": [
+        {
+          "id": "lunagalhd",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Made for ideas that need to become real",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#20232c"
+          },
+          "elements": []
+        },
+        {
+          "id": "lunagaltx",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p style=\"text-align: center;\">Replace this text with your own project photos, prototype stories, and customer-approved examples using Elementor.</p>",
+            "text_color": "#535967"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "lunacont01",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "justify_content": "center",
+        "align_items": "center",
+        "gap": {
+          "unit": "px",
+          "size": 18,
+          "column": "18",
+          "row": "18",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "76",
+          "right": "30",
+          "bottom": "76",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#171622",
+        "_element_id": "contact"
+      },
+      "elements": [
+        {
+          "id": "lunaconhd",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Need help with the design?",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#f8f7ff"
+          },
+          "elements": []
+        },
+        {
+          "id": "lunacontx",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Contact Luna Dynamics to discuss CAD modelling, prototypes, or a custom manufacturing request.</p>",
+            "align": "center",
+            "text_color": "#d2d0dc"
+          },
+          "elements": []
+        },
+        {
+          "id": "lunacbtn",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "Add your contact link",
+            "link": {
+              "url": "#",
+              "is_external": "",
+              "nofollow": "",
+              "custom_attributes": ""
+            },
+            "align": "center",
+            "button_text_color": "#ffffff",
+            "background_color": "#7155df"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

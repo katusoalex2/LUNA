@@ -1,0 +1,247 @@
+.luna-configurator {
+	--luna-ink: #20252f;
+	--luna-muted: #697386;
+	--luna-line: #e2e5ec;
+	--luna-soft: #f7f8fb;
+	--luna-violet: #7155df;
+	color: var(--luna-ink);
+	font-family: inherit;
+}
+
+.luna-configurator *,
+.luna-configurator *::before,
+.luna-configurator *::after {
+	box-sizing: border-box;
+}
+
+.luna-configurator__intro {
+	margin-bottom: 1.5rem;
+}
+
+.luna-configurator__eyebrow {
+	color: var(--luna-violet);
+	font-size: 0.72rem;
+	font-weight: 750;
+	letter-spacing: 0.12em;
+	margin: 0 0 0.45rem;
+}
+
+.luna-configurator__intro h2 {
+	font-size: clamp(1.7rem, 3vw, 2.4rem);
+	margin: 0 0 0.45rem;
+}
+
+.luna-configurator__intro > p:last-child {
+	color: var(--luna-muted);
+	margin: 0;
+}
+
+.luna-configurator__grid {
+	display: grid;
+	gap: 1.25rem;
+	grid-template-columns: minmax(240px, 0.8fr) minmax(0, 1.2fr);
+}
+
+.luna-configurator__controls,
+.luna-configurator__estimate {
+	background: #fff;
+	border: 1px solid var(--luna-line);
+	border-radius: 1rem;
+	padding: 1.15rem;
+}
+
+.luna-configurator__controls > label:not(.luna-configurator__upload):not(.luna-configurator__delivery) {
+	display: flex;
+	font-size: 0.88rem;
+	font-weight: 650;
+	justify-content: space-between;
+	margin: 1rem 0 0.4rem;
+}
+
+.luna-configurator__controls select {
+	background: #fff;
+	border: 1px solid var(--luna-line);
+	border-radius: 0.55rem;
+	color: var(--luna-ink);
+	font: inherit;
+	min-height: 2.8rem;
+	padding: 0.55rem 0.7rem;
+	width: 100%;
+}
+
+.luna-configurator__upload {
+	align-items: center;
+	background: var(--luna-soft);
+	border: 1px dashed #b9b5d7;
+	border-radius: 0.8rem;
+	cursor: pointer;
+	display: flex;
+	flex-direction: column;
+	gap: 0.35rem;
+	padding: 1.2rem 0.7rem;
+	text-align: center;
+}
+
+.luna-configurator__upload:focus-within {
+	outline: 2px solid var(--luna-violet);
+	outline-offset: 3px;
+}
+
+.luna-configurator__upload strong {
+	font-size: 0.95rem;
+}
+
+.luna-configurator__upload > span:last-of-type,
+.luna-configurator__hint,
+.luna-configurator__dimensions,
+.luna-configurator__status {
+	color: var(--luna-muted);
+	font-size: 0.8rem;
+}
+
+.luna-configurator__upload-icon {
+	align-items: center;
+	background: #ece9fa;
+	border-radius: 50%;
+	color: var(--luna-violet);
+	display: inline-flex;
+	font-size: 1.35rem;
+	height: 2.15rem;
+	justify-content: center;
+	width: 2.15rem;
+}
+
+.luna-configurator__file {
+	height: 1px;
+	opacity: 0;
+	position: absolute;
+	width: 1px;
+}
+
+.luna-configurator__status {
+	min-height: 1.2em;
+	overflow-wrap: anywhere;
+}
+
+.luna-configurator__controls input[type="range"] {
+	accent-color: var(--luna-violet);
+	width: 100%;
+}
+
+.luna-configurator__hint {
+	line-height: 1.5;
+	margin: 0.2rem 0 0;
+}
+
+.luna-configurator__delivery {
+	align-items: center;
+	display: flex;
+	font-size: 0.88rem;
+	gap: 0.55rem;
+	margin-top: 1rem;
+}
+
+.luna-configurator__delivery input {
+	accent-color: var(--luna-violet);
+	height: 1rem;
+	width: 1rem;
+}
+
+.luna-configurator__preview {
+	background:
+		radial-gradient(ellipse at 50% 90%, rgba(113, 85, 223, 0.1), transparent 58%),
+		var(--luna-soft);
+	border: 1px solid var(--luna-line);
+	border-radius: 1rem;
+	height: 350px;
+	overflow: hidden;
+	position: relative;
+}
+
+.luna-configurator__canvas {
+	display: none;
+	height: 100%;
+	width: 100%;
+}
+
+.luna-configurator__placeholder {
+	align-items: center;
+	color: var(--luna-muted);
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	justify-content: center;
+	text-align: center;
+}
+
+.luna-configurator__placeholder > span {
+	color: #a7a0cc;
+	font-size: 3rem;
+}
+
+.luna-configurator__placeholder p {
+	font-weight: 650;
+	margin: 0.25rem 0;
+}
+
+.luna-configurator__placeholder small {
+	font-size: 0.78rem;
+}
+
+.luna-configurator__dimensions {
+	margin: 0.5rem 0 0.8rem;
+}
+
+.luna-configurator__estimate {
+	margin-top: 0.85rem;
+}
+
+.luna-configurator__estimate-header {
+	align-items: center;
+	display: flex;
+	justify-content: space-between;
+}
+
+.luna-configurator__estimate-header h3 {
+	font-size: 1.65rem;
+	margin: 0;
+}
+
+.luna-configurator__estimate-header > span {
+	color: var(--luna-muted);
+	font-size: 0.8rem;
+}
+
+.luna-configurator__breakdown {
+	border-top: 1px solid var(--luna-line);
+	font-size: 0.88rem;
+	margin-top: 0.8rem;
+	padding-top: 0.7rem;
+}
+
+.luna-configurator__line {
+	display: flex;
+	justify-content: space-between;
+	padding: 0.2rem 0;
+}
+
+.luna-configurator__disclaimer {
+	color: var(--luna-muted);
+	font-size: 0.75rem;
+	line-height: 1.55;
+	margin: 0.7rem 0 0;
+}
+
+.luna-configurator__error {
+	color: #a4262c;
+}
+
+@media (max-width: 700px) {
+	.luna-configurator__grid {
+		grid-template-columns: 1fr;
+	}
+
+	.luna-configurator__preview {
+		height: 280px;
+	}
+}

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Luna Dynamics – Invoice Generator</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="toolbar no-print">
+  <div class="brand"><img src="assets/logo.png" alt=""><span>Invoice Generator</span></div>
+  <div class="actions">
+    <button id="btn-new" title="Start a blank invoice with the next number">New invoice</button>
+    <button id="btn-save" title="Save this invoice to history">Save</button>
+    <button id="btn-history">History</button>
+    <button id="btn-settings">Company settings</button>
+    <button id="btn-pdf" class="primary" title="Saves to history, then opens the print dialog — choose “Save as PDF”">Download PDF</button>
+  </div>
+</header>
+
+<main class="workspace">
+  <!-- ============ FORM ============ -->
+  <section class="form no-print" id="form">
+    <h2>Invoice details</h2>
+    <div class="grid2">
+      <label>Invoice no.<input id="f-number"></label>
+      <label>Date<input id="f-date" type="date"></label>
+      <label>Customer tax ID<input id="f-taxid" placeholder="e.g. P051234567X"></label>
+      <label>Currency
+        <select id="f-currency">
+          <option value="KES">KES</option>
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="GBP">GBP</option>
+        </select>
+      </label>
+    </div>
+
+    <h2>Bill to <span class="hint">pick a saved client or type a new one</span></h2>
+    <label>Customer name
+      <input id="f-cust-name" list="client-list" autocomplete="off">
+      <datalist id="client-list"></datalist>
+    </label>
+    <label>Address<textarea id="f-cust-address" rows="2"></textarea></label>
+    <div class="grid2">
+      <label>Country<input id="f-cust-country"></label>
+      <label>Email / phone (optional)<input id="f-cust-contact"></label>
+    </div>
+
+    <h2>Sale</h2>
+    <div class="grid2">
+      <label>Salesperson<input id="f-salesperson"></label>
+      <label>Job<input id="f-job"></label>
+      <label>Payment terms<input id="f-terms"></label>
+      <label>Due date<input id="f-due" type="date"></label>
+    </div>
+
+    <h2>Line items</h2>
+    <p class="hint block">Line total = Qty × Unit price × Other unit. Leave “Other unit” blank if it doesn't apply (e.g. use it for days or hours).</p>
+    <div id="items"></div>
+    <div class="row-buttons">
+      <button id="btn-add-item">+ Add item</button>
+      <button id="btn-add-misc">+ Miscellaneous</button>
+    </div>
+
+    <h2>Charges</h2>
+    <div class="grid2">
+      <label>Admin / overhead + tax rate (%)<input id="f-rate" type="number" step="0.01" min="0"></label>
+      <label>Discount (optional, amount)<input id="f-discount" type="number" step="0.01" min="0"></label>
+    </div>
+
+    <div class="totals-box">
+      <div><span>Subtotal</span><b id="t-sub"></b></div>
+      <div><span id="t-rate-label">Admin cost</span><b id="t-admin"></b></div>
+      <div id="t-disc-row"><span>Discount</span><b id="t-disc"></b></div>
+      <div class="grand"><span>Total</span><b id="t-total"></b></div>
+    </div>
+  </section>
+
+  <!-- ============ PREVIEW ============ -->
+  <section class="preview-wrap" id="preview-wrap">
+    <div id="preview"></div>
+  </section>
+</main>
+
+<!-- ============ HISTORY DIALOG ============ -->
+<dialog id="dlg-history" class="no-print">
+  <div class="dlg-head"><h2>Invoice history</h2><button class="x" data-close>&times;</button></div>
+  <input id="history-search" placeholder="Search by number or client…">
+  <table class="history">
+    <thead><tr><th>No.</th><th>Date</th><th>Client</th><th class="num">Total</th><th></th></tr></thead>
+    <tbody id="history-body"></tbody>
+  </table>
+  <div class="dlg-foot">
+    <button id="btn-export-csv">Export history (CSV)</button>
+    <button id="btn-backup">Back up all data</button>
+    <label class="filebtn">Restore backup<input type="file" id="backup-file" accept=".json"></label>
+  </div>
+</dialog>
+
+<!-- ============ SETTINGS DIALOG ============ -->
+<dialog id="dlg-settings" class="no-print wide">
+  <div class="dlg-head"><h2>Company settings</h2><button class="x" data-close>&times;</button></div>
+  <p class="hint block">These appear on every invoice. Saved on this computer.</p>
+  <div class="grid2">
+    <label>Company name<input id="s-name"></label>
+    <label>Sub-name line<input id="s-line2"></label>
+    <label>Email<input id="s-email"></label>
+    <label>Phone<input id="s-tel"></label>
+    <label>Footer city / postcode<input id="s-city"></label>
+    <label>Bottom banner text<input id="s-banner"></label>
+    <label>Admin cost label<input id="s-admin-label"></label>
+    <label>Default admin / tax rate (%)<input id="s-rate" type="number" step="0.01"></label>
+    <label>Default payment terms<input id="s-terms"></label>
+    <label>Invoice number prefix<input id="s-prefix"></label>
+    <label>Thank-you line<input id="s-thanks"></label>
+  </div>
+  <label>Bank details <span class="hint">one per line as <code>Label | value</code>; a line without “|” continues the line above</span>
+    <textarea id="s-bank" rows="9" class="mono"></textarea></label>
+  <label>Terms &amp; conditions (page 2) <span class="hint">lines starting with <code>#</code> are headings</span>
+    <textarea id="s-tc" rows="14" class="mono"></textarea></label>
+  <div class="dlg-foot">
+    <button id="btn-settings-reset">Restore defaults</button>
+    <button id="btn-settings-save" class="primary">Save settings</button>
+  </div>
+</dialog>
+
+<div id="toast" class="no-print"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
