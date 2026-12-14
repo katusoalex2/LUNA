@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bring your ideas to life with Luna's 3D printing service. Upload a model, get a quote, and follow your order.">
+  <meta name="theme-color" content="#111910">
+  <title>Luna 3D Printing | Ideas made tangible</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script type="module" src="/static/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Luna home"><span class="brand-mark">◒</span><span>LUNA<span class="brand-dot">.</span><small>3D PRINTING</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#how">How it works</a><a href="#materials">Materials</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="text-button" type="button" id="account-button">Sign in</button>
+      <a class="button button-dark header-cta" href="#studio">Start printing <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR IDEAS, MADE REAL</div>
+          <h1>From imagination<br>to <em>something real.</em></h1>
+          <p>Big idea or small detail, we're here to bring it to life. Upload your design and let's make something remarkable together.</p>
+          <div class="hero-actions"><a class="button button-lime" href="#studio">Start your project <span>↗</span></a><a class="link-arrow" href="#how">See how it works <span>↓</span></a></div>
+          <div class="hero-note"><span class="note-icon">✳</span> Thoughtfully made, layer by layer.</div>
+        </div>
+        <div class="hero-art" aria-label="Abstract illustration of a three-dimensional printed object">
+          <div class="art-grid"></div><div class="art-glow"></div>
+          <svg class="sculpture" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ring" x1="75" y1="70" x2="340" y2="340"><stop stop-color="#f2f7c5"/><stop offset=".45" stop-color="#b3d565"/><stop offset="1" stop-color="#455c30"/></linearGradient><linearGradient id="ring2" x1="120" y1="350" x2="300" y2="40"><stop stop-color="#344b29"/><stop offset=".55" stop-color="#a7ca62"/><stop offset="1" stop-color="#e6f4a8"/></linearGradient></defs>
+            <ellipse cx="204" cy="199" rx="119" ry="152" transform="rotate(42 204 199)" stroke="url(#ring)" stroke-width="46"/>
+            <ellipse cx="196" cy="201" rx="119" ry="152" transform="rotate(-42 196 201)" stroke="url(#ring2)" stroke-width="46" opacity=".96"/>
+            <ellipse cx="204" cy="199" rx="119" ry="152" transform="rotate(42 204 199)" stroke="#e0f0aa" stroke-width="1" opacity=".55"/>
+          </svg>
+          <div class="art-label"><span class="art-label-icon">✳</span><span>GOOD IDEAS<br><strong>TAKE SHAPE.</strong></span></div>
+          <div class="art-index">FIG. 01 / THE POSSIBILITIES ARE ENDLESS</div>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>DESIGNED BY YOU. MADE BY LUNA.</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="how">
+      <div><div class="section-kicker"><span>01</span> SIMPLE BY DESIGN</div><h2>Making things<br>should feel <em>easy.</em></h2></div>
+      <div class="intro-copy"><p>From first upload to final pickup, we've made every step simple. Because the best part should be seeing your idea come to life.</p><a class="underlink" href="#studio">Let's get started <span>↗</span></a></div>
+    </section>
+
+    <section class="steps section-wrap" aria-label="How it works">
+      <article><span class="step-number">01 / UPLOAD</span><div class="step-icon">↥</div><h3>Share your idea</h3><p>Upload your 3D model in STL, OBJ or 3MF format.</p></article>
+      <article><span class="step-number">02 / CUSTOMISE</span><div class="step-icon">◈</div><h3>Make it yours</h3><p>Choose an available print profile and delivery option.</p></article>
+      <article><span class="step-number">03 / CREATE</span><div class="step-icon">✳</div><h3>We bring it to life</h3><p>Review your quote, pay your deposit and track your order.</p></article>
+    </section>
+
+    <section class="studio section-wrap" id="studio">
+      <div class="section-head"><div><div class="section-kicker"><span>02</span> THE PRINT STUDIO</div><h2>Let's make <em>something.</em></h2><p>Have a model ready? Your next great idea starts here.</p></div><div class="studio-badge">YOUR PROJECT<br><strong>STARTS HERE ↘</strong></div></div>
+      <div id="studio-notice" class="notice" role="status" hidden></div>
+      <div class="studio-grid">
+        <div class="studio-main">
+          <div class="card upload-card">
+            <div class="card-heading"><div><span class="card-index">01</span><h3>Upload your model</h3><p>Start with your 3D design file.</p></div><span class="mini-tag">STL / OBJ / 3MF</span></div>
+            <label class="upload-zone" for="model-file"><span class="upload-icon">↑</span><strong>Choose a file to upload</strong><span>or drop it right here</span><small>STL, OBJ or 3MF · up to 20 MB by default</small></label>
+            <input id="model-file" type="file" accept=".stl,.obj,.3mf" hidden>
+            <p class="file-name" id="file-name">No file selected</p>
+            <div class="preview" id="preview" hidden><canvas id="model-canvas" aria-label="Interactive model preview"></canvas><p id="preview-status" aria-live="polite"></p></div>
+            <div class="field"><label for="saved-models">Or use a previously uploaded model</label><select id="saved-models"><option value="">Select a saved model</option></select></div>
+          </div>
+          <div class="card options-card">
+            <div class="card-heading"><div><span class="card-index">02</span><h3>Choose your finish</h3><p>Pick from the print configurations currently available.</p></div></div>
+            <div class="field-grid">
+              <div class="field"><label for="profile">Print configuration</label><select id="profile"><option value="">Loading configurations…</option></select></div>
+              <div class="field"><label for="delivery">Delivery or collection</label><select id="delivery"><option value="">Loading delivery options…</option></select></div>
+            </div>
+            <p class="help-text" id="profile-help">Each configuration includes its material, colour, quality and infill.</p>
+            <p class="help-text" id="delivery-help"></p>
+          </div>
+        </div>
+        <aside class="card quote-card">
+          <div class="quote-top"><span class="card-index">03</span><span class="mini-tag">ALL IN KES</span></div>
+          <h3>Your estimate</h3><p>A little transparency goes a long way. Your quote will appear here.</p>
+          <div id="quote-empty" class="quote-empty"><span>✳</span><strong>Ready when you are.</strong><p>Upload a model and choose your options to see your quote.</p></div>
+          <div id="quote-result" hidden>
+            <div id="quote-lines" class="quote-lines"></div>
+            <div class="total-row"><span>Estimated total</span><strong id="quote-total"></strong></div>
+            <div class="deposit-box"><span>Deposit to get started</span><strong id="quote-deposit"></strong><small id="quote-remainder"></small></div>
+            <p class="help-text" id="quote-expiry"></p>
+          </div>
+          <button class="button button-dark full" id="quote-button" type="button">Get my quote <span>↗</span></button>
+          <p class="tiny-note">Final production is subject to technical review.</p>
+        </aside>
+      </div>
+      <div class="card checkout-card" id="checkout" hidden>
+        <div class="card-heading"><div><span class="card-index">04</span><h3>Place your order</h3><p>You're almost there. We'll use these details for your order.</p></div></div>
+        <form id="order-form">
+          <div class="field-grid"><div class="field"><label for="order-phone">M-Pesa / contact phone</label><input id="order-phone" type="tel" placeholder="0712 345 678" maxlength="20" required></div><div class="field"><label for="order-address">Delivery address or pickup details</label><input id="order-address" maxlength="1000" placeholder="e.g. Pickup or your delivery address" required></div></div>
+          <div class="field"><label for="order-notes">Anything else? <span>(optional)</span></label><textarea id="order-notes" maxlength="2000" rows="2" placeholder="Tell us about your project"></textarea></div>
+          <button type="submit" class="button button-dark">Place order <span>↗</span></button>
+          <p class="help-text">You'll be able to request your M-Pesa payment after the order is placed.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="materials-section" id="materials"><div class="section-wrap materials-inner"><div><div class="section-kicker light"><span>03</span> MADE FOR YOUR IDEA</div><h2>Good things start<br>with the <em>right material.</em></h2><p>Different ideas need different finishes. Explore the materials Luna may offer, then choose from the configurations available in the studio.</p><a class="button button-outline" href="#studio">Explore configurations <span>↗</span></a></div><div class="material-list"><div><span>01</span><strong>PLA</strong><small>Versatile & approachable</small><b>↗</b></div><div><span>02</span><strong>PETG</strong><small>Durable & dependable</small><b>↗</b></div><div><span>03</span><strong>ABS</strong><small>Strong & heat-resistant</small><b>↗</b></div><div><span>04</span><strong>TPU</strong><small>Flexible & resilient</small><b>↗</b></div><p>Availability depends on Luna's current print profiles.</p></div></div></section>
+
+    <section class="orders-section section-wrap" id="orders">
+      <div class="section-head"><div><div class="section-kicker"><span>04</span> YOUR PROJECTS</div><h2>Follow the <em>journey.</em></h2><p>Your orders, updates and payments, all in one place.</p></div><button class="button button-light" id="refresh-orders" type="button">Refresh orders ↻</button></div>
+      <div id="orders-list" class="orders-list"><div class="empty-state">Sign in or continue as a guest to see your orders.</div></div>
+      <div id="order-detail" class="card order-detail" hidden></div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact"><div class="contact-copy"><div class="section-kicker"><span>05</span> LET'S TALK</div><h2>Have an idea,<br>but <em>no model?</em></h2><p>We're here for the sketches, questions and what-ifs. Tell us what you're thinking and our team can take it from there.</p><div class="contact-star">✳</div></div><form id="contact-form" class="card contact-form"><h3>Tell us about it.</h3><div class="field-grid"><div class="field"><label for="contact-name">Your name</label><input id="contact-name" maxlength="100" required placeholder="Jane Doe"></div><div class="field"><label for="contact-email">Email address</label><input id="contact-email" type="email" maxlength="254" required placeholder="jane@example.com"></div></div><div class="field"><label for="contact-kind">What can we help with?</label><select id="contact-kind"><option value="custom_design">Custom design request</option><option value="quotation">Quotation request</option><option value="contact">General enquiry</option></select></div><div class="field"><label for="contact-message">Your message</label><textarea id="contact-message" rows="4" maxlength="5000" required placeholder="Tell us a little about your idea..."></textarea></div><button class="button button-dark" type="submit">Send message <span>↗</span></button><p class="help-text" id="contact-status" role="status"></p></form></section>
+  </main>
+  <footer><div class="footer-top"><a class="brand footer-brand" href="#home"><span class="brand-mark">◒</span><span>LUNA<span class="brand-dot">.</span><small>3D PRINTING</small></span></a><p>Ideas are beautiful.<br>Let's make them tangible.</p><a href="#home">BACK TO TOP ↑</a></div><div class="footer-bottom"><span>© LUNA 3D PRINTING</span><span>FROM DIGITAL DESIGN TO PHYSICAL REALITY.</span></div></footer>
+
+  <dialog id="auth-dialog"><div class="dialog-head"><div><div class="section-kicker"><span>✳</span> WELCOME TO LUNA</div><h2>Let's get <em>started.</em></h2></div><button class="icon-button" id="close-auth" type="button" aria-label="Close">×</button></div><p class="dialog-intro">Sign in to keep track of your projects, or continue as a guest.</p><div class="tabs" role="tablist" aria-label="Account options"><button type="button" role="tab" aria-selected="true" data-auth="login">Sign in</button><button type="button" role="tab" aria-selected="false" data-auth="register">Create account</button><button type="button" role="tab" aria-selected="false" data-auth="guest">Guest</button></div><form id="auth-form"><div class="field" id="auth-name-field" hidden><label for="auth-name">Your name</label><input id="auth-name" maxlength="100" autocomplete="name"></div><div class="field" id="auth-email-field"><label for="auth-email">Email address</label><input id="auth-email" type="email" maxlength="254" autocomplete="email"></div><div class="field" id="auth-password-field"><label for="auth-password">Password</label><input id="auth-password" type="password" maxlength="256" autocomplete="current-password"></div><p class="help-text" id="auth-help"></p><button class="button button-dark full" type="submit" id="auth-submit">Sign in <span>↗</span></button><p id="auth-error" class="form-error" role="alert"></p></form></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

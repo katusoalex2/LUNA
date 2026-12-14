@@ -1,0 +1,90 @@
+﻿
+> luna-admin@0.1.0 dev
+> next dev
+
+▲ Next.js 16.5.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://100.103.93.96:3000
+✓ Ready in 409ms
+node.exe : ⚠ `eslint` configuration in next.config.mjs is no longer supported. See more info here: https://nextjs.org/d
+ocs/app/api-reference/cli/next#next-lint-options
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (⚠ `eslint` conf...xt-lint-options:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+⚠ Invalid next.config.mjs options detected: 
+⚠     Unrecognized key(s) in object: 'eslint'
+⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+✓ Running next.config.mjs took 28ms
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
+  We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+  The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+  	- include was updated to add '.next/dev/types/**/*.ts'
+
+  The following mandatory changes were made to your tsconfig.json:
+
+  	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead.
+
+  To migrate automatically, run:
+  npx @next/codemod@canary middleware-to-proxy .
+
+  Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+
+✓ Generated AGENTS.md for AI agents. Set `agentRules: false` in next.config to disable.
+✓ Generated upgrade instructions in AGENTS.md. Set `experimental.agentUpgrade: false` in next.config to disable.
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: "\\\\?\\C:\\Users\\Alex Katuso\\Desktop\\LUNA\\Luna-admin-main\\node_modules\\dunder-proto").
+ GET / 200 in 242ms (next.js: 108ms, application-code: 134ms)
+⨯ Error: Environment variable MONGODB_URI is not defined
+    at getEnvironmentVariable (lib\utils.ts:13:11)
+    at module evaluation (lib\db.ts:5:43)
+    at module evaluation (app\api\auth\me\route.ts:4:1)
+  11 |   const value = process.env[name];
+  12 |   if (!value) {
+> 13 |     throw new Error(`Environment variable ${name} is not defined`);
+     |           ^
+  14 |   }
+  15 |   return value;
+  16 | }
+ GET /api/auth/me 500 in 574ms (next.js: 38ms, application-code: 536ms)
+⨯ Error: Environment variable MONGODB_URI is not defined
+    at getEnvironmentVariable (lib\utils.ts:13:11)
+    at module evaluation (lib\db.ts:5:43)
+    at module evaluation (app\api\auth\me\route.ts:4:1)
+  11 |   const value = process.env[name];
+  12 |   if (!value) {
+> 13 |     throw new Error(`Environment variable ${name} is not defined`);
+     |           ^
+  14 |   }
+  15 |   return value;
+  16 | }
+ GET /api/auth/me 500 in 9ms (next.js: 1.9ms, application-code: 7ms)
+[Middleware] No auth token found, redirecting to login
+ GET /auth 307 in 8ms
+ GET /auth 200 in 20ms (next.js: 1.9ms, application-code: 18ms)
+ GET /auth?auth=register 200 in 22ms (next.js: 2ms, application-code: 20ms)
+ GET /auth?auth=register 200 in 21ms (next.js: 1.9ms, application-code: 19ms)
+ GET /auth?auth=login 200 in 12ms (next.js: 1.5ms, application-code: 11ms)
+⨯ Error: Environment variable MONGODB_URI is not defined
+    at getEnvironmentVariable (lib\utils.ts:13:11)
+    at module evaluation (lib\db.ts:5:43)
+    at module evaluation (app\api\auth\me\route.ts:4:1)
+  11 |   const value = process.env[name];
+  12 |   if (!value) {
+> 13 |     throw new Error(`Environment variable ${name} is not defined`);
+     |           ^
+  14 |   }
+  15 |   return value;
+  16 | }
+ POST /api/auth/login 500 in 54ms (next.js: 31ms, application-code: 22ms)
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: "\\\\?\\C:\\Users\\Alex Katuso\\Desktop\\LUNA\\Luna-admin-main\\node_modules\\next\\dist\\compiled\\source-map").
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: "\\\\?\\C:\\Users\\Alex Katuso\\Desktop\\LUNA\\Luna-admin-main\\dev.log").
