@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Luna Dynamics – Expense Claim Generator</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="toolbar no-print">
+  <div class="brand"><img src="assets/logo.png" alt=""><span>Expense Claim Generator</span><span id="status-chip" class="chip"></span></div>
+  <div class="actions">
+    <button id="btn-new" class="staff-only" title="Start a blank claim with the next number">New claim</button>
+    <button id="btn-save" class="staff-only" title="Save this claim">Save</button>
+    <button id="btn-history" class="staff-only">History</button>
+    <button id="btn-settings" class="staff-only">Company settings</button>
+    <button id="btn-pdf" class="primary" title="Opens the print dialog — choose “Save as PDF”. Receipts print on page 2 onwards.">Download PDF</button>
+  </div>
+</header>
+
+<main class="workspace">
+  <!-- ============ FORM ============ -->
+  <section class="form no-print" id="form">
+    <div id="lock-note" class="lock-note"></div>
+
+    <fieldset id="edit-area">
+    <h2>Claim details</h2>
+    <div class="grid2">
+      <label>Claim no.<input id="f-number"></label>
+      <label>Claim date<input id="f-date" type="date"></label>
+      <label>Period from<input id="f-from" type="date"></label>
+      <label>Period to<input id="f-to" type="date"></label>
+      <label>Project / job<input id="f-project"></label>
+      <label>Currency
+        <select id="f-currency">
+          <option value="KES">KES</option>
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="GBP">GBP</option>
+        </select>
+      </label>
+    </div>
+    <label>Purpose of expenses<textarea id="f-purpose" rows="2"></textarea></label>
+
+    <h2>Claimant <span class="hint">pick a saved person or type a new one</span></h2>
+    <label>Full name
+      <input id="f-emp-name" list="emp-list" autocomplete="off">
+      <datalist id="emp-list"></datalist>
+    </label>
+    <div class="grid2">
+      <label>Staff / ID no.<input id="f-emp-id"></label>
+      <label>Position / role<input id="f-emp-role"></label>
+      <label>Department<input id="f-emp-dept"></label>
+      <label>Phone<input id="f-emp-contact"></label>
+      <label>Email <span class="hint">gets the approval / payment emails</span><input id="f-emp-email" type="email"></label>
+      <label>Reimburse to <span class="hint">M-Pesa no. or bank</span><input id="f-emp-pay"></label>
+    </div>
+
+    <h2>Expenses</h2>
+    <p class="hint block"></p>
+    <div id="items"></div>
+    <div class="row-buttons">
+      <button id="btn-add-item" type="button">+ Add expense</button>
+    </div>
+
+    <h2>Adjustments</h2>
+    <label>Less: advance received<input id="f-advance" type="number" step="0.01" min="0"></label>
+
+    <div class="totals-box">
+      <div><span>Total expenses</span><b id="t-sub"></b></div>
+      <div id="t-adv-row"><span>Less advance</span><b id="t-adv"></b></div>
+      <div class="grand"><span id="t-net-label">Amount due to claimant</span><b id="t-total"></b></div>
+    </div>
+
+    <h2>Approval route</h2>
+    <div class="grid2">
+      <label>Approver name<input id="f-appr-name" list="appr-list" autocomplete="off"><datalist id="appr-list"></datalist></label>
+      <label>Approver email<input id="f-appr-email" type="email"></label>
+      <label>Accounts<input id="f-acc-name"></label>
+      <label>Accounts email<input id="f-acc-email" type="email"></label>
+    </div>
+    </fieldset>
+
+    <!-- workflow: sign / approve / pay -->
+    <h2>Signatures &amp; approval</h2>
+    <div id="workflow"></div>
+    <div id="audit" class="audit"></div>
+  </section>
+
+  <!-- ============ PREVIEW ============ -->
+  <section class="preview-wrap" id="preview-wrap">
+    <div id="preview"></div>
+  </section>
+</main>
+
+<!-- ============ HISTORY DIALOG ============ -->
+<dialog id="dlg-history" class="no-print">
+  <div class="dlg-head"><h2>Claim history</h2><button class="x" data-close>&times;</button></div>
+  <input id="history-search" placeholder="Search by number, claimant, project or status…">
+  <table class="history">
+    <thead><tr><th>No.</th><th>Date</th><th>Claimant</th><th>Status</th><th class="num">Net</th><th></th></tr></thead>
+    <tbody id="history-body"></tbody>
+  </table>
+  <div class="dlg-foot">
+    <button id="btn-export-csv">Export history (CSV)</button>
+    <button id="btn-backup" class="local-only">Back up all data</button>
+    <label class="filebtn local-only">Restore backup<input type="file" id="backup-file" accept=".json"></label>
+  </div>
+</dialog>
+
+<!-- ============ SETTINGS DIALOG ============ -->
+<dialog id="dlg-settings" class="no-print wide">
+  <div class="dlg-head"><h2>Company settings</h2><button class="x" data-close>&times;</button></div>
+  <p class="hint block">These appear on every claim.</p>
+  <div class="grid2">
+    <label>Company name<input id="s-name"></label>
+    <label>Sub-name line<input id="s-line2"></label>
+    <label>Email<input id="s-email"></label>
+    <label>Phone<input id="s-tel"></label>
+    <label>Footer city / postcode<input id="s-city"></label>
+    <label>Bottom banner text<input id="s-banner"></label>
+    <label>Claim number prefix<input id="s-prefix"></label>
+    <label>Default approver name<input id="s-approver"></label>
+    <label>Default approver email<input id="s-approver-email" type="email"></label>
+    <label>Default accounts name<input id="s-acc-name"></label>
+    <label>Default accounts email<input id="s-acc-email" type="email"></label>
+    <label>Payment summary also goes to<input id="s-notify" type="email"></label>
+  </div>
+  <label>Expense categories <span class="hint">one per line</span>
+    <textarea id="s-cats" rows="8" class="mono"></textarea></label>
+  <label>Claimant declaration<textarea id="s-declare" rows="3"></textarea></label>
+  <div class="dlg-foot">
+    <button id="btn-settings-reset">Restore defaults</button>
+    <button id="btn-settings-save" class="primary">Save settings</button>
+  </div>
+</dialog>
+
+<!-- ============ SIGNATURE DIALOG ============ -->
+<dialog id="dlg-sign" class="no-print">
+  <div class="dlg-head"><h2 id="sign-title">Sign</h2><button class="x" data-close>&times;</button></div>
+  <p class="hint block" id="sign-hint">Choose a scan or photo of your signature on white paper. The background is removed automatically.</p>
+  <div class="sig-stage"><img id="sig-preview" alt=""><div id="sig-empty">No signature chosen yet</div></div>
+  <div class="grid2">
+    <label>Clean-up strength <span class="hint">raise it if paper shadows remain</span><input id="sig-strength" type="range" min="0" max="100" value="50"></label>
+    <label class="filebtn sig-pick">Choose signature image…<input type="file" id="sig-file" accept="image/*"></label>
+  </div>
+  <div id="sign-extra"></div>
+  <div class="dlg-foot">
+    <button data-close>Cancel</button>
+    <button id="sig-ok" class="primary" disabled>Sign</button>
+  </div>
+</dialog>
+
+<div id="busy" class="no-print"><div>Working…</div></div>
+<div id="toast" class="no-print"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
